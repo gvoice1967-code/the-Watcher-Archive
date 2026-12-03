@@ -1221,7 +1221,21 @@
    "max_planned_plays": 3,
    "unique_heard_titles": 139,
    "unique_heard_families": 131
-  }
+  },
+  "console_decisions_applied": [
+   "recent-wave-2026-12-03-001",
+   "recent-wave-2026-12-03-002",
+   "recent-wave-2026-12-03-003",
+   "recent-wave-2026-12-03-004",
+   "recent-wave-2026-12-03-005",
+   "recent-wave-2026-12-03-006",
+   "recent-wave-2026-12-03-007",
+   "recent-wave-2026-12-03-008",
+   "recent-wave-2026-12-03-009",
+   "recent-wave-2026-12-03-010",
+   "recent-wave-2026-12-03-011",
+   "recent-wave-2026-12-03-012"
+  ]
  },
  "coverage": {
   "items": 541,
@@ -1386,7 +1400,7 @@
    "audio": "assets/top-of-hour-05.mp3",
    "dur": 18.64,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flogging Mars, radio online Toledo, Ohio And not for profit Ministry"
   },
   {
    "type": "song",
@@ -1394,27 +1408,23 @@
    "at": "00:00:19",
    "hour": 0,
    "daypart": "Overnight Watch",
-   "index_id": 79,
-   "title": "Tune Me Like a Piano",
-   "suno_id": "2b51abd0-63b0-42d7-bbfd-5981f0977e9e",
-   "suno_url": "https://suno.com/song/2b51abd0-63b0-42d7-bbfd-5981f0977e9e",
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/tune-me-like-a-piano-9dDGVKRNx0A.mp3",
+   "index_id": 1269,
+   "title": "Calling Me Back",
+   "suno_id": "9adf64f1-a2da-406e-9da7-8bc3a7fabc6d",
+   "suno_url": "https://suno.com/song/9adf64f1-a2da-406e-9da7-8bc3a7fabc6d",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/calling-me-back-9adf64f1.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 357.01,
-   "essence_tags": [
-    "harmony",
-    "power-pop",
-    "rock"
-   ],
-   "family_key": "tune me like a piano",
+   "duration_seconds": 206.0,
+   "essence_tags": [],
+   "family_key": "calling me back",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "Tune Me Like a Piano",
-   "heard_index_id": 79,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/tune-me-like-a-piano-9dDGVKRNx0A.mp3",
+   "heard_title": "Calling Me Back",
+   "heard_index_id": 1269,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/calling-me-back-9adf64f1.mp3",
    "heard_dna_tags": []
   },
   {
@@ -1458,7 +1468,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -1529,7 +1539,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -1605,7 +1615,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -1691,7 +1701,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -1780,7 +1790,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -1856,7 +1866,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -1948,7 +1958,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -1965,7 +1975,7 @@
    "audio": "assets/top-of-hour-06.mp3",
    "dur": 31.56,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flugging Mars, Radio Online, Toledo, Ohio And not for profit, in history To be continued"
   },
   {
    "type": "song",
@@ -2000,25 +2010,23 @@
    "at": "01:04:23",
    "hour": 1,
    "daypart": "Overnight Watch",
-   "index_id": 156,
-   "title": "Monty",
-   "suno_id": "ff92c0ce-f72d-4d9d-92e6-8b730f357edc",
-   "suno_url": "https://suno.com/song/ff92c0ce-f72d-4d9d-92e6-8b730f357edc",
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/monty-djr68n-EsKs.mp3",
+   "index_id": 1213,
+   "title": "Part of My Testimony",
+   "suno_id": "7a3189a4-60d8-4b76-a7b7-6aaa66834ce4",
+   "suno_url": "https://suno.com/song/7a3189a4-60d8-4b76-a7b7-6aaa66834ce4",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/part-of-my-testimony-7a3189a4.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 447.21,
-   "essence_tags": [
-    "love"
-   ],
-   "family_key": "monty",
+   "duration_seconds": 287.0,
+   "essence_tags": [],
+   "family_key": "part of my testimony",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "Monty",
-   "heard_index_id": 156,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/monty-djr68n-EsKs.mp3",
+   "heard_title": "Part of My Testimony",
+   "heard_index_id": 1213,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/part-of-my-testimony-7a3189a4.mp3",
    "heard_dna_tags": []
   },
   {
@@ -2034,7 +2042,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -2257,7 +2265,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -2332,7 +2340,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -2424,7 +2432,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -2441,7 +2449,7 @@
    "audio": "assets/top-of-hour-07.mp3",
    "dur": 28.76,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flogging Mars Radio online To Little Ohio Ain't not for profit Ministry"
   },
   {
    "type": "element",
@@ -2465,25 +2473,23 @@
    "at": "02:00:40",
    "hour": 2,
    "daypart": "Overnight Watch",
-   "index_id": 78,
-   "title": "Still Standing",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/still-standing-UX9pvAh4gLI.mp3",
+   "index_id": 1211,
+   "title": "Gohcrazeewhen",
+   "suno_id": "411c13fd-af8e-4d13-a534-32d38932b4de",
+   "suno_url": "https://suno.com/song/411c13fd-af8e-4d13-a534-32d38932b4de",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/gohcrazeewhen-411c13fd.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 288.42,
-   "essence_tags": [
-    "loneliness-comfort"
-   ],
-   "family_key": "still standing",
+   "duration_seconds": 210.0,
+   "essence_tags": [],
+   "family_key": "gohcrazeewhen",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "Still Standing",
-   "heard_index_id": 78,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/still-standing-UX9pvAh4gLI.mp3",
+   "heard_title": "Gohcrazeewhen",
+   "heard_index_id": 1211,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/gohcrazeewhen-411c13fd.mp3",
    "heard_dna_tags": []
   },
   {
@@ -2527,7 +2533,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -2605,7 +2611,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -2681,7 +2687,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -2766,7 +2772,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -2845,7 +2851,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -2933,7 +2939,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -2992,7 +2998,7 @@
    "audio": "assets/top-of-hour-08.mp3",
    "dur": 34.88,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flugging Mars Radio online, Toledo, Ohio Pay not for profit, ministry"
   },
   {
    "type": "song",
@@ -3035,7 +3041,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -3046,26 +3052,23 @@
    "at": "03:03:40",
    "hour": 3,
    "daypart": "Overnight Watch",
-   "index_id": 82,
-   "title": "When September Ends …",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/when-september-ends-PCOtl2WjsUU.mp3",
+   "index_id": 1210,
+   "title": "Beenwaytin",
+   "suno_id": "fdf80b7d-eb29-406a-a1c3-6aa8325c7f1d",
+   "suno_url": "https://suno.com/song/fdf80b7d-eb29-406a-a1c3-6aa8325c7f1d",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/beenwaytin-fdf80b7d.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 279.62,
-   "essence_tags": [
-    "grief-loss",
-    "hope"
-   ],
-   "family_key": "when september ends …",
+   "duration_seconds": 217.0,
+   "essence_tags": [],
+   "family_key": "beenwaytin",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "When September Ends …",
-   "heard_index_id": 82,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/when-september-ends-PCOtl2WjsUU.mp3",
+   "heard_title": "Beenwaytin",
+   "heard_index_id": 1210,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/beenwaytin-fdf80b7d.mp3",
    "heard_dna_tags": []
   },
   {
@@ -3109,7 +3112,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -3184,7 +3187,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -3273,7 +3276,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -3363,7 +3366,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -3440,7 +3443,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -3536,7 +3539,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -3553,7 +3556,7 @@
    "audio": "assets/top-of-hour-05.mp3",
    "dur": 18.64,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flogging Mars, radio online Toledo, Ohio And not for profit Ministry"
   },
   {
    "type": "song",
@@ -3591,27 +3594,23 @@
    "at": "04:02:51",
    "hour": 4,
    "daypart": "Overnight Watch",
-   "index_id": 233,
-   "title": "Faith ain't about believing hard enough",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/faith-aint-about-believing-hard-enough-dbUPLf10dxI.mp3",
+   "index_id": 1209,
+   "title": "Romeo in Black Jeans",
+   "suno_id": "2254951b-95c8-4468-b87a-0065c422ec09",
+   "suno_url": "https://suno.com/song/2254951b-95c8-4468-b87a-0065c422ec09",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/romeo-in-black-jeans-2254951b.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 211.33,
-   "essence_tags": [
-    "choir",
-    "hip-hop",
-    "soul"
-   ],
-   "family_key": "faith ain't about believing hard enough",
+   "duration_seconds": 187.0,
+   "essence_tags": [],
+   "family_key": "romeo in black jeans",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "Faith ain't about believing hard enough",
-   "heard_index_id": 233,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/faith-aint-about-believing-hard-enough-dbUPLf10dxI.mp3",
+   "heard_title": "Romeo in Black Jeans",
+   "heard_index_id": 1209,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/romeo-in-black-jeans-2254951b.mp3",
    "heard_dna_tags": []
   },
   {
@@ -3627,7 +3626,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -3705,7 +3704,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -3782,7 +3781,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -3948,7 +3947,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -4040,7 +4039,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -4057,7 +4056,7 @@
    "audio": "assets/top-of-hour-06.mp3",
    "dur": 31.56,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flugging Mars, Radio Online, Toledo, Ohio And not for profit, in history To be continued"
   },
   {
    "type": "song",
@@ -4065,25 +4064,23 @@
    "at": "05:00:32",
    "hour": 5,
    "daypart": "Overnight Watch",
-   "index_id": 224,
-   "title": "HE Is",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/he-is-HCGijw7fYIA.mp3",
+   "index_id": 1205,
+   "title": "Stay Awake Along the Way",
+   "suno_id": "5bf39281-a5d4-4403-b267-ad0c77177870",
+   "suno_url": "https://suno.com/song/5bf39281-a5d4-4403-b267-ad0c77177870",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/stay-awake-along-the-way-5bf39281.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 352.94,
-   "essence_tags": [
-    "choir"
-   ],
-   "family_key": "he is",
+   "duration_seconds": 247.0,
+   "essence_tags": [],
+   "family_key": "stay awake along the way",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "HE Is",
-   "heard_index_id": 224,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/he-is-HCGijw7fYIA.mp3",
+   "heard_title": "Stay Awake Along the Way",
+   "heard_index_id": 1205,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/stay-awake-along-the-way-5bf39281.mp3",
    "heard_dna_tags": []
   },
   {
@@ -4126,7 +4123,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -4205,7 +4202,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -4299,7 +4296,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -4393,7 +4390,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -4471,7 +4468,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -4548,7 +4545,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -4660,26 +4657,23 @@
    "at": "06:00:40",
    "hour": 6,
    "daypart": "Morning Watch",
-   "index_id": 89,
-   "title": "Batenikid (Remastered)",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/batenikid-remastered-7MEKPEP5nbs.mp3",
+   "index_id": 1204,
+   "title": "More Beneath the Words",
+   "suno_id": "8d6f63f3-1731-4ba4-bde7-8ae4b0786287",
+   "suno_url": "https://suno.com/song/8d6f63f3-1731-4ba4-bde7-8ae4b0786287",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/more-beneath-the-words-8d6f63f3.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 244.01,
-   "essence_tags": [
-    "preacher",
-    "rock"
-   ],
-   "family_key": "batenikid",
+   "duration_seconds": 235.0,
+   "essence_tags": [],
+   "family_key": "more beneath the words",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "Batenikid (Remastered)",
-   "heard_index_id": 89,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/batenikid-remastered-7MEKPEP5nbs.mp3",
+   "heard_title": "More Beneath the Words",
+   "heard_index_id": 1204,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/more-beneath-the-words-8d6f63f3.mp3",
    "heard_dna_tags": []
   },
   {
@@ -4722,7 +4716,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -4797,7 +4791,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -4877,7 +4871,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -4959,7 +4953,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -5031,7 +5025,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -5145,7 +5139,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -5162,7 +5156,7 @@
    "audio": "assets/top-of-hour-08.mp3",
    "dur": 34.88,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flugging Mars Radio online, Toledo, Ohio Pay not for profit, ministry"
   },
   {
    "type": "song",
@@ -5236,7 +5230,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -5310,7 +5304,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -5321,26 +5315,23 @@
    "at": "07:13:41",
    "hour": 7,
    "daypart": "Morning Watch",
-   "index_id": 135,
-   "title": "Ritzit",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/ritzit-IBpbca8zjEo.mp3",
+   "index_id": 1201,
+   "title": "Let the Roots Speak",
+   "suno_id": "27c4f179-28bc-49c9-a963-8c9aa1469dd3",
+   "suno_url": "https://suno.com/song/27c4f179-28bc-49c9-a963-8c9aa1469dd3",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/let-the-roots-speak-27c4f179.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 161.6,
-   "essence_tags": [
-    "christmas",
-    "jazz"
-   ],
-   "family_key": "ritzit",
+   "duration_seconds": 250.0,
+   "essence_tags": [],
+   "family_key": "let the roots speak",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "Ritzit",
-   "heard_index_id": 135,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/ritzit-IBpbca8zjEo.mp3",
+   "heard_title": "Let the Roots Speak",
+   "heard_index_id": 1201,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/let-the-roots-speak-27c4f179.mp3",
    "heard_dna_tags": []
   },
   {
@@ -5400,7 +5391,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -5480,7 +5471,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -5559,7 +5550,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -5663,7 +5654,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -5755,7 +5746,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -5766,26 +5757,23 @@
    "at": "08:08:10",
    "hour": 8,
    "daypart": "Morning Watch",
-   "index_id": 248,
-   "title": "THE BRICKS ON MY SOUL",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/the-bricks-on-my-soul-jhG5AbXtiK4.mp3",
+   "index_id": 1199,
+   "title": "Brick by Brick",
+   "suno_id": "faa8c667-163d-4ea5-b3c3-0d238d6272d9",
+   "suno_url": "https://suno.com/song/faa8c667-163d-4ea5-b3c3-0d238d6272d9",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/brick-by-brick-faa8c667.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 341.74,
-   "essence_tags": [
-    "psychedelic",
-    "soul"
-   ],
-   "family_key": "the bricks on my soul",
+   "duration_seconds": 297.0,
+   "essence_tags": [],
+   "family_key": "brick by brick",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "THE BRICKS ON MY SOUL",
-   "heard_index_id": 248,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/the-bricks-on-my-soul-jhG5AbXtiK4.mp3",
+   "heard_title": "Brick by Brick",
+   "heard_index_id": 1199,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/brick-by-brick-faa8c667.mp3",
    "heard_dna_tags": []
   },
   {
@@ -5832,7 +5820,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -5907,7 +5895,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -5979,7 +5967,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -6067,7 +6055,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -6149,26 +6137,23 @@
    "at": "09:00:12",
    "hour": 9,
    "daypart": "Mid-Morning",
-   "index_id": 220,
-   "title": "No label… no system…",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/no-label-no-system-SV9NerN9oRs.mp3",
+   "index_id": 1198,
+   "title": "blessit",
+   "suno_id": "2db3b868-9401-41ee-9577-ae095a19ff7e",
+   "suno_url": "https://suno.com/song/2db3b868-9401-41ee-9577-ae095a19ff7e",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/blessit-2db3b868.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 276.01,
-   "essence_tags": [
-    "metal",
-    "power-pop"
-   ],
-   "family_key": "no label… no system…",
+   "duration_seconds": 244.0,
+   "essence_tags": [],
+   "family_key": "blessit",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": false,
-   "heard_title": "No label… no system…",
-   "heard_index_id": 220,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/no-label-no-system-SV9NerN9oRs.mp3",
+   "heard_title": "blessit",
+   "heard_index_id": 1198,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/blessit-2db3b868.mp3",
    "heard_dna_tags": []
   },
   {
@@ -6184,7 +6169,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -6259,7 +6244,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -6331,7 +6316,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -6420,7 +6405,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -6496,7 +6481,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -6571,7 +6556,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -6662,7 +6647,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -6703,27 +6688,23 @@
    "at": "10:00:40",
    "hour": 10,
    "daypart": "Mid-Morning",
-   "index_id": 166,
-   "title": "Skeleton Stiffen",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/skeleton-stiffen-XFhNm1tKidQ.mp3",
+   "index_id": 1192,
+   "title": "Sng",
+   "suno_id": "a81412c3-a157-4fd3-b9f1-20a2753b807b",
+   "suno_url": "https://suno.com/song/a81412c3-a157-4fd3-b9f1-20a2753b807b",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/sng-a81412c3.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 479.21,
-   "essence_tags": [
-    "gang-chant",
-    "industrial",
-    "metal"
-   ],
-   "family_key": "skeleton stiffen",
+   "duration_seconds": 137.0,
+   "essence_tags": [],
+   "family_key": "sng",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": false,
    "daypart_fallback": true,
-   "heard_title": "Skeleton Stiffen",
-   "heard_index_id": 166,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/skeleton-stiffen-XFhNm1tKidQ.mp3",
+   "heard_title": "Sng",
+   "heard_index_id": 1192,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/sng-a81412c3.mp3",
    "heard_dna_tags": []
   },
   {
@@ -6766,7 +6747,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -6838,7 +6819,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -6911,7 +6892,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -6991,7 +6972,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -7082,7 +7063,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -7150,27 +7131,23 @@
    "at": "11:00:10",
    "hour": 11,
    "daypart": "Mid-Morning",
-   "index_id": 236,
-   "title": "Overthereign (Remastered)",
-   "suno_id": null,
-   "suno_url": null,
-   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/overthereign-remastered-cbtELL32g3k.mp3",
+   "index_id": 1191,
+   "title": "State of Confusion",
+   "suno_id": "37dbccce-b808-4f28-9a37-47bafa18bae0",
+   "suno_url": "https://suno.com/song/37dbccce-b808-4f28-9a37-47bafa18bae0",
+   "audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/state-of-confusion-37dbccce.mp3",
    "audio_status": "hosted",
-   "duration_seconds": 312.13,
-   "essence_tags": [
-    "gospel",
-    "hip-hop",
-    "psychedelic"
-   ],
-   "family_key": "overthereign",
+   "duration_seconds": 289.0,
+   "essence_tags": [],
+   "family_key": "state of confusion",
    "dna_tags": [],
    "is_new_release": false,
    "new_release": false,
    "featured_reel": true,
    "daypart_fallback": false,
-   "heard_title": "Overthereign (Remastered)",
-   "heard_index_id": 236,
-   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/overthereign-remastered-cbtELL32g3k.mp3",
+   "heard_title": "State of Confusion",
+   "heard_index_id": 1191,
+   "heard_audio_url": "https://cdn.jsdelivr.net/gh/gvoice1967-code/the-Watcher-Archive@main/songs-audio/state-of-confusion-37dbccce.mp3",
    "heard_dna_tags": []
   },
   {
@@ -7186,7 +7163,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -7259,7 +7236,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -7333,7 +7310,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -7427,7 +7404,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -7505,7 +7482,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -7581,7 +7558,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -7643,7 +7620,7 @@
    "audio": "assets/top-of-hour-08.mp3",
    "dur": 34.88,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flugging Mars Radio online, Toledo, Ohio Pay not for profit, ministry"
   },
   {
    "type": "song",
@@ -7685,7 +7662,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -7759,7 +7736,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -7833,7 +7810,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -7912,7 +7889,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -7988,7 +7965,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -8075,7 +8052,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -8151,7 +8128,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -8255,7 +8232,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -8330,7 +8307,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -8408,7 +8385,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -8500,7 +8477,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -8581,7 +8558,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -8656,7 +8633,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -8729,7 +8706,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -8822,7 +8799,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -8926,7 +8903,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -9005,7 +8982,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -9077,7 +9054,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -9151,7 +9128,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -9231,7 +9208,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -9317,7 +9294,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -9390,7 +9367,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -9493,7 +9470,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -9582,7 +9559,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -9656,7 +9633,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -9730,7 +9707,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -9803,7 +9780,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -9896,7 +9873,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -9980,7 +9957,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -10059,7 +10036,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -10135,7 +10112,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -10206,7 +10183,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -10283,7 +10260,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -10372,7 +10349,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -10458,7 +10435,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -10504,7 +10481,7 @@
    "audio": "assets/top-of-hour-08.mp3",
    "dur": 34.88,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flugging Mars Radio online, Toledo, Ohio Pay not for profit, ministry"
   },
   {
    "type": "song",
@@ -10546,7 +10523,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -10625,7 +10602,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -10715,7 +10692,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -10798,7 +10775,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -10871,7 +10848,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -10949,7 +10926,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -11069,7 +11046,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -11145,7 +11122,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -11219,7 +11196,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -11294,7 +11271,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -11369,7 +11346,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -11485,7 +11462,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -11572,7 +11549,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -11647,7 +11624,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -11740,7 +11717,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -11813,7 +11790,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -11891,7 +11868,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -11998,7 +11975,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -12095,7 +12072,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -12172,7 +12149,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -12252,7 +12229,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -12327,7 +12304,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -12403,7 +12380,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -12514,7 +12491,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -12531,7 +12508,7 @@
    "audio": "assets/top-of-hour-06.mp3",
    "dur": 31.56,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flugging Mars, Radio Online, Toledo, Ohio And not for profit, in history To be continued"
   },
   {
    "type": "song",
@@ -12602,7 +12579,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -12680,7 +12657,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -12769,7 +12746,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -12862,7 +12839,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -12933,7 +12910,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -13006,7 +12983,7 @@
    "audio": "assets/top-of-hour-07.mp3",
    "dur": 28.76,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flogging Mars Radio online To Little Ohio Ain't not for profit Ministry"
   },
   {
    "type": "element",
@@ -13066,7 +13043,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -13140,7 +13117,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -13217,7 +13194,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -13293,7 +13270,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -13383,7 +13360,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -13474,7 +13451,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -13550,7 +13527,7 @@
    "audio": "assets/top-of-hour-08.mp3",
    "dur": 34.88,
    "bed": "warm",
-   "script": "Flogging Mars Radio online, Toledo Ohio. A not for profit, ministry."
+   "script": "Flugging Mars Radio online, Toledo, Ohio Pay not for profit, ministry"
   },
   {
    "type": "song",
@@ -13592,7 +13569,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
@@ -13671,7 +13648,7 @@
    "audio": "assets/bumper-station-tag-2.mp3",
    "dur": 11.88,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-2",
    "suno_id": "c1204342-2579-48cf-846f-276f05bca34a",
    "index_id": 1098
@@ -13775,7 +13752,7 @@
    "audio": "assets/bumper-station-tag-3.mp3",
    "dur": 12.4,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOG IN MARS RADIO!",
    "cart": "station-tag-3",
    "suno_id": "a1295bd9-c073-4c69-981e-6eeac9066f2f",
    "index_id": 1099
@@ -13852,7 +13829,7 @@
    "audio": "assets/bumper-station-tag-4.mp3",
    "dur": 14.8,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "Flogging Mars Radio. Flogging Mars Radio.",
    "cart": "station-tag-4",
    "suno_id": "bfeb5753-d64c-4e51-b67c-ebf09062ae07",
    "index_id": 1100
@@ -13956,7 +13933,7 @@
    "audio": "assets/bumper-station-tag-1.mp3",
    "dur": 11.56,
    "bed": "warm",
-   "script": "Flogging mars radio!!!",
+   "script": "FLOGGING MARS RADIO! FLOGGING MARS RADIO",
    "cart": "station-tag-1",
    "suno_id": "7d422729-8993-41fd-af38-f403eda00d33",
    "index_id": 1097
