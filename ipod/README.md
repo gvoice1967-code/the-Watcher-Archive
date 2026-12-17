@@ -1,23 +1,29 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc17
+# FLOGGING MARS iPod — RC 3.0.0-rc18
 
 One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc17 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc18 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc17-20261217-boot7: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc18-20261217-listfit: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 561 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (181), `not-christmas.json` (380), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- List fit (rc18): song/video lists measure the LCD and render exactly the
+  rows that fit (9 on iPhone 375x812, was a fixed 11 with the bottom 2 rows
+  cut off and the last songs selectable below the visible screen); selection
+  always visible, wheel still scrolls. Now Playing buttons are an equal
+  3-column grid at 12.5px so every label fits; cover grows to 156px;
+  red LED wheel dot orbits the actual wheel width.
 - Buttons fit + readable, BOTH devices (rc16): Now Playing controls wrap
   3-across over two rows with full labels (Shuffle / Loop off|song|playlist /
   Play|Pause / Spectrum|Neon Wave|Orbit|Fireworks / Video|Music / Full), 13px
-  bright text, no truncation, no cut-off at the LCD bottom: cover capped 128px
+  bright text, no truncation, no cut-off at the LCD bottom: cover capped 156px
   and flexes down, visualizer capped 54px, tighter spacing, error line is an overlay pill
   reserving no height, wheel 208px. Now Playing never scrolls.
 - Interface fit (rc14): every non-list screen (Now Playing, Menu, Settings,
