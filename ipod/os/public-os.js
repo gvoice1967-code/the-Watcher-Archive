@@ -166,7 +166,9 @@ function unlock(announce=true){unlocked=true;$('#bar').lastElementChild.textCont
 /* playback with 7s retry then skip/indicate */
 async function demoUrl(s){if(s._url)return s._url;
  for(const ch of s.chunks){await new Promise((res,rej)=>{const sc=document.createElement('script');
-  sc.src=ch;sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)})}
+  sc.src=ch;sc.onload=res;sc.onerror=()=>{const s2=document.createElement('script');
+   s2.src='../public/'+ch;s2.onload=res;s2.onerror=rej;document.head.appendChild(s2)};
+  document.head.appendChild(sc)})}
  s._url=window.FM_BUNDLED[s.n];return s._url}
 function playVideoAt(i){if(!CFG.videos)return;videoMode=true;playAt(i,true)}
 async function playAt(i,auto=false){unlockAudio();if(!queue.length)return;qi=(i+queue.length)%queue.length;
