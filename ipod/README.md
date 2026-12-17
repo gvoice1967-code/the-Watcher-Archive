@@ -1,19 +1,28 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc20
+# FLOGGING MARS iPod — RC 3.0.0-rc21
 
 One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc20 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc21 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc20-20261217-qcfix: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc21-20261217-unbreak: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 561 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (181), `not-christmas.json` (380), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- Unbreak (rc21): shell fetches the current OS with a timestamp query (a
+  cached shell no longer pins its own old build forever, which left the
+  white/old iPod in place); wheel volume is visible in Now Playing
+  (Vol %) and a stored 0 no longer silently mutes future sessions;
+  rotation no longer builds the audio graph before a tap; play/pause
+  updates only the Play button label (no full re-render flicker); any
+  tap on the device dismisses the boot screen; a late index load no
+  longer resets a song already started; public demo chunks load direct.
+  Nothing else changed: design, playlists, EQ, visualizer, wheel lists.
 - QC fix (rc20): visualizer/video animation loops no longer pile up;
   song end / lock-screen Next no longer yank you out of browsing; 7s retry
   covers stalled loads, broken queues stop after one pass, Pause cancels

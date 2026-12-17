@@ -9,9 +9,13 @@
 <script>
 // Device shell: model FM-POD-1. Only changes on a virtual-hardware model change (versioned).
 // OS auto-updates at startup; cached copy runs offline.
-(async()=>{const KEY='fm3-os-public-'+'rc20-20261217-qcfix';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-public')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
- try{const r=await fetch('../os/public-os.js?v=rc20-20261217-qcfix',{cache:'no-store'});
-  if(r.ok){code=await r.text();try{localStorage.setItem(KEY,code)}catch(e){}}}catch(e){}
+(async()=>{const KEY='fm3-os-public-'+'rc21-20261217-unbreak';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-public')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
+ /* rc21: shell must not pin the OS build -- a cached shell fetched only its
+    own build forever, so fixes never arrived (old/white iPod). Timestamp
+    query + no-store always gets the current OS from this host. */
+ for(const u of ['../os/public-os.js?ts='+Date.now(),'../os/public-os.js?v=rc21-20261217-unbreak']){
+  try{const r=await fetch(u,{cache:'no-store'});
+   if(r.ok){code=await r.text();try{localStorage.setItem(KEY,code)}catch(e){}break}}catch(e){}}
  if(!code){try{code=localStorage.getItem(KEY)}catch(e){}}
  if(code){document.getElementById('boot').remove();(0,eval)(code)}
  else document.getElementById('boot').innerHTML='Could not load OS. Check connection and reopen.';
