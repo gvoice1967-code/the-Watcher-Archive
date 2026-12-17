@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta http-equiv="Cache-Control" content="no-cache,no-store,must-revalidate">
+<meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<meta name="apple-mobile-web-app-title" content="FLOGGING MARS iPod">
+<title>FLOGGING MARS iPod</title><style>body{margin:0;min-height:100dvh;background:radial-gradient(120% 90% at 50% 0%,#2a2f3a,#05070a 70%)}</style></head><body>
+<div id="boot" style="font-family:sans-serif;text-align:center;padding:40px;color:#ffd9d9;text-shadow:0 0 12px rgba(255,45,45,.8)">FLOGGING MARS iPod<br><small>Model FM-POD-1 · Black Metallic LED · checking for OS update…</small></div>
+<script>
+// Device shell: model FM-POD-1. Only changes on a virtual-hardware model change (versioned).
+// OS auto-updates at startup; cached copy runs offline.
+(async()=>{const KEY='fm3-os-public-'+'rc7-20261217-audiofix';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-public')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
+ try{const r=await fetch('../os/public-os.js?v=rc7-20261217-audiofix',{cache:'no-store'});
+  if(r.ok){code=await r.text();try{localStorage.setItem(KEY,code)}catch(e){}}}catch(e){}
+ if(!code){try{code=localStorage.getItem(KEY)}catch(e){}}
+ if(code){document.getElementById('boot').remove();(0,eval)(code)}
+ else document.getElementById('boot').innerHTML='Could not load OS. Check connection and reopen.';
+})();
+</script></body></html>
