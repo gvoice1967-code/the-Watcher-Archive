@@ -8,11 +8,11 @@ One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No B
   until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc21 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
 - OS auto-updates at startup (cache-bust build rc21-20261217-unbreak: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
-- `gitdisk/index.json` — 563 songs, newest creation date first; updated by
+- `gitdisk/index.json` — 565 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
-  (181), `not-christmas.json` (382), `playlists.json` manifest;
+  (183), `not-christmas.json` (382), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
 - Unbreak (rc21): shell fetches the current OS with a timestamp query (a
   cached shell no longer pins its own old build forever, which left the
