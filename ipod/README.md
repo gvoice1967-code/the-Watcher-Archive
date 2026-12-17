@@ -1,19 +1,25 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc13
+# FLOGGING MARS iPod — RC 3.0.0-rc14
 
 One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc13 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc14 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc13-20261217-bootstatic: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc14-20261217-fit: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 561 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (181), `not-christmas.json` (380), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- Interface fit (rc14): every non-list screen (Now Playing, Menu, Settings,
+  About) is sized to fit the LCD exactly — no scrolling; content compacted
+  (cover/viz/toggles, 2x2 settings grid, 4-across viz styles, side-by-side
+  unlock inputs, compact legal; rc12 Now Playing fit retained). Lists (All/Christmas/Not Christmas/Videos)
+  are the only scrolling screens and scroll with the click wheel (selection
+  window, header fixed).
 - Design (rc10 polish): true-black brushed metal, OLED-black LCD, refined red
   LED accents, SVG wheel/lock icons, hairline dividers, flat modern controls.
 - Boot display (rc13): liked startup static restored — prominent animated
