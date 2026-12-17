@@ -1,13 +1,13 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc7
+# FLOGGING MARS iPod — RC 3.0.0-rc8
 
 One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc7 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc8 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc7-20261217-audiofix: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc8-20261217-viz4: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 561 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
@@ -15,7 +15,8 @@ One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No B
   (181), `not-christmas.json` (380), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
 - Features: Now Playing default, All default, shuffle, loop song/playlist,
-  EQ + visualizer only, background audio, Support Me, tooltip checkbox,
+  EQ + 4-style color visualizer (Spectrum, Neon Wave, Orbit, Fireworks; tap
+  visualizer or Viz button to cycle, choice saved), background audio, Support Me, tooltip checkbox,
   About/Read Me legal in Settings, 7s load retry then skip/indicate.
 - `gitdisk/videos/` — one generated video per MP3 (`.fmvid` recipes + manifest),
   admin access only; admin OS Videos menu renders/plays them, public OS ignores.
