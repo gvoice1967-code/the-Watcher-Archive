@@ -8,7 +8,7 @@ One model (FM-POD-1), two devices, two OS files. No BIOS.
   until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc2 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
 - OS auto-updates at startup (no-store fetch, cached offline copy).
-- `gitdisk/index.json` — 559 songs, newest creation date first; updated by
+- `gitdisk/index.json` — 561 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - Features: Now Playing default, All default, shuffle, loop song/playlist,
