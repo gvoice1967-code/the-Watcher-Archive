@@ -324,5 +324,88 @@
           });
       })();
     </script>
-  </body>
+  <!-- fm-viewport-fix v1: synced Mine/Public. In-app browsers report
+     100dvh taller than the visible area (chrome overlays top/bottom),
+     so size the iPod from visualViewport and reserve a top strip for
+     fw stamp + Read Me so neither overlaps the LCD. -->
+<style id="fm-viewport-fix">
+  html, body { height: var(--fm-vh, 100dvh); overflow: hidden; }
+  [data-hatch-one-screen] {
+    height: var(--fm-vh, 100dvh) !important;
+    max-height: var(--fm-vh, 100dvh) !important;
+    padding-top: 40px !important;
+    padding-bottom: calc(4px + env(safe-area-inset-bottom, 0px)) !important;
+    box-sizing: border-box !important;
+  }
+  .fm-fw-version { top: 12px !important; left: 10px !important; z-index: 61 !important; }
+  .fm-readme-btn, #fm-readme-btn {
+    top: 6px !important; right: 8px !important; z-index: 61 !important;
+    padding: 5px 12px !important; font-size: 13px !important; line-height: 1.2 !important;
+  }
+  /* Wheel shrinks with visible height instead of forcing crowding. */
+  [role="group"][aria-label^="Click wheel"] {
+    width: max(168px, min(60vw, 264px, calc(var(--fm-vh, 100dvh) - 452px))) !important;
+    height: max(168px, min(60vw, 264px, calc(var(--fm-vh, 100dvh) - 452px))) !important;
+  }
+  .fm-tooltip-pill {
+    margin-top: 5px !important; padding: 4px 14px !important;
+    font-size: 13px !important; line-height: 1.25 !important; flex-shrink: 0 !important;
+  }
+  .fm-tooltip-pill + p {
+    font-size: 10px !important; padding-top: 3px !important;
+    padding-bottom: 1px !important; flex-shrink: 0 !important;
+  }
+  /* Song list: fade the cut row instead of a hard half-row slice. */
+  [role="listbox"] {
+    -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent 100%);
+    padding-bottom: 26px !important; box-sizing: border-box !important;
+  }
+  /* Power screen: center the brand/avatar/power stack in visible area,
+     cap image heights so the top is never a blank void. */
+  button[aria-label^="Power on"], button[aria-label^="Skip the power-on"] {
+    justify-content: center !important; gap: 2px !important;
+    padding-top: 8px !important; padding-bottom: 10px !important;
+  }
+  button[aria-label^="Power on"] > span:first-child,
+  button[aria-label^="Skip the power-on"] > span:first-child {
+    flex: 0 1 auto !important; max-height: calc(var(--fm-vh, 100dvh) * 0.56) !important;
+  }
+  button[aria-label^="Power on"] img[alt="FLOGGING MARS logo"],
+  button[aria-label^="Skip the power-on"] img[alt="FLOGGING MARS logo"] {
+    width: min(230px, 62vw) !important; max-height: calc(var(--fm-vh, 100dvh) * 0.16) !important;
+  }
+  .fm-remy-avatar { max-height: calc(var(--fm-vh, 100dvh) * 0.36) !important; flex: 0 1 auto !important; }
+  .fm-remy-avatar img { max-height: calc(var(--fm-vh, 100dvh) * 0.36) !important; width: auto !important; }
+  .fm-power-brand {
+    display: block; font: 800 26px/1.1 -apple-system, "Segoe UI", Roboto, sans-serif;
+    letter-spacing: 2px; color: #f2f3f5; text-align: center;
+  }
+  .fm-power-brand b { color: #d81e26; font-weight: 800; }
+</style>
+<script>
+  (function () {
+    function setVh() {
+      var h = (window.visualViewport && window.visualViewport.height) || window.innerHeight;
+      if (h) document.documentElement.style.setProperty("--fm-vh", Math.round(h) + "px");
+    }
+    setVh();
+    window.addEventListener("resize", setVh);
+    window.addEventListener("orientationchange", function () { setTimeout(setVh, 120); });
+    if (window.visualViewport) window.visualViewport.addEventListener("resize", setVh);
+    /* Visible brand on Power screen even if logo/avatar images fail. */
+    function brand() {
+      var btn = document.querySelector('button[aria-label^="Power on"], button[aria-label^="Skip the power-on"]');
+      if (!btn || btn.querySelector(".fm-power-brand")) return;
+      var s = document.createElement("span");
+      s.className = "fm-power-brand";
+      s.setAttribute("aria-hidden", "true");
+      s.innerHTML = "FLOGGING <b>MARS</b>";
+      btn.insertBefore(s, btn.firstChild);
+    }
+    new MutationObserver(brand).observe(document.documentElement, { childList: true, subtree: true });
+    brand();
+  })();
+</script>
+</body>
 </html>
