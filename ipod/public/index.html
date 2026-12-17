@@ -9,8 +9,8 @@
 <script>
 // Device shell: model FM-POD-1. Only changes on a virtual-hardware model change (versioned).
 // OS auto-updates at startup; cached copy runs offline.
-(async()=>{const KEY='fm3-os-public-'+'rc16-20261217-buttonfit';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-public')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
- try{const r=await fetch('../os/public-os.js?v=rc16-20261217-buttonfit',{cache:'no-store'});
+(async()=>{const KEY='fm3-os-public-'+'rc17-20261217-boot7';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-public')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
+ try{const r=await fetch('../os/public-os.js?v=rc17-20261217-boot7',{cache:'no-store'});
   if(r.ok){code=await r.text();try{localStorage.setItem(KEY,code)}catch(e){}}}catch(e){}
  if(!code){try{code=localStorage.getItem(KEY)}catch(e){}}
  if(code){document.getElementById('boot').remove();(0,eval)(code)}
