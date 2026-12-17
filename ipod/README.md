@@ -1,13 +1,13 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc11
+# FLOGGING MARS iPod — RC 3.0.0-rc12
 
 One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc11 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc12 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc11-20261217-wheel: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc12-20261217-nowfit: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 561 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
@@ -18,9 +18,10 @@ One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No B
   LED accents, SVG wheel/lock icons, hairline dividers, flat modern controls.
 - LCD scrolls only from the click wheel / device controls, like a real iPod:
   no LCD swipe, mouse-wheel, scrollbar or browser-page scrolling.
-- Scroll wheel (rc11): rotating the wheel scrolls the display -- selection +
-  list on Menu/All/Christmas/Not Christmas/Videos, screen scroll on Now
-  Playing/Settings/About. Active-pointer tracking (no pointer capture stealing
+- Scroll wheel (rc11/rc12): rotating the wheel scrolls the display --
+  selection + list on Menu/All/Christmas/Not Christmas/Videos, screen scroll
+  on Settings/About. Now Playing NEVER scrolls: fixed fit-to-LCD column,
+  flexible artwork/video, clamped title, one-row controls. Active-pointer tracking (no pointer capture stealing
   button clicks), touch-action none on wheel buttons/center, touch fallback,
   red LED dot orbits the ring as you turn.
 - Features: Now Playing default, All default, shuffle, loop song/playlist,
