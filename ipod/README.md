@@ -1,11 +1,11 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc2
+# FLOGGING MARS iPod — RC 3.0.0-rc3
 
 One model (FM-POD-1), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc2 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc3 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
 - OS auto-updates at startup (no-store fetch, cached offline copy).
 - `gitdisk/index.json` — 561 songs, newest creation date first; updated by
