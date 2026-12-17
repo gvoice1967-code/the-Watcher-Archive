@@ -1,19 +1,23 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc18
+# FLOGGING MARS iPod — RC 3.0.0-rc19
 
 One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc18 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc19 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc18-20261217-listfit: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc19-20261217-eqfix: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 561 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (181), `not-christmas.json` (380), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- EQ fix (rc19): EQ graph connects inside the tap before the song loads
+  (was after play, and any transient play error killed EQ/visualizer for
+  the session); 5 bands 60/230/910/3.6k/14k, lowshelf+peaking+highshelf,
+  ±15 dB with dB readouts, manual slider drag, gains applied live.
 - List fit (rc18): song/video lists measure the LCD and render exactly the
   rows that fit (9 on iPhone 375x812, was a fixed 11 with the bottom 2 rows
   cut off and the last songs selectable below the visible screen); selection
