@@ -9,8 +9,8 @@
 <script>
 // Device shell: model FM-POD-1. Only changes on a virtual-hardware model change (versioned).
 // OS auto-updates at startup; cached copy runs offline.
-(async()=>{const KEY='fm3-os-admin-'+'rc19-20261217-eqfix';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-admin')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
- try{const r=await fetch('../os/admin-os.js?v=rc19-20261217-eqfix',{cache:'no-store'});
+(async()=>{const KEY='fm3-os-admin-'+'rc20-20261217-qcfix';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-admin')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
+ try{const r=await fetch('../os/admin-os.js?v=rc20-20261217-qcfix',{cache:'no-store'});
   if(r.ok){code=await r.text();try{localStorage.setItem(KEY,code)}catch(e){}}}catch(e){}
  if(!code){try{code=localStorage.getItem(KEY)}catch(e){}}
  if(code){document.getElementById('boot').remove();(0,eval)(code)}

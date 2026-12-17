@@ -1,19 +1,27 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc19
+# FLOGGING MARS iPod — RC 3.0.0-rc20
 
 One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc19 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc20 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc19-20261217-eqfix: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc20-20261217-qcfix: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 561 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (181), `not-christmas.json` (380), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- QC fix (rc20): visualizer/video animation loops no longer pile up;
+  song end / lock-screen Next no longer yank you out of browsing; 7s retry
+  covers stalled loads, broken queues stop after one pass, Pause cancels
+  retry; lock-screen play/pause/next/prev correct; progress no longer
+  resets to 0:00 on button presses; shuffle never repeats back-to-back and
+  Prev retraces shuffle history; wheel rotation on Now Playing is volume
+  (persisted); public Settings fits short phones, unlock draft preserved,
+  wrong-key failure shown, key masked; tooltip no longer blocks buttons.
 - EQ fix (rc19): EQ graph connects inside the tap before the song loads
   (was after play, and any transient play error killed EQ/visualizer for
   the session); 5 bands 60/230/910/3.6k/14k, lowshelf+peaking+highshelf,
