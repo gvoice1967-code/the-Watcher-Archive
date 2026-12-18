@@ -1,7 +1,7 @@
 # gitdisk/playlists — default playlists
 
 Stored on git 2026-12-17 (Ralph): the iPod default playlists.
-- `christmas.json` — Christmas, 185 songs
+- `christmas.json` — Christmas, 184 songs
 - `not-christmas.json` — Not Christmas, 394 songs
 - `playlists.json` — manifest the OS reads at startup
 

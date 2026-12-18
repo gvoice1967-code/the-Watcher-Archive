@@ -1,4 +1,4 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc28
+# FLOGGING MARS iPod — RC 3.0.0-rc29
 
 One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
 
@@ -16,12 +16,12 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   client-side gate on static hosting, not server-enforced access control.
   An HTTPS GitHub shell cannot probe the HTTP house mirror (mixed
   content), so off-net admin uses login; local-served shells auto-admin.
-- OS auto-updates at startup (cache-bust build rc28-20261217-settings-fit-header: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
-- `gitdisk/index.json` — 579 songs, newest creation date first; updated by
+- OS auto-updates at startup (cache-bust build rc29-20261217-trash-sewthisizz-904: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- `gitdisk/index.json` — 578 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
-  (185), `not-christmas.json` (394), `playlists.json` manifest;
+  (184), `not-christmas.json` (394), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
 - rc27 (Ralph): "Don't put visualizer in a smaller video window;
   playback screen is the video; no duplication of main visualizer,
