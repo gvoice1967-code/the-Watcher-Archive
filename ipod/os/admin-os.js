@@ -64,16 +64,16 @@ input{-webkit-user-select:text;user-select:text}
 #pod{transition:box-shadow .6s ease,border-color .6s ease}
 body.src-github #pod{border-color:#7b4dff;
  box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.28),
-  inset 0 -16px 30px rgba(0,0,0,.8),0 0 34px rgba(139,92,246,.55),0 0 90px rgba(139,92,246,.28)}
+  inset 0 -16px 30px rgba(0,0,0,.8),0 0 10px rgba(139,92,246,.65),0 0 22px rgba(139,92,246,.30)}
 body.src-house #pod{border-color:#22c55e;
  box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.28),
-  inset 0 -16px 30px rgba(0,0,0,.8),0 0 34px rgba(34,197,94,.55),0 0 90px rgba(34,197,94,.28)}
+  inset 0 -16px 30px rgba(0,0,0,.8),0 0 10px rgba(34,197,94,.65),0 0 22px rgba(34,197,94,.30)}
 body.src-loading #pod{border-color:#facc15;
  box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.28),
-  inset 0 -16px 30px rgba(0,0,0,.8),0 0 34px rgba(250,204,21,.60),0 0 90px rgba(250,204,21,.30)}
+  inset 0 -16px 30px rgba(0,0,0,.8),0 0 10px rgba(250,204,21,.70),0 0 22px rgba(250,204,21,.32)}
 body.src-cache #pod{border-color:#ff2d2d;
  box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.20),
-  inset 0 -16px 30px rgba(0,0,0,.8),0 0 34px rgba(255,45,45,.65),0 0 90px rgba(255,45,45,.32)}
+  inset 0 -16px 30px rgba(0,0,0,.8),0 0 10px rgba(255,45,45,.70),0 0 22px rgba(255,45,45,.32)}
 .batt{display:inline-block;position:relative;width:22px;height:11px;margin-left:8px;vertical-align:-1px;
  border:1px solid #5d6776;border-radius:3px}
 .batt i{position:absolute;top:1.5px;bottom:1.5px;left:1.5px;right:6px;background:#d7dee9;border-radius:1px}
