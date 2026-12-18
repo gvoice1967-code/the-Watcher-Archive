@@ -17,12 +17,12 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   Security note: this is a client-side gate on static hosting, not
   server-enforced access control.
 - OS auto-updates at startup (cache-bust build rc33-20261218-no-admin-public: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
-- `gitdisk/index.json` — 598 songs, newest creation date first; updated by
+- `gitdisk/index.json` — 604 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `newest-10.json`
-  (10), `christmas.json` (184),
-  `not-christmas.json` (414), `playlists.json` manifest;
+  (10), `christmas.json` (188),
+  `not-christmas.json` (416), `playlists.json` manifest;
   both OS editions load them at startup (Newest 10 / Christmas / Not
   Christmas in Menu > Playlists).
 - rc33 (Ralph 2026-12-18): admin removed from the public release
