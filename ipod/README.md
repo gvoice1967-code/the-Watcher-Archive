@@ -20,12 +20,12 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   An HTTPS GitHub shell cannot probe the HTTP house mirror (mixed
   content), so off-net admin uses login; local-served shells auto-admin.
 - OS auto-updates at startup (cache-bust build rc32-20261218-newest-10: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
-- `gitdisk/index.json` — 578 songs, newest creation date first; updated by
+- `gitdisk/index.json` — 598 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `newest-10.json`
   (10), `christmas.json` (184),
-  `not-christmas.json` (394), `playlists.json` manifest;
+  `not-christmas.json` (414), `playlists.json` manifest;
   both OS editions load them at startup (Newest 10 / Christmas / Not
   Christmas in Menu > Playlists).
 - rc32 (Ralph 2026-12-18): built-in Newest 10 playlist on all OS
