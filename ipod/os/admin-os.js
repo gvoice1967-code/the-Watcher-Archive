@@ -68,6 +68,9 @@ body.src-github #pod{border-color:#7b4dff;
 body.src-house #pod{border-color:#22c55e;
  box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.28),
   inset 0 -16px 30px rgba(0,0,0,.8),0 0 34px rgba(34,197,94,.55),0 0 90px rgba(34,197,94,.28)}
+body.src-loading #pod{border-color:#facc15;
+ box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.28),
+  inset 0 -16px 30px rgba(0,0,0,.8),0 0 34px rgba(250,204,21,.60),0 0 90px rgba(250,204,21,.30)}
 body.src-cache #pod{border-color:#ff2d2d;
  box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.20),
   inset 0 -16px 30px rgba(0,0,0,.8),0 0 34px rgba(255,45,45,.65),0 0 90px rgba(255,45,45,.32)}
@@ -333,17 +336,25 @@ function paintSrcBar(){document.body.className=SRC.cached?'src-cache':(SRC.role=
  const e=$('#srcBar');if(!e)return;e.textContent=srcShort();
  e.className=SRC.cached?'cache':(SRC.role==='primary'?'':'mirror');
  e.title=SRC.cached?'Offline — all servers down, cached OS':('Server: '+SRC.name+' ('+SRC.role+') · GitHub primary, house mirror')}
+/* rc23 (Ralph): YELLOW edge glow while loading a song / waiting on
+   network (source test, index fetch, buffering/retry); transient,
+   returns to source color (purple/green/red) when done. */
+let loadDepth=0;
+function setLoading(on){loadDepth=Math.max(0,loadDepth+(on?1:-1));
+ if(loadDepth>0){document.body.className='src-loading';
+  const e=$('#srcBar');if(e){e.textContent='Loading';e.className='mirror'}}
+ else paintSrcBar()}
 async function testSource(src){try{const c=new AbortController();
   const t=setTimeout(()=>c.abort(),2500);
   const r=await fetch(src.base+'health.json?ts='+Date.now(),{cache:'no-store',signal:c.signal});
   clearTimeout(t);return r.ok}catch(e){return false}}
-async function pickSource(){for(const src of (CFG.sources||[])){
+async function pickSource(){setLoading(true);try{for(const src of (CFG.sources||[])){
    if(await testSource(src)){SRC={...src,cached:false};store.set('source',src.name);paintSrcBar();return SRC}}
-  SRC={...SRC,cached:true};paintSrcBar();return SRC}
+  SRC={...SRC,cached:true};paintSrcBar();return SRC}finally{setLoading(false)}}
 paintSrcBar();
 setInterval(async()=>{const before=SRC.name+'|'+!!SRC.cached;await pickSource();
   if(SRC.name+'|'+!!SRC.cached!==before){tip('Source: '+srcShort()+' — '+SRC.name+(SRC.role==='primary'?' (primary)':' (mirror)'));load()}},300000);
-async function load(){
+async function load(){setLoading(true);try{
  await pickSource();
  if(CFG.locked){songs=CFG.demo.map(d=>({...d,demo:true,date:'Demo'}))}
  try{const r=await fetch(SRC.base+'gitdisk/index.json?v='+CFG.build,{cache:'no-store'});const idx=await r.json();
@@ -356,7 +367,7 @@ async function load(){
    playlists[pl.id]=d;}}catch(e){playlists=null}
  if(CFG.locked&&!unlocked){try{const em=store.get('email',''),key=store.get('key','');
    if(em&&key&&await checkGrant(em,key))unlock(false);}catch(e){}}
- if(!(au.src||wantPlay||playing)){queue=songs.slice();qi=0}render();} /* rc21: index arriving late must not reset a song already started */
+ if(!(au.src||wantPlay||playing)){queue=songs.slice();qi=0}render();}finally{setLoading(false)}} /* rc21: index arriving late must not reset a song already started */
 async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));
  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 async function checkGrant(em,key){const r=await fetch(SRC.base+'gitdisk/access.json?v='+CFG.build,{cache:'no-store'});
@@ -377,17 +388,17 @@ async function playAt(i,auto=false,stay=false){unlockAudio();if(!queue.length)re
  qi=(i+queue.length)%queue.length;
  const s=queue[qi],seq=++playSeq;wantPlay=true;retries=0;if(!stay)screen='now';if(screen==='now')render();
  setErr('Loading…');
- const start=Date.now();
+ const start=Date.now();if(!window._playLoad){window._playLoad=true;setLoading(true)}
  const attempt=async()=>{if(seq!==playSeq)return;
   try{unlockAudio();au.crossOrigin='anonymous';
    au.src=s.demo?await demoUrl(s):s.url;if(seq!==playSeq)return;au.load();
    await Promise.race([au.play(),new Promise((_,rej)=>setTimeout(()=>rej(new Error('stall')),Math.max(1,7000-(Date.now()-start))))]);
    if(seq!==playSeq)return;
-   unlockAudio();applyEq();playing=true;failStreak=0;setErr('');media(s);if(screen==='now')render()}
+   unlockAudio();applyEq();playing=true;failStreak=0;setErr('');if(window._playLoad){window._playLoad=false;setLoading(false)}media(s);if(screen==='now')render()}
   catch(e){if(seq!==playSeq)return;
    if(Date.now()-start<7000){retries++;setErr('Retrying… ('+retries+')');
      loadTimer=setTimeout(attempt,1200)}
-    else{playing=false;setErr('Could not load “'+s.title+'”.');failStreak++;
+    else{playing=false;if(window._playLoad){window._playLoad=false;setLoading(false)}setErr('Could not load “'+s.title+'”.');failStreak++;
      if(auto&&failStreak<queue.length)playAt(qi+1,true,stay);else if(screen==='now')render()}}};
  clearTimeout(loadTimer);attempt()}
 function media(s){if('mediaSession'in navigator){navigator.mediaSession.metadata=
