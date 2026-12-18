@@ -1,4 +1,4 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc27
+# FLOGGING MARS iPod — RC 3.0.0-rc28
 
 One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
 
@@ -16,7 +16,7 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   client-side gate on static hosting, not server-enforced access control.
   An HTTPS GitHub shell cannot probe the HTTP house mirror (mixed
   content), so off-net admin uses login; local-served shells auto-admin.
-- OS auto-updates at startup (cache-bust build rc27-20261217-one-visualizer: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc28-20261217-settings-fit-header: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 579 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
