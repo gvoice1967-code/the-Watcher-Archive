@@ -1,19 +1,27 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc22
+# FLOGGING MARS iPod — RC 3.0.0-rc23
 
 One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc22 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc23 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc22-20261217-github-primary-local-mirror: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc23-20261217-statusbar-server-desktop-scroll: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 579 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (185), `not-christmas.json` (394), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- rc23 (Ralph): little status bar indicates the live server (GitHub /
+  House / House TS / Cache pill, updates on re-test/failover; Settings
+  source line retained). Desktop accommodation: viewport >=900px with
+  hover+fine pointer gives song/video lists real scroll (scrollbar,
+  mouse wheel, drag; full list rendered, selection kept visible);
+  phone behavior unchanged (wheel-driven window, Now Playing never
+  scrolls). Default All/Christmas/Not Christmas/Videos newest first
+  by song creation date (index sorted desc; OS re-sorts defensively).
 - Dual-source (rc22, Ralph): GitHub is PRIMARY, Ralph's house Mac site
   (Apache :8081) is the MIRROR. Shell and OS test GitHub first (2.5s
   health-file timeout), fall to the house mirror when GitHub does not
