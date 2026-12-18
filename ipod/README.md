@@ -3,6 +3,9 @@
 One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
 
 - Canonical entry: `ipod/` (GitHub prime; house Mac mirror same path).
+- Cloned demo device: `ipod-demo/` parallels this release in every way
+  except all songs are unlocked with no identity gate (Ralph 2026-12-18):
+  https://gvoice1967-code.github.io/the-Watcher-Archive/ipod-demo/
   No separate admin/public links. Old paths (`public/`, `mine/`, `admin/`,
   `black/`) serve the same single device for backward compatibility only.
 - `os/device-os.js` — one OS decides identity: Admin (local net) when
