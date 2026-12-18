@@ -3,7 +3,9 @@
 One generated video per MP3 (579 videos), loaded 2026-12-17.
 Each `<n>.fmvid` recipe defines that song's video: animated cover pan/zoom,
 FLOGGING MARS logo, title overlay, visualizer, synced to the MP3.
-The admin OS renders and plays these in its Videos menu (real-iPod style);
-the public OS has no Videos menu and ignores video entries.
+rc24: video is the Now Playing display itself on both twins, no
+Video/Music toggle and no Videos menu option; it just is. Recipes
+stay admin access; the public canvas renders from cover art and
+locked public limits (demos only until unlock) are unchanged.
 Index: `../index.json` carries a `video` object per song; `videos.json`
 here is the video manifest. MP4 export of any/all: backend make_videos.py.
