@@ -1,4 +1,4 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc32
+# FLOGGING MARS iPod — RC 3.0.0-rc33
 
 One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
 
@@ -8,18 +8,15 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   https://gvoice1967-code.github.io/the-Watcher-Archive/ipod-demo/
   No separate admin/public links. Old paths (`public/`, `mine/`, `admin/`,
   `black/`) serve the same single device for backward compatibility only.
-- `os/device-os.js` — one OS decides identity: Admin (local net) when
-  served from house LAN/Tailscale/localhost (anyone on house Wi-Fi or
-  Tailscale gets admin — Ralph's stated intent for Tanya, household and
-  invited guests); Admin (login) with the admin email + password
-  (SHA-256 hash check only, password never stored in plaintext);
-  Supporter unlocked with donation email+key; otherwise Locked demos
-  (3 demo MP3s embedded via `public/bundled-*.js`). Settings shows the
-  identity state with sign-in/sign-out. Security note: this is a
-  client-side gate on static hosting, not server-enforced access control.
-  An HTTPS GitHub shell cannot probe the HTTP house mirror (mixed
-  content), so off-net admin uses login; local-served shells auto-admin.
-- OS auto-updates at startup (cache-bust build rc32-20261218-newest-10: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- `os/device-os.js` — public identity (rc33, Ralph 2026-12-18): NO
+  admin on the public release — no local-net admin, no admin login,
+  no passkey. Supporter unlocked with donation email+key; otherwise
+  Locked demos (3 demo MP3s embedded via `public/bundled-*.js`).
+  Settings shows the identity state with supporter sign-in/sign-out.
+  The cloned demo needs no admin either: all songs unlocked.
+  Security note: this is a client-side gate on static hosting, not
+  server-enforced access control.
+- OS auto-updates at startup (cache-bust build rc33-20261218-no-admin-public: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 598 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
@@ -28,6 +25,10 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   `not-christmas.json` (414), `playlists.json` manifest;
   both OS editions load them at startup (Newest 10 / Christmas / Not
   Christmas in Menu > Playlists).
+- rc33 (Ralph 2026-12-18): admin removed from the public release
+  (above); demo kept all-unlocked. Songs, playlists (incl. Newest 10
+  and My Playlists), background audio, EQ, visualizer and counts
+  untouched.
 - rc32 (Ralph 2026-12-18): built-in Newest 10 playlist on all OS
   editions (release + cloned demo; house mirror via prime OS / mirror
   copy). Dynamic: computed live from the loaded index every render,
