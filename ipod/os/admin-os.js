@@ -179,6 +179,12 @@ h3 small{color:#7d8798;font-size:12px;font-weight:500}
 .vizstyles button{min-height:36px;border-radius:9px;border:1px solid #2a3342;color:#dbe2ee;font-size:12px;padding:4px 2px;line-height:1.15;font-weight:600;cursor:pointer;background:#12161e}
 .screenFit{height:100%;display:flex;flex-direction:column;min-height:0;overflow:hidden}
 .listWin{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.listHead{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:none}
+.listHead h3{margin:0 2px 6px}
+#sortSel{flex:none;appearance:none;-webkit-appearance:none;background:#171d28 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6'%3E%3Cpath d='M1 1l3.5 3.5L8 1' stroke='%23ff8a8a' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") no-repeat right 9px center;
+ color:#f4f7fc;border:1px solid #3a4454;border-radius:999px;font-size:12px;font-weight:700;
+ padding:5px 24px 5px 11px;margin-bottom:6px;cursor:pointer;touch-action:manipulation}
+#sortSel:focus{outline:none;border-color:#c81e1e;box-shadow:0 0 0 3px rgba(200,30,30,.25)}
 /* rc23 (Ralph): desktop accommodation. Wide viewport + mouse/trackpad:
    song/video lists get REAL scroll (scrollbar, mouse wheel, drag);
    phone behavior unchanged (wheel-driven selection window, no LCD
@@ -293,6 +299,24 @@ const DESKTOP=()=>window.matchMedia('(min-width:900px) and (hover:hover) and (po
 function srcShort(){if(SRC.cached)return'Cache';
  if(SRC.name==='GitHub')return'GitHub';
  if(/Tailscale/.test(SRC.name))return'House TS';return'House'}
+/* rc23 (Ralph): clean list sorting. Default newest first by song
+   creation date; choice persists globally; playing queue untouched. */
+let sortMode=store.get('sort','newest');
+if(!['newest','oldest','az','za'].includes(sortMode))sortMode='newest';
+function sortedSongs(list){const a=list.slice();
+ if(sortMode==='oldest')a.sort((x,y)=>String(x.date||'').localeCompare(String(y.date||''))||(x.n-y.n));
+ else if(sortMode==='az')a.sort((x,y)=>String(x.title).localeCompare(String(y.title),undefined,{sensitivity:'base'})||(x.n-y.n));
+ else if(sortMode==='za')a.sort((x,y)=>String(y.title).localeCompare(String(x.title),undefined,{sensitivity:'base'})||(x.n-y.n));
+ else a.sort((x,y)=>String(y.date||'').localeCompare(String(x.date||''))||(y.n-x.n));
+ return a}
+function sortControl(){return `<select id="sortSel" aria-label="Sort songs">
+ <option value="newest" ${sortMode==='newest'?'selected':''}>Newest first</option>
+ <option value="oldest" ${sortMode==='oldest'?'selected':''}>Oldest first</option>
+ <option value="az" ${sortMode==='az'?'selected':''}>Title A-Z</option>
+ <option value="za" ${sortMode==='za'?'selected':''}>Title Z-A</option></select>`}
+function bindSort(){const e=$('#sortSel');if(!e)return;
+ e.onchange=()=>{sortMode=e.value;store.set('sort',sortMode);sel=0;
+  tip('Sort: '+e.options[e.selectedIndex].text);render()}}
 function paintSrcBar(){const e=$('#srcBar');if(!e)return;e.textContent=srcShort();
  e.className=SRC.cached?'cache':(SRC.role==='primary'?'':'mirror');
  e.title='Server: '+SRC.name+' ('+(SRC.cached?'cached, no server answered':SRC.role)+') · GitHub primary, house mirror'}
@@ -460,16 +484,18 @@ function renderInner(){const v=$('#view');if(!v)return;
   bindRows(it=>{if(it.go==='shuffle'){shuffle=!shuffle;store.set('shuffle',shuffle);render()}
    else{screen=it.go;sel=0;render()}});return}
  if(screen==='all'||screen==='xmas'||screen==='notxmas'){
-  const list=screen==='all'?songs:playlistSongs(screen==='xmas'?'christmas':'not-christmas');
+  const list=sortedSongs(screen==='all'?songs:playlistSongs(screen==='xmas'?'christmas':'not-christmas'));
   const ttl=screen==='all'?'All Songs':screen==='xmas'?'Christmas':'Not Christmas';
-  v.innerHTML=`<div class="screenFit"><h3>${ttl} <small>(newest first)</small></h3><div class="listWin">`+
+  v.innerHTML=`<div class="screenFit"><div class="listHead"><h3>${ttl}</h3>${sortControl()}</div><div class="listWin">`+
    (list.length?rows(list.map(s=>({label:s.title,sub:fmt(s.dur),s})))
     :'<p>No songs here yet'+(CFG.locked&&!unlocked?' — unlock in Settings for the full playlist.':'.')+'</p>')+'</div></div>';
+  bindSort();
   bindRows(it=>{queue=list.slice();playAt(list.indexOf(it.s),true)});
   return}
- if(screen==='videos'&&CFG.videos){const list=songs.filter(x=>x.video);
-  v.innerHTML='<div class="screenFit"><h3>Videos <small>(newest first)</small></h3><div class="listWin">'+
+ if(screen==='videos'&&CFG.videos){const list=sortedSongs(songs.filter(x=>x.video));
+  v.innerHTML='<div class="screenFit"><div class="listHead"><h3>Videos</h3>'+sortControl()+'</div><div class="listWin">'+
    rows(list.map(x=>({label:x.title,sub:fmt(x.dur),s:x})))+'</div></div>';
+  bindSort();
   bindRows(it=>{queue=list.slice();playVideoAt(list.indexOf(it.s))});
   return}
  if(screen==='settings'){const eqv=store.get('eqv',[0,0,0,0,0]);

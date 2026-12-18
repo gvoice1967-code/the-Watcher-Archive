@@ -14,6 +14,10 @@ One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No B
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (185), `not-christmas.json` (394), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- rc23 sort (Ralph): clean sort pill on All/Christmas/Not Christmas/
+  Videos lists (header right): Newest first (default, creation date),
+  Oldest first, Title A-Z, Title Z-A; persists globally in local
+  storage, tap/click + wheel friendly, playing queue untouched.
 - rc23 (Ralph): little status bar indicates the live server (GitHub /
   House / House TS / Cache pill, updates on re-test/failover; Settings
   source line retained). Desktop accommodation: viewport >=900px with
