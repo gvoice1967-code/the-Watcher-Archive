@@ -1,4 +1,4 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc26
+# FLOGGING MARS iPod — RC 3.0.0-rc27
 
 One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
 
@@ -16,13 +16,18 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   client-side gate on static hosting, not server-enforced access control.
   An HTTPS GitHub shell cannot probe the HTTP house mirror (mixed
   content), so off-net admin uses login; local-served shells auto-admin.
-- OS auto-updates at startup (cache-bust build rc26-20261217-pulse-glow: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc27-20261217-one-visualizer: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 579 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (185), `not-christmas.json` (394), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- rc27 (Ralph): "Don't put visualizer in a smaller video window;
+  playback screen is the video; no duplication of main visualizer,
+  only one" — visualizer rendering removed from inside the video
+  canvas entirely (animated cover/logo/title/progress only); the single
+  main visualizer remains below Now Playing with its styles/settings.
 - rc26 (Ralph): "Pulse the edge glow to the music" — the thin source-color
   edge glow (purple GitHub / green house / red all-down / yellow loading,
   color meaning unchanged) breathes with the playing music via the shared
@@ -33,7 +38,7 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   a gentle breathing fallback runs only while playing. EQ, visualizer and
   background audio share the same graph and are unchanged.
 - rc25 (Ralph): one device/one link (above); video is the Now Playing display itself
-  (animated cover pan/zoom, FLOGGING MARS logo, title, visualizer,
+  (animated cover pan/zoom, FLOGGING MARS logo, title, progress;
   synced to the MP3). No Video/Music toggle, no Videos menu option;
   it just is. Full button remains. Visualizer settings remain.
   Locked limits: demos only until admin/supporter identity, canvas
