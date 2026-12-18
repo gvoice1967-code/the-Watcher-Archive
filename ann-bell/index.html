@@ -226,6 +226,7 @@ figure{margin:0}
         <iframe id="player" title="Ann Bell video player" src="about:blank"
           referrerpolicy="strict-origin-when-cross-origin"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+        <video id="playerMp4" title="Ann Bell video player" controls playsinline preload="none" style="display:none;width:100%;height:100%;background:#000"></video>
       </div>
       <div class="now">
         <div class="label" id="nowLabel">Now playing</div>
@@ -272,6 +273,18 @@ var VIDEOS = [
     meta:"The Church Studio · Ann Bell & The Tulsa Sound on the bill", badge:"Festival" },
   { id:"Ac-aP5Jgk7E", group:"ann", title:"The Church Studio — the house Leon built",
     meta:"The Church Studio · featuring Ann, Queen of the Tulsa Sound", badge:"The Church" },
+  { id:"Fl6Mb6oJG3o", group:"ann", title:"Ann Bell Fondly Recalls Leon Russell Playing a Classical Piece",
+    meta:"The Church Studio · Ann remembering Leon", badge:"Interview" },
+  { id:"Am4rOY0dJbg", group:"ann", title:"MOJOFest 2017 — Ann Bell & The Late Night Orchestra",
+    meta:"Lil Mojo Stage, Tulsa · April 22, 2017 · live", badge:"Live" },
+  { id:"0-juchOyWKE", group:"ann", title:"Leon Russell & The GAP Band — The Midnight Special",
+    meta:"1974 TV · Ann among the backup singers", badge:"Archive" },
+  { id:"DjU-7MiggHg", group:"ann", title:"Lay Down Sally — Marcy Levy with Tulsa musicians",
+    meta:"April 16, 2016 · Ann Nicholson with Pamela Thompson Pickett", badge:"Live" },
+  { id:"yVzbB6GS-1k", group:"ann", title:"The Man in Bronze — Making of the Leon Russell Statue",
+    meta:"Church Studio Films · Ann among the Legends appearances", badge:"Film" },
+  { src:"https://annbellandthetulsasound.com/wp-content/uploads/ABTS.mp4", group:"ann", title:"Ann Bell and the Tulsa Sound — official site video",
+    meta:"annbellandthetulsasound.com · plays right here", badge:"Official" },
   { id:"mIrh3X4d9kQ", group:"ralph", title:"Mercy Came Running — FLOGGING MARS",
     meta:"From Ralph's Ann project · the pair chosen for Ann's page", badge:"For Ann" }
 ];
@@ -298,7 +311,7 @@ var INTERVIEWS = [
 ];
 
 var PROJECT = [
-  { title:"Mercy Came Running", meta:"FLOGGING MARS · in the playlist — press to play", video:8 },
+  { title:"Mercy Came Running", meta:"FLOGGING MARS · in the playlist — press to play", video:14 },
   { title:"The Night Heaven Came Down", meta:"Chosen with Mercy Came Running as the pair for Ann's page",
     body:"One half of the pair chosen for Ann's page, alongside Mercy Came Running. Made with Ann in mind — heartfelt worship, the kind she has always encouraged." },
   { title:"Christmas Lites (take 2)", meta:"Posted straight to Ann's wall",
@@ -313,7 +326,7 @@ var PROJECT = [
 
 var HOME = [
   { title:"Videos", meta:"Ann on stage & on camera", go:"videos" },
-  { title:"Playlist", meta:"All 9, start to finish", go:"playlist" },
+  { title:"Playlist", meta:"All 15, start to finish", go:"playlist" },
   { title:"Interviews & Reading", meta:"Her voice off the stage", go:"interviews" },
   { title:"Her Story", meta:"Tulsa, Leon & the Queen", go:"story" },
   { title:"Ralph's Ann Project", meta:"Songs made for Ann", go:"project" },
@@ -406,7 +419,7 @@ function renderHome(keepSel) {
 var LIST_DEFS = {
   videos:     { title:"Videos", sub:"Ann on stage & on camera — pick one, it plays right here.",
                 items:function(){ return VIDEOS.filter(function(v){return v.group==="ann";}); } },
-  playlist:   { title:"Playlist", sub:"All 9 in order — Ann first, then Mercy Came Running for her.",
+  playlist:   { title:"Playlist", sub:"All 15 in order — Ann first, then Mercy Came Running for her.",
                 items:function(){ return VIDEOS; } },
   interviews: { title:"Interviews & Reading", sub:"Her voice off the stage, too — plus one she wrote herself.",
                 items:function(){ return INTERVIEWS; } },
@@ -440,24 +453,35 @@ function playVideo(idx, q) {
   videoIdx = idx; queue = q.slice();
   var v = VIDEOS[idx];
   playing = true;
-  $("player").src = "https://www.youtube.com/embed/" + v.id +
-    "?rel=0&autoplay=1&enablejsapi=1&playsinline=1&modestbranding=1&origin=" + encodeURIComponent(location.origin);
+  var mp4 = $("playerMp4");
+  if (v.src) {
+    $("player").src = "about:blank"; $("player").style.display = "none";
+    mp4.style.display = "block"; mp4.src = v.src; mp4.play().catch(function(){});
+  } else {
+    mp4.pause(); mp4.removeAttribute("src"); mp4.load(); mp4.style.display = "none";
+    $("player").style.display = "block";
+    $("player").src = "https://www.youtube.com/embed/" + v.id +
+      "?rel=0&autoplay=1&enablejsapi=1&playsinline=1&modestbranding=1&origin=" + encodeURIComponent(location.origin);
+  }
   $("player").title = v.title;
   $("nowTitle").textContent = v.title;
   $("nowSub").textContent = v.meta;
   $("nowLabel").textContent = v.group === "ralph" ? "For Ann — from Ralph" : "Now playing";
-  $("nowLink").href = "https://www.youtube.com/watch?v=" + v.id;
+  $("nowLink").href = v.src ? "https://annbellandthetulsasound.com/" : "https://www.youtube.com/watch?v=" + v.id;
   var pos = queue.indexOf(idx);
   show("video", "Now Playing", (pos+1) + " of " + queue.length);
 }
 function stopVideo() {
   playing = false;
   $("player").src = "about:blank";
+  var mp4 = $("playerMp4"); mp4.pause(); mp4.removeAttribute("src"); mp4.load();
   $("playState").textContent = "";
 }
 function togglePlay() {
   if (view !== "video") { select(); return; }
   playing = !playing;
+  var mp4 = $("playerMp4");
+  if (mp4.style.display !== "none" && mp4.src) { if (playing) mp4.play().catch(function(){}); else mp4.pause(); }
   try {
     $("player").contentWindow.postMessage(JSON.stringify({
       event:"command", func: playing ? "playVideo" : "pauseVideo", args:[]
