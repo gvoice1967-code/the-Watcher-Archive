@@ -1,4 +1,4 @@
-# FLOGGING MARS iPod Demo — RC 3.0.0-rc30
+# FLOGGING MARS iPod Demo — RC 3.0.0-rc31
 
 Cloned demo device (Ralph 2026-12-18). It parallels the release iPod
 (`ipod/`, model FM-POD-1, Black Metallic LED) in every way — same OS

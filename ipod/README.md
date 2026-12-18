@@ -1,4 +1,4 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc30
+# FLOGGING MARS iPod — RC 3.0.0-rc31
 
 One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
 
@@ -19,13 +19,21 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   client-side gate on static hosting, not server-enforced access control.
   An HTTPS GitHub shell cannot probe the HTTP house mirror (mixed
   content), so off-net admin uses login; local-served shells auto-admin.
-- OS auto-updates at startup (cache-bust build rc30-20261218-bg-audio-passkey: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc31-20261218-my-playlists: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 578 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (184), `not-christmas.json` (394), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- rc31 (Ralph 2026-12-18): My Playlists, like a real iPod. Menu >
+  Playlists: create and name your own playlists, add songs (search +
+  tap to add/remove, order added is play order), remove and reorder
+  (Edit: select, Move Up/Down, Remove), rename, delete; Now Playing
+  "+ Playlist" adds the current song. Stored only on the device
+  (localStorage, separate for release and demo), resolving song
+  numbers against the live index; default Christmas / Not Christmas
+  playlists and everything else untouched. Counts unchanged.
 - rc30 (Ralph 2026-12-18): background audio fix + passkey. iOS suspends
   the WebAudio EQ/visualizer graph on lock/background (music showed
   playing, went silent); foreground keeps au through the graph, hidden
