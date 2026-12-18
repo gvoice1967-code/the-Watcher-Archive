@@ -9,7 +9,7 @@
 <script>
 // Device shell: model FM-POD-1. Only changes on a virtual-hardware model change (versioned).
 // OS auto-updates at startup; cached copy runs offline.
-(async()=>{const KEY='fm3-os-one-'+'rc29-20261217-trash-sewthisizz-904';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
+(async()=>{const KEY='fm3-os-one-'+'rc30-20261218-bg-audio-passkey';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
  /* rc22 (Ralph): GitHub PRIMARY, house Mac site MIRROR. OS fetch order:
     GitHub, house LAN, house Tailscale, same-host relative, then cache.
     From an HTTPS GitHub shell the HTTP house fetch is mixed-content
@@ -18,7 +18,7 @@
  for(const u of ['https://gvoice1967-code.github.io/the-Watcher-Archive/ipod/os/device-os.js?ts='+Date.now(),
   'http://192.168.40.168:8081/ipod/os/device-os.js?ts='+Date.now(),
   'http://100.94.195.85:8081/ipod/os/device-os.js?ts='+Date.now(),
-  'os/device-os.js?ts='+Date.now(),'../os/device-os.js?ts='+Date.now(),'os/device-os.js?v=rc29-20261217-trash-sewthisizz-904','../os/device-os.js?v=rc29-20261217-trash-sewthisizz-904']){
+  'os/device-os.js?ts='+Date.now(),'../os/device-os.js?ts='+Date.now(),'os/device-os.js?v=rc30-20261218-bg-audio-passkey','../os/device-os.js?v=rc30-20261218-bg-audio-passkey']){
   try{const r=await fetch(u,{cache:'no-store'});
    if(r.ok){code=await r.text();try{localStorage.setItem(KEY,code)}catch(e){}break}}catch(e){}}
  if(!code){try{code=localStorage.getItem(KEY)}catch(e){}}
