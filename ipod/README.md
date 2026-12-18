@@ -1,19 +1,28 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc21
+# FLOGGING MARS iPod — RC 3.0.0-rc22
 
 One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
 
 - `public/` locked public device · `mine/` unlocked admin device (separate addresses).
   Device shells only change on a versioned model change.
 - `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc21 (admin),
+  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc22 (admin),
   full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc21-20261217-unbreak: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
-- `gitdisk/index.json` — 565 songs, newest creation date first; updated by
+- OS auto-updates at startup (cache-bust build rc22-20261217-github-primary-local-mirror: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- `gitdisk/index.json` — 579 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
-  (183), `not-christmas.json` (382), `playlists.json` manifest;
+  (185), `not-christmas.json` (394), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
+- Dual-source (rc22, Ralph): GitHub is PRIMARY, Ralph's house Mac site
+  (Apache :8081) is the MIRROR. Shell and OS test GitHub first (2.5s
+  health-file timeout), fall to the house mirror when GitHub does not
+  respond, re-test on startup and every 5 minutes, and return to GitHub
+  when it answers; Settings shows the live source. Index/playlists/
+  access/demo chunks follow the chosen source; MP3 URLs are absolute.
+  Limit: an HTTPS GitHub shell cannot fetch the HTTP house mirror
+  (mixed content) until DDNS+HTTPS; locally served shells test GitHub
+  fine; cached OS covers both-down.
 - Unbreak (rc21): shell fetches the current OS with a timestamp query (a
   cached shell no longer pins its own old build forever, which left the
   white/old iPod in place); wheel volume is visible in Now Playing
