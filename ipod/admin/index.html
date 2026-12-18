@@ -3,22 +3,22 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta http-equiv="Cache-Control" content="no-cache,no-store,must-revalidate">
 <meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
-<meta name="apple-mobile-web-app-title" content="FLOGGING MARS iPod (admin)">
-<title>FLOGGING MARS iPod (admin)</title><style>body{margin:0;min-height:100dvh;background:radial-gradient(120% 90% at 50% 0%,#1b1e25,#000 72%)}</style></head><body>
+<meta name="apple-mobile-web-app-title" content="FLOGGING MARS iPod">
+<title>FLOGGING MARS iPod</title><style>body{margin:0;min-height:100dvh;background:radial-gradient(120% 90% at 50% 0%,#1b1e25,#000 72%)}</style></head><body>
 <div id="boot" style="font-family:-apple-system,Helvetica,Arial,sans-serif;text-align:center;padding:40px;color:#eef2f8;font-weight:700;letter-spacing:.06em">FLOGGING MARS iPod<br><small style="color:#7d8798;font-weight:500;letter-spacing:.04em">Model FM-POD-1 · Black Metallic LED · checking for OS update…</small></div>
 <script>
 // Device shell: model FM-POD-1. Only changes on a virtual-hardware model change (versioned).
 // OS auto-updates at startup; cached copy runs offline.
-(async()=>{const KEY='fm3-os-admin-'+'rc24-20261217-video-display-default';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-admin')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
+(async()=>{const KEY='fm3-os-one-'+'rc25-20261217-one-device-admin';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
  /* rc22 (Ralph): GitHub PRIMARY, house Mac site MIRROR. OS fetch order:
     GitHub, house LAN, house Tailscale, same-host relative, then cache.
     From an HTTPS GitHub shell the HTTP house fetch is mixed-content
     blocked and simply falls through until DDNS+HTTPS; locally served
     shells can reach GitHub. rc21: timestamp query, no pinned build. */
- for(const u of ['https://gvoice1967-code.github.io/the-Watcher-Archive/ipod/os/admin-os.js?ts='+Date.now(),
-  'http://192.168.40.168:8081/ipod/os/admin-os.js?ts='+Date.now(),
-  'http://100.94.195.85:8081/ipod/os/admin-os.js?ts='+Date.now(),
-  '../os/admin-os.js?ts='+Date.now(),'../os/admin-os.js?v=rc24-20261217-video-display-default']){
+ for(const u of ['https://gvoice1967-code.github.io/the-Watcher-Archive/ipod/os/device-os.js?ts='+Date.now(),
+  'http://192.168.40.168:8081/ipod/os/device-os.js?ts='+Date.now(),
+  'http://100.94.195.85:8081/ipod/os/device-os.js?ts='+Date.now(),
+  'os/device-os.js?ts='+Date.now(),'../os/device-os.js?ts='+Date.now(),'os/device-os.js?v=rc25-20261217-one-device-admin','../os/device-os.js?v=rc25-20261217-one-device-admin']){
   try{const r=await fetch(u,{cache:'no-store'});
    if(r.ok){code=await r.text();try{localStorage.setItem(KEY,code)}catch(e){}break}}catch(e){}}
  if(!code){try{code=localStorage.getItem(KEY)}catch(e){}}

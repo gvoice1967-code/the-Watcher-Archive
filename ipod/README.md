@@ -1,24 +1,33 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc24
+# FLOGGING MARS iPod — RC 3.0.0-rc25
 
-One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No BIOS.
+One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
 
-- `public/` locked public device · `mine/` unlocked admin device (separate addresses).
-  Device shells only change on a versioned model change.
-- `os/public-os.js` (3 demo MP3s embedded via `public/bundled-*.js`, gitdisk locked
-  until donation email+key in Settings) · `os/admin-os.js` (OS 3.0.0-rc24 (admin),
-  full gitdisk, no demo). Otherwise identical UI/features.
-- OS auto-updates at startup (cache-bust build rc24-20261217-video-display-default: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- Canonical entry: `ipod/` (GitHub prime; house Mac mirror same path).
+  No separate admin/public links. Old paths (`public/`, `mine/`, `admin/`,
+  `black/`) serve the same single device for backward compatibility only.
+- `os/device-os.js` — one OS decides identity: Admin (local net) when
+  served from house LAN/Tailscale/localhost (anyone on house Wi-Fi or
+  Tailscale gets admin — Ralph's stated intent for Tanya, household and
+  invited guests); Admin (login) with the admin email + password
+  (SHA-256 hash check only, password never stored in plaintext);
+  Supporter unlocked with donation email+key; otherwise Locked demos
+  (3 demo MP3s embedded via `public/bundled-*.js`). Settings shows the
+  identity state with sign-in/sign-out. Security note: this is a
+  client-side gate on static hosting, not server-enforced access control.
+  An HTTPS GitHub shell cannot probe the HTTP house mirror (mixed
+  content), so off-net admin uses login; local-served shells auto-admin.
+- OS auto-updates at startup (cache-bust build rc25-20261217-one-device-admin: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 579 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `christmas.json`
   (185), `not-christmas.json` (394), `playlists.json` manifest;
   both OS editions load them at startup (Christmas / Not Christmas menu).
-- rc24 (Ralph): video is the Now Playing display itself on both twins
+- rc25 (Ralph): one device/one link (above); video is the Now Playing display itself
   (animated cover pan/zoom, FLOGGING MARS logo, title, visualizer,
   synced to the MP3). No Video/Music toggle, no Videos menu option;
   it just is. Full button remains. Visualizer settings remain.
-  Public locked limits unchanged: demos only until unlock, canvas
+  Locked limits: demos only until admin/supporter identity, canvas
   renders from cover art, gitdisk video recipes stay admin access.
 - rc23 glow (Ralph): YELLOW while loading a song / waiting on network
   (source test, index fetch, buffering/retry; status pill Loading),
@@ -105,5 +114,5 @@ One model (FM-POD-1, Black Metallic LED design), two devices, two OS files. No B
   visualizer or Viz button to cycle, choice saved), background audio, Support Me, tooltip checkbox,
   About/Read Me legal in Settings, 7s load retry then skip/indicate.
 - `gitdisk/videos/` — one generated video per MP3 (`.fmvid` recipes + manifest),
-  admin access only; rc24 Now Playing display is the video on both twins.
+  admin access only; rc25 one-device Now Playing display is the video.
 - Backend: `~/workspace/flogging-mars-ipod-system/` (build.py, manage.py, make_videos.py, OS copies).
