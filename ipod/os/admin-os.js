@@ -58,9 +58,9 @@ input{-webkit-user-select:text;user-select:text}
 #srcBar{font-size:9.5px;font-weight:800;letter-spacing:.08em;color:#ffb3b3;border:1px solid rgba(255,90,90,.45);
  border-radius:999px;padding:1px 7px;white-space:nowrap;background:rgba(200,30,30,.16)}
 #srcBar.mirror{color:#ffe1a8;border-color:rgba(255,190,80,.5);background:rgba(200,140,30,.16)}
-#srcBar.cache{color:#a9b4c6;border-color:rgba(160,170,190,.45);background:rgba(120,130,150,.14)}
+#srcBar.cache{color:#ffd7d7;border-color:rgba(255,45,45,.65);background:rgba(200,30,30,.28)}
 /* rc23 (Ralph): device edge glow = live server. Purple GitHub primary,
-   green house mirror (LAN/Tailscale), dim neutral cache/both-down. */
+   green house mirror (LAN/Tailscale), RED all-down/offline. */
 #pod{transition:box-shadow .6s ease,border-color .6s ease}
 body.src-github #pod{border-color:#7b4dff;
  box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.28),
@@ -68,9 +68,9 @@ body.src-github #pod{border-color:#7b4dff;
 body.src-house #pod{border-color:#22c55e;
  box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.28),
   inset 0 -16px 30px rgba(0,0,0,.8),0 0 34px rgba(34,197,94,.55),0 0 90px rgba(34,197,94,.28)}
-body.src-cache #pod{border-color:#3a4454;
+body.src-cache #pod{border-color:#ff2d2d;
  box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.20),
-  inset 0 -16px 30px rgba(0,0,0,.8),0 0 14px rgba(120,130,150,.18)}
+  inset 0 -16px 30px rgba(0,0,0,.8),0 0 34px rgba(255,45,45,.65),0 0 90px rgba(255,45,45,.32)}
 .batt{display:inline-block;position:relative;width:22px;height:11px;margin-left:8px;vertical-align:-1px;
  border:1px solid #5d6776;border-radius:3px}
 .batt i{position:absolute;top:1.5px;bottom:1.5px;left:1.5px;right:6px;background:#d7dee9;border-radius:1px}
@@ -308,7 +308,7 @@ function setEq(i,v){const a=eqVals();a[i]=Math.max(-15,Math.min(15,Math.round(+v
 let SRC=(CFG.sources&&CFG.sources[0])||{name:'GitHub',role:'primary',base:CFG.base};
 const DESKTOP=()=>window.matchMedia('(min-width:900px) and (hover:hover) and (pointer:fine)').matches;
 /* rc23 (Ralph): little status bar indicates the live server. */
-function srcShort(){if(SRC.cached)return'Cache';
+function srcShort(){if(SRC.cached)return'Offline';
  if(SRC.name==='GitHub')return'GitHub';
  if(/Tailscale/.test(SRC.name))return'House TS';return'House'}
 /* rc23 (Ralph): clean list sorting. Default newest first by song
@@ -332,7 +332,7 @@ function bindSort(){const e=$('#sortSel');if(!e)return;
 function paintSrcBar(){document.body.className=SRC.cached?'src-cache':(SRC.role==='primary'?'src-github':'src-house');
  const e=$('#srcBar');if(!e)return;e.textContent=srcShort();
  e.className=SRC.cached?'cache':(SRC.role==='primary'?'':'mirror');
- e.title='Server: '+SRC.name+' ('+(SRC.cached?'cached, no server answered':SRC.role)+') · GitHub primary, house mirror'}
+ e.title=SRC.cached?'Offline — all servers down, cached OS':('Server: '+SRC.name+' ('+SRC.role+') · GitHub primary, house mirror')}
 async function testSource(src){try{const c=new AbortController();
   const t=setTimeout(()=>c.abort(),2500);
   const r=await fetch(src.base+'health.json?ts='+Date.now(),{cache:'no-store',signal:c.signal});
