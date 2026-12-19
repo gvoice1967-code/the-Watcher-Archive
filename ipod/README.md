@@ -1,4 +1,4 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc33
+# FLOGGING MARS iPod — RC 3.0.0-rc34
 
 One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
 
@@ -16,7 +16,7 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   The cloned demo needs no admin either: all songs unlocked.
   Security note: this is a client-side gate on static hosting, not
   server-enforced access control.
-- OS auto-updates at startup (cache-bust build rc33-20261218-no-admin-public: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc34-20261218-design-parity: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 604 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
