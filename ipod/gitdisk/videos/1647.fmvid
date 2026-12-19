@@ -1,0 +1,20 @@
+{
+ "n": 1647,
+ "title": "rUn 2 The Word (Remastered) x rUn\u2026 x themostremasteredx2 (Mashup)",
+ "date": "2026-12-19",
+ "dur": 107,
+ "audio": "https://xtools.questloops.com/api/suno/audio/264a8fe1-9ad8-430f-bcfe-97c98e38ba31",
+ "cover": "https://cdn2.suno.ai/image_large_264a8fe1-9ad8-430f-bcfe-97c98e38ba31.jpeg",
+ "suno": "https://suno.com/song/264a8fe1-9ad8-430f-bcfe-97c98e38ba31",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

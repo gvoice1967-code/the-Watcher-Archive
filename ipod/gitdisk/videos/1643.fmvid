@@ -1,0 +1,20 @@
+{
+ "n": 1643,
+ "title": "YouCut_20260207_163232109_07022026 x audio_2whata x ULF Bass music vio\u2026 (Mashup)",
+ "date": "2026-12-19",
+ "dur": 177,
+ "audio": "https://xtools.questloops.com/api/suno/audio/9a0b11d1-0b26-467a-9f20-ce84c272c279",
+ "cover": "https://cdn2.suno.ai/image_large_9a0b11d1-0b26-467a-9f20-ce84c272c279.jpeg",
+ "suno": "https://suno.com/song/9a0b11d1-0b26-467a-9f20-ce84c272c279",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

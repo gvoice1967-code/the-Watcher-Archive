@@ -1,0 +1,20 @@
+{
+ "n": 1667,
+ "title": "BACK 2 IT",
+ "date": "2026-12-19",
+ "dur": 167,
+ "audio": "https://xtools.questloops.com/api/suno/audio/3ffb89c0-7257-4d5d-89c1-d8dd2bdaf94d",
+ "cover": "https://cdn2.suno.ai/image_large_3ffb89c0-7257-4d5d-89c1-d8dd2bdaf94d.jpeg",
+ "suno": "https://suno.com/song/3ffb89c0-7257-4d5d-89c1-d8dd2bdaf94d",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

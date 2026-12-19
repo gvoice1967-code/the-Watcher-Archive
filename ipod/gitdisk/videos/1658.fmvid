@@ -1,0 +1,20 @@
+{
+ "n": 1658,
+ "title": "THE BRICKS ON MY SOUL",
+ "date": "2026-12-19",
+ "dur": 351,
+ "audio": "https://xtools.questloops.com/api/suno/audio/8231575e-9a77-4512-af7f-f2673669c657",
+ "cover": "https://cdn2.suno.ai/image_large_8231575e-9a77-4512-af7f-f2673669c657.jpeg",
+ "suno": "https://suno.com/song/8231575e-9a77-4512-af7f-f2673669c657",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

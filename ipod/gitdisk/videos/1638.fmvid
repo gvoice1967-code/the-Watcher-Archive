@@ -1,0 +1,20 @@
+{
+ "n": 1638,
+ "title": "DLB",
+ "date": "2026-12-19",
+ "dur": 242,
+ "audio": "https://xtools.questloops.com/api/suno/audio/985942c9-d4bc-468e-bad9-9e101504b7d9",
+ "cover": "https://cdn2.suno.ai/image_large_985942c9-d4bc-468e-bad9-9e101504b7d9.jpeg",
+ "suno": "https://suno.com/song/985942c9-d4bc-468e-bad9-9e101504b7d9",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

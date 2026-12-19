@@ -1,0 +1,20 @@
+{
+ "n": 1670,
+ "title": "THE cradle WILL rock",
+ "date": "2026-12-19",
+ "dur": 309,
+ "audio": "https://xtools.questloops.com/api/suno/audio/71d1dc3a-ac07-496c-90e1-1a713e999615",
+ "cover": "https://cdn2.suno.ai/image_large_71d1dc3a-ac07-496c-90e1-1a713e999615.jpeg",
+ "suno": "https://suno.com/song/71d1dc3a-ac07-496c-90e1-1a713e999615",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

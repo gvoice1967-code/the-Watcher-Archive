@@ -1,0 +1,20 @@
+{
+ "n": 1659,
+ "title": "A Lot of Disco (Cover)",
+ "date": "2026-12-19",
+ "dur": 311,
+ "audio": "https://xtools.questloops.com/api/suno/audio/669b06fe-eecf-48a9-898f-60501b5c0deb",
+ "cover": "https://cdn2.suno.ai/image_large_669b06fe-eecf-48a9-898f-60501b5c0deb.jpeg",
+ "suno": "https://suno.com/song/669b06fe-eecf-48a9-898f-60501b5c0deb",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "n": 1673,
+ "title": "Inspired by Ho ho ho WRONG (Remastered) (Cover)",
+ "date": "2026-12-19",
+ "dur": 223,
+ "audio": "https://xtools.questloops.com/api/suno/audio/89a35dc2-465b-4e6c-be9c-8327ddb5ede9",
+ "cover": "https://cdn2.suno.ai/image_large_89a35dc2-465b-4e6c-be9c-8327ddb5ede9.jpeg",
+ "suno": "https://suno.com/song/89a35dc2-465b-4e6c-be9c-8327ddb5ede9",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "n": 1646,
+ "title": "My Brain's a Blender",
+ "date": "2026-12-19",
+ "dur": 197,
+ "audio": "https://xtools.questloops.com/api/suno/audio/c3eebb93-72d3-4db9-b86c-7f5188cc246c",
+ "cover": "https://cdn2.suno.ai/image_large_c3eebb93-72d3-4db9-b86c-7f5188cc246c.jpeg",
+ "suno": "https://suno.com/song/c3eebb93-72d3-4db9-b86c-7f5188cc246c",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

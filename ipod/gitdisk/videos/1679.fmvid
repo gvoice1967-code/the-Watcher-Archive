@@ -1,0 +1,20 @@
+{
+ "n": 1679,
+ "title": "Carol Yell",
+ "date": "2026-12-19",
+ "dur": 222,
+ "audio": "https://xtools.questloops.com/api/suno/audio/f9120531-bf2a-440c-b474-3ab3e642ca84",
+ "cover": "https://cdn2.suno.ai/image_large_f9120531-bf2a-440c-b474-3ab3e642ca84.jpeg",
+ "suno": "https://suno.com/song/f9120531-bf2a-440c-b474-3ab3e642ca84",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

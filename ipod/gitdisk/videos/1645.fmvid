@@ -1,0 +1,20 @@
+{
+ "n": 1645,
+ "title": "(Scatter\u2026 scatter\u2026) x Home in the\u2026 x rHowse (Mashup)",
+ "date": "2026-12-19",
+ "dur": 156,
+ "audio": "https://xtools.questloops.com/api/suno/audio/d07e9184-bb02-44e6-9c14-b0a00f0611c5",
+ "cover": "https://cdn2.suno.ai/image_large_d07e9184-bb02-44e6-9c14-b0a00f0611c5.jpeg",
+ "suno": "https://suno.com/song/d07e9184-bb02-44e6-9c14-b0a00f0611c5",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

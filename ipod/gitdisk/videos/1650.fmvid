@@ -1,0 +1,20 @@
+{
+ "n": 1650,
+ "title": "You can talk to God, He\u2019s listening clos",
+ "date": "2026-12-19",
+ "dur": 280,
+ "audio": "https://xtools.questloops.com/api/suno/audio/ba026b20-7ada-426f-a2f3-88fbe62743de",
+ "cover": "https://cdn2.suno.ai/image_large_ba026b20-7ada-426f-a2f3-88fbe62743de.jpeg",
+ "suno": "https://suno.com/song/ba026b20-7ada-426f-a2f3-88fbe62743de",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

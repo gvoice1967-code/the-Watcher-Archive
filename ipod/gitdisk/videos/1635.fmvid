@@ -1,0 +1,20 @@
+{
+ "n": 1635,
+ "title": "Satisfaction x Satisfaction (Mash\u2026 x Satisfaction x Satisfaction (Mash\u2026 (Mashup)",
+ "date": "2026-12-19",
+ "dur": 260,
+ "audio": "https://xtools.questloops.com/api/suno/audio/755a36f6-2ae0-4330-b974-db420908720e",
+ "cover": "https://cdn2.suno.ai/image_large_755a36f6-2ae0-4330-b974-db420908720e.jpeg",
+ "suno": "https://suno.com/song/755a36f6-2ae0-4330-b974-db420908720e",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "n": 1636,
+ "title": "Cowbells? x Satisfaction x Satisfaction (Mash\u2026 (Mashup)",
+ "date": "2026-12-19",
+ "dur": 349,
+ "audio": "https://xtools.questloops.com/api/suno/audio/51634927-811f-4e17-88f0-e8084e6d4590",
+ "cover": "https://cdn2.suno.ai/image_large_51634927-811f-4e17-88f0-e8084e6d4590.jpeg",
+ "suno": "https://suno.com/song/51634927-811f-4e17-88f0-e8084e6d4590",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

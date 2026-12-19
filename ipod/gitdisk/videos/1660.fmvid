@@ -1,0 +1,20 @@
+{
+ "n": 1660,
+ "title": "The Fringe",
+ "date": "2026-12-19",
+ "dur": 272,
+ "audio": "https://xtools.questloops.com/api/suno/audio/279bbc7d-5a51-4e72-9a95-310cb80e86ee",
+ "cover": "https://cdn2.suno.ai/image_large_279bbc7d-5a51-4e72-9a95-310cb80e86ee.jpeg",
+ "suno": "https://suno.com/song/279bbc7d-5a51-4e72-9a95-310cb80e86ee",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

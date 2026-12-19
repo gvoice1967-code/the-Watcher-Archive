@@ -1,0 +1,20 @@
+{
+ "n": 1682,
+ "title": "I Turned to Jesus",
+ "date": "2026-12-19",
+ "dur": 320,
+ "audio": "https://xtools.questloops.com/api/suno/audio/09b19490-a033-4178-b18b-8161dc0f148e",
+ "cover": "https://cdn2.suno.ai/image_large_09b19490-a033-4178-b18b-8161dc0f148e.jpeg",
+ "suno": "https://suno.com/song/09b19490-a033-4178-b18b-8161dc0f148e",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

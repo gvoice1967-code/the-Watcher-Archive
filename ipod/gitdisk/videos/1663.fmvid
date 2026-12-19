@@ -1,0 +1,20 @@
+{
+ "n": 1663,
+ "title": "Kingdom of Dust",
+ "date": "2026-12-19",
+ "dur": 229,
+ "audio": "https://xtools.questloops.com/api/suno/audio/e05c0e48-edd0-47f5-a68c-3aba7f44f44c",
+ "cover": "https://cdn2.suno.ai/image_large_e05c0e48-edd0-47f5-a68c-3aba7f44f44c.jpeg",
+ "suno": "https://suno.com/song/e05c0e48-edd0-47f5-a68c-3aba7f44f44c",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

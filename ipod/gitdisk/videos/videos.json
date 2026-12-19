@@ -2,9 +2,16 @@
  "name": "FLOGGING MARS gitdisk videos",
  "access": "admin",
  "kind": "generated",
- "count": 616,
+ "count": 678,
  "updated": "2026-12-19T20:23:55.626094+00:00",
  "videos": [
+  {
+   "n": 1628,
+   "title": "Lovewill (Remastered) v6.1",
+   "date": "2026-12-19",
+   "dur": 227,
+   "file": "videos/1628.fmvid"
+  },
   {
    "n": 1627,
    "title": "ON THE BorDER",

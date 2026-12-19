@@ -1,0 +1,20 @@
+{
+ "n": 1633,
+ "title": "HANDS FULL OF SEED",
+ "date": "2026-12-19",
+ "dur": 365,
+ "audio": "https://xtools.questloops.com/api/suno/audio/827a1d98-4f30-44a9-bfae-c76587298ba2",
+ "cover": "https://cdn2.suno.ai/image_large_827a1d98-4f30-44a9-bfae-c76587298ba2.jpeg",
+ "suno": "https://suno.com/song/827a1d98-4f30-44a9-bfae-c76587298ba2",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "n": 1683,
+ "title": "World is burning",
+ "date": "2026-12-19",
+ "dur": 247,
+ "audio": "https://xtools.questloops.com/api/suno/audio/11a7d3bb-eaec-4f2d-95aa-bbc0e1c7b660",
+ "cover": "https://cdn2.suno.ai/image_large_11a7d3bb-eaec-4f2d-95aa-bbc0e1c7b660.jpeg",
+ "suno": "https://suno.com/song/11a7d3bb-eaec-4f2d-95aa-bbc0e1c7b660",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

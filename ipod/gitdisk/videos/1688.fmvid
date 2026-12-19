@@ -1,0 +1,20 @@
+{
+ "n": 1688,
+ "title": "(raw cry: \u201cThere is POWER in the name\u2026 r",
+ "date": "2026-12-19",
+ "dur": 248,
+ "audio": "https://xtools.questloops.com/api/suno/audio/3bf462d4-c35d-4dfc-a5bd-94e7badfcaaf",
+ "cover": "https://cdn2.suno.ai/image_large_3bf462d4-c35d-4dfc-a5bd-94e7badfcaaf.jpeg",
+ "suno": "https://suno.com/song/3bf462d4-c35d-4dfc-a5bd-94e7badfcaaf",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}
