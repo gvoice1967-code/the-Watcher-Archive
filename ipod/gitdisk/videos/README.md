@@ -1,6 +1,6 @@
 # gitdisk/videos — admin only
 
-One generated video per MP3 (604 videos), loaded 2026-12-17.
+One generated video per MP3 (605 videos), loaded 2026-12-17.
 Each `<n>.fmvid` recipe defines that song's video: animated cover pan/zoom,
 FLOGGING MARS logo, title overlay, progress, synced to the MP3.
 rc27: NO visualizer inside the video window; playback screen IS the
