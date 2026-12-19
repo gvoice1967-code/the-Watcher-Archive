@@ -3,9 +3,21 @@
  "id": "christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-19T23:41:37.338080+00:00",
- "count": 198,
+ "updated": "2026-12-19T23:49:53.219793+00:00",
+ "count": 200,
  "songs": [
+  {
+   "n": 1695,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 175
+  },
+  {
+   "n": 1694,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 220
+  },
   {
    "n": 1693,
    "title": "Good King Wenceslas",

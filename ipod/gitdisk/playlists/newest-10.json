@@ -3,9 +3,21 @@
  "id": "newest-10",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-19T23:41:37.338080+00:00",
+ "updated": "2026-12-19T23:49:53.219793+00:00",
  "count": 10,
  "songs": [
+  {
+   "n": 1695,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 175
+  },
+  {
+   "n": 1694,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 220
+  },
   {
    "n": 1693,
    "title": "Good King Wenceslas",
@@ -53,18 +65,6 @@
    "title": "Mr Blue (Cover)",
    "date": "2026-12-19",
    "dur": 211
-  },
-  {
-   "n": 1685,
-   "title": "Thank You Lord (reimaginedt cover}",
-   "date": "2026-12-19",
-   "dur": 288
-  },
-  {
-   "n": 1684,
-   "title": "Time (Cover) (Cover) (Remastered)",
-   "date": "2026-12-19",
-   "dur": 297
   }
  ]
 }

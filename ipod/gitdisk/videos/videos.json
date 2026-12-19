@@ -2,9 +2,23 @@
  "name": "FLOGGING MARS gitdisk videos",
  "access": "admin",
  "kind": "generated",
- "count": 682,
- "updated": "2026-12-19T23:41:37.338080+00:00",
+ "count": 684,
+ "updated": "2026-12-19T23:49:53.219793+00:00",
  "videos": [
+  {
+   "n": 1694,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 220,
+   "file": "videos/1694.fmvid"
+  },
+  {
+   "n": 1695,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 175,
+   "file": "videos/1695.fmvid"
+  },
   {
    "n": 1690,
    "file": "videos/1690.fmvid",
