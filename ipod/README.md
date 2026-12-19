@@ -1,4 +1,4 @@
-# FLOGGING MARS iPod — RC 3.0.0-rc34
+# FLOGGING MARS iPod — RC 3.0.0-rc35
 
 One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
 
@@ -16,7 +16,7 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   The cloned demo needs no admin either: all songs unlocked.
   Security note: this is a client-side gate on static hosting, not
   server-enforced access control.
-- OS auto-updates at startup (cache-bust build rc34-20261218-design-parity-resume: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
+- OS auto-updates at startup (cache-bust build rc35-20261218-audio-resume: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
 - `gitdisk/index.json` — 604 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
@@ -25,6 +25,7 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   `not-christmas.json` (416), `playlists.json` manifest;
   both OS editions load them at startup (Newest 10 / Christmas / Not
   Christmas in Menu > Playlists).
+- rc35 (Ralph 2026-12-18): audio resume fix — never hand back to the WebAudio graph deck until AudioContext is proven running after app switch (iOS 'interrupted' graph = silence/static while play() resolves); stay on the direct deck otherwise, explicit Play falls back direct, late play() no longer pauses the current deck. Design/app-switch/counts untouched (604).
 - rc34 (Ralph 2026-12-18): design-parity cache bump (public and demo
   share the identical Black Metallic LED template; only identity CFG
   differs — public locked/supporter, demo all-unlocked) plus
