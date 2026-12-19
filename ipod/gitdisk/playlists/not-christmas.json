@@ -3,9 +3,15 @@
  "id": "not-christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-19T20:20:04.931029+00:00",
- "count": 425,
+ "updated": "2026-12-19T20:23:55.626094+00:00",
+ "count": 426,
  "songs": [
+  {
+   "n": 1627,
+   "title": "ON THE BorDER",
+   "date": "2026-12-19",
+   "dur": 171
+  },
   {
    "n": 1626,
    "title": "Tainted Saints (Cover) (Cover) (Cover)",
@@ -38,13 +44,13 @@
   },
   {
    "n": 1619,
-   "title": "(raw cry: “There is POWER in the name... r",
+   "title": "(raw cry: \u201cThere is POWER in the name... r",
    "date": "2026-12-19",
    "dur": 247
   },
   {
    "n": 1618,
-   "title": "(raw cry: “There is POWER in the name... r",
+   "title": "(raw cry: \u201cThere is POWER in the name... r",
    "date": "2026-12-19",
    "dur": 248
   },
@@ -1058,7 +1064,7 @@
   },
   {
    "n": 82,
-   "title": "When September Ends …",
+   "title": "When September Ends \u2026",
    "date": "2026-10-02",
    "dur": null
   },
@@ -1796,13 +1802,13 @@
   },
   {
    "n": 221,
-   "title": "No label… no system…",
+   "title": "No label\u2026 no system\u2026",
    "date": "2026-03-23",
    "dur": null
   },
   {
    "n": 220,
-   "title": "No label… no system…",
+   "title": "No label\u2026 no system\u2026",
    "date": "2026-03-23",
    "dur": null
   },
@@ -1868,19 +1874,19 @@
   },
   {
    "n": 232,
-   "title": "Yo, sanidad y resurrección connected tig",
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
    "date": "2026-02-08",
    "dur": null
   },
   {
    "n": 231,
-   "title": "Yo, sanidad y resurrección connected tig",
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
    "date": "2026-02-08",
    "dur": null
   },
   {
    "n": 230,
-   "title": "Yo, sanidad y resurrección connected tig",
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
    "date": "2026-02-08",
    "dur": null
   },
@@ -2066,7 +2072,7 @@
   },
   {
    "n": 1044,
-   "title": "One life event…",
+   "title": "One life event\u2026",
    "date": "2025-09-30",
    "dur": 132
   },
@@ -2498,25 +2504,25 @@
   },
   {
    "n": 912,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 305
   },
   {
    "n": 911,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 317
   },
   {
    "n": 910,
-   "title": "Харанхуйн Хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 302
   },
   {
    "n": 909,
-   "title": "Харанхуйн Хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 260
   },

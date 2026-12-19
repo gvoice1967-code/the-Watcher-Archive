@@ -1,0 +1,20 @@
+{
+ "n": 1627,
+ "title": "ON THE BorDER",
+ "date": "2026-12-19",
+ "dur": 171,
+ "audio": "https://xtools.questloops.com/api/suno/audio/3e5f623a-5102-43d6-9a20-b4526e4b8ccf",
+ "cover": "https://cdn2.suno.ai/image_large_3e5f623a-5102-43d6-9a20-b4526e4b8ccf.jpeg",
+ "suno": "https://suno.com/song/3e5f623a-5102-43d6-9a20-b4526e4b8ccf",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}
