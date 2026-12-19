@@ -1,0 +1,20 @@
+{
+ "n": 1691,
+ "title": "Good King Wenceslas",
+ "date": "2026-12-19",
+ "dur": 234,
+ "audio": "https://xtools.questloops.com/api/suno/audio/2ba15c76-910f-4985-9965-55674f310ce6",
+ "cover": "https://cdn2.suno.ai/image_large_2ba15c76-910f-4985-9965-55674f310ce6.jpeg",
+ "suno": "https://suno.com/song/2ba15c76-910f-4985-9965-55674f310ce6",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

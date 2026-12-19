@@ -2,11 +2,11 @@
  "name": "FLOGGING MARS gitdisk",
  "model": "FM-POD-1",
  "os": "3.0.0-rc36",
- "updated": "2026-12-19T22:43:29.703066+00:00",
- "count": 678,
+ "updated": "2026-12-19T23:41:37.338080+00:00",
+ "count": 682,
  "videos": {
   "folder": "gitdisk/videos",
-  "count": 678,
+  "count": 682,
   "access": "admin",
   "kind": "generated",
   "note": "One video per MP3; rc27 one device, playback screen is the video, no visualizer inside it, only one main visualizer; pulse glow to music. Recipes admin access; public canvas renders from cover art, locked demos only until unlock."
@@ -19,13 +19,109 @@
    "not-christmas"
   ],
   "counts": {
-   "newest-10": 10,
-   "christmas": 194,
-   "not-christmas": 484
+   "christmas": 198,
+   "not-christmas": 484,
+   "newest-10": 10
   },
   "note": "Default playlists; Newest 10 is dynamic in the OS from the latest index (creation date desc, number desc, first 10), file regenerated each build as its snapshot."
  },
  "songs": [
+  {
+   "n": 1690,
+   "title": "Good King Wenceslas",
+   "exactTitle": "Good King Wenceslas",
+   "group": "good-king-wenceslas--2026-12-19",
+   "take": 1,
+   "takes": 4,
+   "variant": [],
+   "date": "2026-12-19",
+   "dateUnknown": false,
+   "dur": 252,
+   "cover": "https://cdn2.suno.ai/image_large_5d6691a4-c478-4b43-8add-c5159e8ee189.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/5d6691a4-c478-4b43-8add-c5159e8ee189",
+   "suno": "https://suno.com/song/5d6691a4-c478-4b43-8add-c5159e8ee189",
+   "christmas": true,
+   "video": {
+    "file": "videos/1690.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1691,
+   "title": "Good King Wenceslas",
+   "exactTitle": "Good King Wenceslas",
+   "group": "good-king-wenceslas--2026-12-19",
+   "take": 2,
+   "takes": 4,
+   "variant": [],
+   "date": "2026-12-19",
+   "dateUnknown": false,
+   "dur": 234,
+   "cover": "https://cdn2.suno.ai/image_large_2ba15c76-910f-4985-9965-55674f310ce6.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/2ba15c76-910f-4985-9965-55674f310ce6",
+   "suno": "https://suno.com/song/2ba15c76-910f-4985-9965-55674f310ce6",
+   "christmas": true,
+   "video": {
+    "file": "videos/1691.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1692,
+   "title": "Good King Wenceslas",
+   "exactTitle": "Good King Wenceslas",
+   "group": "good-king-wenceslas--2026-12-19",
+   "take": 3,
+   "takes": 4,
+   "variant": [],
+   "date": "2026-12-19",
+   "dateUnknown": false,
+   "dur": 183,
+   "cover": "https://cdn2.suno.ai/image_large_f2c7e737-baed-4ee1-a095-104ea90e2899.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/f2c7e737-baed-4ee1-a095-104ea90e2899",
+   "suno": "https://suno.com/song/f2c7e737-baed-4ee1-a095-104ea90e2899",
+   "christmas": true,
+   "video": {
+    "file": "videos/1692.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1693,
+   "title": "Good King Wenceslas",
+   "exactTitle": "Good King Wenceslas",
+   "group": "good-king-wenceslas--2026-12-19",
+   "take": 4,
+   "takes": 4,
+   "variant": [],
+   "date": "2026-12-19",
+   "dateUnknown": false,
+   "dur": 229,
+   "cover": "https://cdn2.suno.ai/image_large_ab88cf33-02c9-4cce-8cc8-e5af2f027be7.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/ab88cf33-02c9-4cce-8cc8-e5af2f027be7",
+   "suno": "https://suno.com/song/ab88cf33-02c9-4cce-8cc8-e5af2f027be7",
+   "christmas": true,
+   "video": {
+    "file": "videos/1693.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
   {
    "n": 1629,
    "title": "Glorreee Two Godd Inn The High-estt",
