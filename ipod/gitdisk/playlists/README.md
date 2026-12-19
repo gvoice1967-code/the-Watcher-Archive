@@ -2,8 +2,8 @@
 
 Stored on git 2026-12-17 (Ralph): the iPod default playlists.
 - `newest-10.json` — Newest 10, 10 songs (dynamic in OS)
-- `christmas.json` — Christmas, 188 songs
-- `not-christmas.json` — Not Christmas, 418 songs
+- `christmas.json` — Christmas, 190 songs
+- `not-christmas.json` — Not Christmas, 424 songs
 - `playlists.json` — manifest the OS reads at startup
 
 Newest creation date first; each entry carries the permanent iPod song

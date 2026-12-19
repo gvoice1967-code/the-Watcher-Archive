@@ -17,12 +17,12 @@ One model (FM-POD-1, Black Metallic LED design), ONE device, ONE link. No BIOS.
   Security note: this is a client-side gate on static hosting, not
   server-enforced access control.
 - OS auto-updates at startup (cache-bust build rc36-20261219-touch-perf: versioned ?v= OS/index/playlist URLs, no-store fetch, no-cache shell metas, old localStorage OS keys cleared; cached offline copy only under the new build key).
-- `gitdisk/index.json` — 612 songs, newest creation date first; updated by
+- `gitdisk/index.json` — 614 songs, newest creation date first; updated by
   Remy whenever songs are added/removed, no verification needed.
 - `gitdisk/access.json` — SHA-256(email:key) grants only, no emails/keys stored.
 - `gitdisk/playlists/` — default playlists stored on git: `newest-10.json`
   (10), `christmas.json` (190),
-  `not-christmas.json` (422), `playlists.json` manifest;
+  `not-christmas.json` (424), `playlists.json` manifest;
   both OS editions load them at startup (Newest 10 / Christmas / Not
   Christmas in Menu > Playlists).
 - rc36 (Ralph 2026-12-19): touch-lag fix — wheel rect cached per drag (no layout read per pointermove), wheel-step list renders coalesced to one per frame, sorted list cached (no 612-song re-sort per step), video/visualizer/pulse capped ~30fps with reused analyser buffers and quantized glow updates, cached logo/title truncation. Audio rc35, design, identity, counts (612 incl. held-post take) otherwise untouched.
