@@ -1,70 +1,254 @@
-{
- "name": "Newest 10",
- "id": "newest-10",
- "default": true,
- "sort": "creation-date-desc",
- "updated": "2026-12-19T23:49:53.219793+00:00",
- "count": 10,
- "songs": [
-  {
-   "n": 1695,
-   "title": "Good King Wenceslas",
-   "date": "2026-12-19",
-   "dur": 175
-  },
-  {
-   "n": 1694,
-   "title": "Good King Wenceslas",
-   "date": "2026-12-19",
-   "dur": 220
-  },
-  {
-   "n": 1693,
-   "title": "Good King Wenceslas",
-   "date": "2026-12-19",
-   "dur": 229
-  },
-  {
-   "n": 1692,
-   "title": "Good King Wenceslas",
-   "date": "2026-12-19",
-   "dur": 183
-  },
-  {
-   "n": 1691,
-   "title": "Good King Wenceslas",
-   "date": "2026-12-19",
-   "dur": 234
-  },
-  {
-   "n": 1690,
-   "title": "Good King Wenceslas",
-   "date": "2026-12-19",
-   "dur": 252
-  },
-  {
-   "n": 1689,
-   "title": "If I Could Grow Wings",
-   "date": "2026-12-19",
-   "dur": 203
-  },
-  {
-   "n": 1688,
-   "title": "(raw cry: \u201cThere is POWER in the name\u2026 r",
-   "date": "2026-12-19",
-   "dur": 248
-  },
-  {
-   "n": 1687,
-   "title": "I WANT YOU II (Remastered)",
-   "date": "2026-12-19",
-   "dur": 220
-  },
-  {
-   "n": 1686,
-   "title": "Mr Blue (Cover)",
-   "date": "2026-12-19",
-   "dur": 211
+[
+ {
+  "n": 1701,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas-lineage--2026-12-19",
+  "take": 6,
+  "takes": 6,
+  "variant": [
+   "newest-b"
+  ],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 242,
+  "cover": "https://cdn2.suno.ai/image_large_6bf5ba87-2325-4a71-9925-a9d5ac49efb4.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/6bf5ba87-2325-4a71-9925-a9d5ac49efb4",
+  "suno": "https://suno.com/song/6bf5ba87-2325-4a71-9925-a9d5ac49efb4",
+  "christmas": true,
+  "video": {
+   "file": "videos/1701.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
   }
- ]
-}
+ },
+ {
+  "n": 1700,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas-lineage--2026-12-19",
+  "take": 5,
+  "takes": 6,
+  "variant": [
+   "newest-a"
+  ],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 243,
+  "cover": "https://cdn2.suno.ai/image_large_c55d7ecc-9104-4c2e-8463-8dd56bc8f256.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/c55d7ecc-9104-4c2e-8463-8dd56bc8f256",
+  "suno": "https://suno.com/song/c55d7ecc-9104-4c2e-8463-8dd56bc8f256",
+  "christmas": true,
+  "video": {
+   "file": "videos/1700.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
+  "n": 1699,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas-lineage--2026-12-19",
+  "take": 4,
+  "takes": 6,
+  "variant": [
+   "playedalong"
+  ],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 211,
+  "cover": "https://cdn2.suno.ai/image_large_2e5acda1-97e5-44da-9c95-d1892da07b21.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/2e5acda1-97e5-44da-9c95-d1892da07b21",
+  "suno": "https://suno.com/song/2e5acda1-97e5-44da-9c95-d1892da07b21",
+  "christmas": true,
+  "video": {
+   "file": "videos/1699.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
+  "n": 1698,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas-lineage--2026-12-19",
+  "take": 3,
+  "takes": 6,
+  "variant": [
+   "source2-b"
+  ],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 215,
+  "cover": "https://cdn2.suno.ai/image_large_d232c3a4-5678-4d8b-a9ba-8228a602af7f.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/d232c3a4-5678-4d8b-a9ba-8228a602af7f",
+  "suno": "https://suno.com/song/d232c3a4-5678-4d8b-a9ba-8228a602af7f",
+  "christmas": true,
+  "video": {
+   "file": "videos/1698.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
+  "n": 1697,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas-lineage--2026-12-19",
+  "take": 2,
+  "takes": 6,
+  "variant": [
+   "source2-a"
+  ],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 189,
+  "cover": "https://cdn2.suno.ai/image_large_5ef96448-fec9-4971-b05a-be1cc9b27c9b.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/5ef96448-fec9-4971-b05a-be1cc9b27c9b",
+  "suno": "https://suno.com/song/5ef96448-fec9-4971-b05a-be1cc9b27c9b",
+  "christmas": true,
+  "video": {
+   "file": "videos/1697.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
+  "n": 1696,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas-lineage--2026-12-19",
+  "take": 1,
+  "takes": 6,
+  "variant": [
+   "source1-keys"
+  ],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 268,
+  "cover": "https://cdn2.suno.ai/image_large_ed2e7d07-1d0e-4279-a63f-03c51a05314e.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/ed2e7d07-1d0e-4279-a63f-03c51a05314e",
+  "suno": "https://suno.com/song/ed2e7d07-1d0e-4279-a63f-03c51a05314e",
+  "christmas": true,
+  "video": {
+   "file": "videos/1696.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
+  "n": 1695,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas--2026-12-19",
+  "take": 6,
+  "takes": 6,
+  "variant": [],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 175,
+  "cover": "https://cdn2.suno.ai/image_large_2f9c3660-2ac4-4548-be4a-31811707d132.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/2f9c3660-2ac4-4548-be4a-31811707d132",
+  "suno": "https://suno.com/song/2f9c3660-2ac4-4548-be4a-31811707d132",
+  "christmas": true,
+  "video": {
+   "file": "videos/1695.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
+  "n": 1694,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas--2026-12-19",
+  "take": 5,
+  "takes": 6,
+  "variant": [],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 220,
+  "cover": "https://cdn2.suno.ai/image_large_b863cef8-3c95-447a-b2d3-2cd645c81174.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/b863cef8-3c95-447a-b2d3-2cd645c81174",
+  "suno": "https://suno.com/song/b863cef8-3c95-447a-b2d3-2cd645c81174",
+  "christmas": true,
+  "video": {
+   "file": "videos/1694.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
+  "n": 1693,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas--2026-12-19",
+  "take": 4,
+  "takes": 6,
+  "variant": [],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 229,
+  "cover": "https://cdn2.suno.ai/image_large_ab88cf33-02c9-4cce-8cc8-e5af2f027be7.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/ab88cf33-02c9-4cce-8cc8-e5af2f027be7",
+  "suno": "https://suno.com/song/ab88cf33-02c9-4cce-8cc8-e5af2f027be7",
+  "christmas": true,
+  "video": {
+   "file": "videos/1693.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
+  "n": 1692,
+  "title": "Good King Wenceslas",
+  "exactTitle": "Good King Wenceslas",
+  "group": "good-king-wenceslas--2026-12-19",
+  "take": 3,
+  "takes": 6,
+  "variant": [],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 183,
+  "cover": "https://cdn2.suno.ai/image_large_f2c7e737-baed-4ee1-a095-104ea90e2899.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/f2c7e737-baed-4ee1-a095-104ea90e2899",
+  "suno": "https://suno.com/song/f2c7e737-baed-4ee1-a095-104ea90e2899",
+  "christmas": true,
+  "video": {
+   "file": "videos/1692.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ }
+]
