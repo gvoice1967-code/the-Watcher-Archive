@@ -302,6 +302,30 @@ h3 small{color:#7d8798;font-size:12px;font-weight:500}
  animation:fmLimitedRainbow 7s linear infinite}
 @keyframes fmLimitedRainbow{to{filter:hue-rotate(360deg) saturate(1.3) drop-shadow(0 0 7px rgba(255,255,255,.45))}}
 @media(prefers-reduced-motion:reduce){#pod:after{animation:none}}
+
+/* Limited-time edition only: countdown + always-visible Support. */
+#fmLimitedBar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;
+ padding:5px 10px;font-size:11px;font-weight:700;letter-spacing:.03em;color:#ffd60a;
+ font-variant-numeric:tabular-nums;white-space:nowrap;
+ background:linear-gradient(90deg,rgba(255,45,85,.16),rgba(255,214,10,.13),rgba(50,215,75,.13),rgba(100,210,255,.15),rgba(191,90,242,.16));
+ border-bottom:1px solid rgba(255,255,255,.10)}
+#fmLimitedCount{overflow:hidden;text-overflow:ellipsis}
+#fmSupportBtn{flex:none;border:0;border-radius:999px;padding:5px 14px;min-height:28px;cursor:pointer;
+ font-size:12px;font-weight:800;letter-spacing:.04em;color:#fff;
+ background:linear-gradient(90deg,#ff2d55,#ff9500);box-shadow:0 2px 10px rgba(255,45,85,.45)}
+#fmSupportBtn:active{filter:brightness(1.25)}
+#fmSupportPanel{position:absolute;inset:0;z-index:40;display:none;align-items:center;justify-content:center;
+ background:rgba(2,4,8,.82);padding:18px}
+#fmSupportPanel.open{display:flex}
+#fmSupportCard{max-width:320px;text-align:center;color:#eef2f8;background:#12161f;
+ border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px 16px;
+ box-shadow:0 18px 50px rgba(0,0,0,.8);font-size:14px;line-height:1.45}
+#fmSupportCard h3{margin:0 0 8px;font-size:17px}
+#fmSupportCard p{margin:6px 0;color:#c3ccd9}
+#fmSupportGive{display:block;width:100%;border:0;border-radius:999px;padding:12px;margin:14px 0 8px;cursor:pointer;
+ font-size:15px;font-weight:800;color:#fff;background:linear-gradient(90deg,#ff2d55,#ff9500)}
+#fmSupportClose{display:block;width:100%;border:1px solid rgba(255,255,255,.22);border-radius:999px;
+ padding:10px;cursor:pointer;font-size:14px;font-weight:700;color:#eef2f8;background:transparent}
 </style><div id="wrap"><div id="pod">
 <div id="lcd"><div id="bar"><span class="brand"><i class="leddot"></i>FLOGGING MARS</span><span id="clock"></span><span id="srcBar" title="Live server source">GitHub</span><span><span id="lockIco">${unlocked?UNLOCK_SVG:LOCK_SVG}</span><span class="batt"><i></i></span></span></div>
 <div id="view"></div><div id="tip"></div>
@@ -1184,3 +1208,38 @@ document.addEventListener('keydown',e=>{
  else if(e.key==='ArrowUp'){e.preventDefault();moveSel(-1)}
  else if(e.key==='Enter'){e.preventDefault();$('#wCenter').click()}});
 load();
+
+/* Limited-time edition only (Ralph 2026-12-20): countdown timer on
+   the display and an always-visible Support button, simplified.
+   Support opens the same PayPal as Settings > Support Me. */
+(()=>{try{
+ const EXP=Date.parse('2027-01-02T05:00:00Z');
+ const lcd=document.getElementById('lcd'),bar=document.getElementById('bar');
+ if(!lcd||!bar||document.getElementById('fmLimitedBar'))return;
+ const strip=document.createElement('div');strip.id='fmLimitedBar';
+ strip.innerHTML='<span id="fmLimitedCount" aria-live="off"></span>'+
+  '<button id="fmSupportBtn" type="button" aria-label="Support the ministry">\u2764 Support</button>';
+ bar.after(strip);
+ const panel=document.createElement('div');panel.id='fmSupportPanel';
+ panel.innerHTML='<div id="fmSupportCard"><h3>Support the ministry</h3>'+
+  '<p>Enjoying the songs? Consider supporting Ralph\u2019s ministry and outreach.</p>'+
+  '<p>Tap Give, choose any amount. No pressure \u2014 listening and sharing help too.</p>'+
+  '<p>After January 2 this opens the public iPod. Supporters sign in there in Settings with email + key.</p>'+
+  '<button id="fmSupportGive" type="button">Give</button>'+
+  '<button id="fmSupportClose" type="button">Close</button></div>';
+ lcd.appendChild(panel);
+ const stop=e=>e.stopPropagation();
+ [strip,panel].forEach(el=>{el.addEventListener('pointerdown',stop);el.addEventListener('touchstart',stop,{passive:true})});
+ document.getElementById('fmSupportBtn').addEventListener('click',e=>{e.stopPropagation();panel.classList.add('open')});
+ document.getElementById('fmSupportClose').addEventListener('click',()=>panel.classList.remove('open'));
+ panel.addEventListener('click',e=>{if(e.target===panel)panel.classList.remove('open')});
+ document.getElementById('fmSupportGive').addEventListener('click',()=>
+  window.open('https://www.paypal.com/paypalme/RalphKoschnitzke','_blank'));
+ const count=document.getElementById('fmLimitedCount');
+ const pad=n=>String(n).padStart(2,'0');
+ const tick=()=>{const ms=EXP-Date.now();
+  if(ms<=0){count.textContent='Limited time ended';return}
+  const s=Math.floor(ms/1000),d=Math.floor(s/86400);
+  count.textContent='\u23f3 '+d+'d '+pad(Math.floor(s%86400/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60)+' left';};
+ tick();setInterval(tick,1000);
+}catch(e){}})();
