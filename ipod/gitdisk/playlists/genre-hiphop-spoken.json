@@ -1,0 +1,846 @@
+{
+ "name": "Hip-Hop & Spoken",
+ "id": "genre-hiphop-spoken",
+ "default": true,
+ "category": "genre",
+ "sort": "creation-date-desc",
+ "updated": "2026-12-20T22:08:26.140741+00:00",
+ "count": 139,
+ "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
+ "songs": [
+  {
+   "n": 1836,
+   "title": "Mentor's Hand",
+   "date": "2026-12-20",
+   "dur": 267
+  },
+  {
+   "n": 1835,
+   "title": "Mentor's Hand",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1834,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 294
+  },
+  {
+   "n": 1833,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 276
+  },
+  {
+   "n": 1824,
+   "title": "We Watch So Others Can Wake",
+   "date": "2026-12-20",
+   "dur": 117
+  },
+  {
+   "n": 1823,
+   "title": "We Watch So Others Can Wake",
+   "date": "2026-12-20",
+   "dur": 123
+  },
+  {
+   "n": 1818,
+   "title": "Callback v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 200
+  },
+  {
+   "n": 1817,
+   "title": "Callback v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 195
+  },
+  {
+   "n": 1816,
+   "title": "Bring the Bell Vamp v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 130
+  },
+  {
+   "n": 1815,
+   "title": "Bring the Bell Vamp v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 120
+  },
+  {
+   "n": 1812,
+   "title": "Walk the Way Home",
+   "date": "2026-12-20",
+   "dur": 271
+  },
+  {
+   "n": 1811,
+   "title": "Walk the Way Home",
+   "date": "2026-12-20",
+   "dur": 254
+  },
+  {
+   "n": 1802,
+   "title": "Weight of the Cross",
+   "date": "2026-12-20",
+   "dur": 277
+  },
+  {
+   "n": 1801,
+   "title": "Weight of the Cross",
+   "date": "2026-12-20",
+   "dur": 296
+  },
+  {
+   "n": 1796,
+   "title": "Enough for Today",
+   "date": "2026-12-20",
+   "dur": 248
+  },
+  {
+   "n": 1795,
+   "title": "Enough for Today",
+   "date": "2026-12-20",
+   "dur": 268
+  },
+  {
+   "n": 1792,
+   "title": "Stomp the Silence, Emmanuel",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1791,
+   "title": "Stomp the Silence, Emmanuel",
+   "date": "2026-12-20",
+   "dur": 235
+  },
+  {
+   "n": 1788,
+   "title": "Nations Rejoice, Peace for the Hungry",
+   "date": "2026-12-20",
+   "dur": 232
+  },
+  {
+   "n": 1787,
+   "title": "Nations Rejoice, Peace for the Hungry",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1784,
+   "title": "Mercy for the Lonely",
+   "date": "2026-12-20",
+   "dur": 266
+  },
+  {
+   "n": 1783,
+   "title": "Mercy for the Lonely",
+   "date": "2026-12-20",
+   "dur": 260
+  },
+  {
+   "n": 1782,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1781,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 210
+  },
+  {
+   "n": 1780,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 207
+  },
+  {
+   "n": 1779,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 244
+  },
+  {
+   "n": 1778,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 214
+  },
+  {
+   "n": 1777,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 240
+  },
+  {
+   "n": 1776,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 227
+  },
+  {
+   "n": 1775,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 229
+  },
+  {
+   "n": 1756,
+   "title": "Snow Miser vs",
+   "date": "2026-12-19",
+   "dur": 231
+  },
+  {
+   "n": 1755,
+   "title": "Snow Miser vs",
+   "date": "2026-12-19",
+   "dur": 245
+  },
+  {
+   "n": 1754,
+   "title": "Too Mutch",
+   "date": "2026-12-19",
+   "dur": 238
+  },
+  {
+   "n": 1753,
+   "title": "Too Mutch",
+   "date": "2026-12-19",
+   "dur": 221
+  },
+  {
+   "n": 1579,
+   "title": "Please Fall on Me",
+   "date": "2026-12-17",
+   "dur": 193
+  },
+  {
+   "n": 1578,
+   "title": "Please Fall on Me",
+   "date": "2026-12-17",
+   "dur": 182
+  },
+  {
+   "n": 1573,
+   "title": "Put the Gavel Down",
+   "date": "2026-12-17",
+   "dur": 254
+  },
+  {
+   "n": 1572,
+   "title": "Put the Gavel Down",
+   "date": "2026-12-17",
+   "dur": 252
+  },
+  {
+   "n": 1314,
+   "title": "The Yellow Rose of Texas",
+   "date": "2026-12-07",
+   "dur": 203
+  },
+  {
+   "n": 1313,
+   "title": "The Yellow Rose of Texas",
+   "date": "2026-12-07",
+   "dur": 185
+  },
+  {
+   "n": 1312,
+   "title": "You Ain't Seen Nothing Yet",
+   "date": "2026-12-07",
+   "dur": 179
+  },
+  {
+   "n": 1311,
+   "title": "You Ain't Seen Nothing Yet",
+   "date": "2026-12-07",
+   "dur": 167
+  },
+  {
+   "n": 1310,
+   "title": "You Ain't Seen Nothing Yet",
+   "date": "2026-12-07",
+   "dur": 163
+  },
+  {
+   "n": 1309,
+   "title": "You Ain't Seen Nothing Yet",
+   "date": "2026-12-07",
+   "dur": 179
+  },
+  {
+   "n": 1306,
+   "title": "Christmas Time in the Glass",
+   "date": "2026-12-07",
+   "dur": 204
+  },
+  {
+   "n": 1305,
+   "title": "Christmastime in the Glass",
+   "date": "2026-12-07",
+   "dur": 192
+  },
+  {
+   "n": 1304,
+   "title": "Christmastime in the Glass",
+   "date": "2026-12-07",
+   "dur": 226
+  },
+  {
+   "n": 1303,
+   "title": "Itz Christmastime",
+   "date": "2026-12-07",
+   "dur": 163
+  },
+  {
+   "n": 1302,
+   "title": "Itz Christmastime",
+   "date": "2026-12-07",
+   "dur": 177
+  },
+  {
+   "n": 1301,
+   "title": "Itz Christmastime",
+   "date": "2026-12-07",
+   "dur": 152
+  },
+  {
+   "n": 1300,
+   "title": "Itz Christmastime",
+   "date": "2026-12-07",
+   "dur": 165
+  },
+  {
+   "n": 1290,
+   "title": "One Night in December",
+   "date": "2026-12-05",
+   "dur": 218
+  },
+  {
+   "n": 1289,
+   "title": "One Night in December",
+   "date": "2026-12-05",
+   "dur": 188
+  },
+  {
+   "n": 1286,
+   "title": "Mastertri",
+   "date": "2026-12-05",
+   "dur": 214
+  },
+  {
+   "n": 1285,
+   "title": "Mastertri",
+   "date": "2026-12-05",
+   "dur": 229
+  },
+  {
+   "n": 1284,
+   "title": "Is It Good Norwegian Wood?",
+   "date": "2026-12-03",
+   "dur": 143
+  },
+  {
+   "n": 1277,
+   "title": "Izz-inn-it Good Norweejinn",
+   "date": "2026-12-03",
+   "dur": 124
+  },
+  {
+   "n": 1199,
+   "title": "Brick by Brick",
+   "date": "2026-12-01",
+   "dur": 297
+  },
+  {
+   "n": 1198,
+   "title": "blessit",
+   "date": "2026-11-30",
+   "dur": 244
+  },
+  {
+   "n": 1189,
+   "title": "Christmas Lites",
+   "date": "2026-11-29",
+   "dur": 225
+  },
+  {
+   "n": 1139,
+   "title": "Be Not Afraid",
+   "date": "2026-11-25",
+   "dur": 430
+  },
+  {
+   "n": 1129,
+   "title": "We Arr All Us Cats",
+   "date": "2026-11-25",
+   "dur": 194
+  },
+  {
+   "n": 1128,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 187
+  },
+  {
+   "n": 1127,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 188
+  },
+  {
+   "n": 1126,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 217
+  },
+  {
+   "n": 1125,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 208
+  },
+  {
+   "n": 1124,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 207
+  },
+  {
+   "n": 1123,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 213
+  },
+  {
+   "n": 1122,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 197
+  },
+  {
+   "n": 1104,
+   "title": "Yuletide Joy (Cover)",
+   "date": "2026-11-24",
+   "dur": 202
+  },
+  {
+   "n": 1103,
+   "title": "Yuletide Joy (Cover)",
+   "date": "2026-11-24",
+   "dur": 203
+  },
+  {
+   "n": 1095,
+   "title": "Leave the Key Inside the Lock",
+   "date": "2026-11-24",
+   "dur": 230
+  },
+  {
+   "n": 1094,
+   "title": "Leave the Key Inside the Lock",
+   "date": "2026-11-24",
+   "dur": 239
+  },
+  {
+   "n": 1085,
+   "title": "Age of Ahquarious",
+   "date": "2026-11-24",
+   "dur": 243
+  },
+  {
+   "n": 1049,
+   "title": "I Am a Victor",
+   "date": "2026-11-24",
+   "dur": 189
+  },
+  {
+   "n": 1048,
+   "title": "I Am a Victor",
+   "date": "2026-11-24",
+   "dur": 200
+  },
+  {
+   "n": 985,
+   "title": "One More Step",
+   "date": "2026-11-23",
+   "dur": 232
+  },
+  {
+   "n": 1096,
+   "title": "Global Disclosure Project",
+   "date": "2026-11-21",
+   "dur": 242
+  },
+  {
+   "n": 1138,
+   "title": "You Finish What You Begin",
+   "date": "2026-11-20",
+   "dur": 224
+  },
+  {
+   "n": 1137,
+   "title": "You Finish What You Begin",
+   "date": "2026-11-20",
+   "dur": 219
+  },
+  {
+   "n": 1140,
+   "title": "The Star Still Burns",
+   "date": "2026-11-19",
+   "dur": 244
+  },
+  {
+   "n": 1053,
+   "title": "Foundation of Christ",
+   "date": "2026-11-19",
+   "dur": 214
+  },
+  {
+   "n": 565,
+   "title": "Wee Knead Eh Lid-dill",
+   "date": "2026-11-19",
+   "dur": 185
+  },
+  {
+   "n": 3,
+   "title": "Wee Knead Eh Littel Crystmass",
+   "date": "2026-11-19",
+   "dur": 160
+  },
+  {
+   "n": 608,
+   "title": "Christmas Chicks in the Coop",
+   "date": "2026-11-18",
+   "dur": 147
+  },
+  {
+   "n": 606,
+   "title": "Christmas Chicks in the Coop",
+   "date": "2026-11-18",
+   "dur": 186
+  },
+  {
+   "n": 578,
+   "title": "ralph_koschnitzke_master_dossier_2026-11-18",
+   "date": "2026-11-18",
+   "dur": 317
+  },
+  {
+   "n": 1057,
+   "title": "This Is The Day",
+   "date": "2026-11-15",
+   "dur": 195
+  },
+  {
+   "n": 1055,
+   "title": "Roodolff the Red-Nosed",
+   "date": "2026-11-15",
+   "dur": 180
+  },
+  {
+   "n": 1054,
+   "title": "Roodolff the Red-Nosed",
+   "date": "2026-11-15",
+   "dur": 188
+  },
+  {
+   "n": 1063,
+   "title": "reemember",
+   "date": "2026-11-13",
+   "dur": 253
+  },
+  {
+   "n": 1060,
+   "title": "Mee and My Drum",
+   "date": "2026-11-13",
+   "dur": 212
+  },
+  {
+   "n": 1059,
+   "title": "Mee and My Drum",
+   "date": "2026-11-13",
+   "dur": 210
+  },
+  {
+   "n": 1058,
+   "title": "Mee and My Drum",
+   "date": "2026-11-13",
+   "dur": 228
+  },
+  {
+   "n": 1067,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 202
+  },
+  {
+   "n": 1066,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 171
+  },
+  {
+   "n": 1065,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 198
+  },
+  {
+   "n": 1064,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 215
+  },
+  {
+   "n": 80,
+   "title": "Holiness Meets Headstrong",
+   "date": "2026-10-29",
+   "dur": null
+  },
+  {
+   "n": 88,
+   "title": "ImposterlikeMe",
+   "date": "2026-09-22",
+   "dur": null
+  },
+  {
+   "n": 98,
+   "title": "You wanna draw close to me, the calling",
+   "date": "2026-07-11",
+   "dur": null
+  },
+  {
+   "n": 105,
+   "title": "AmishbelieveinMe 2 x ElPatronsayshi (Mashup)",
+   "date": "2026-06-26",
+   "dur": null
+  },
+  {
+   "n": 111,
+   "title": "eyminnHeaven",
+   "date": "2026-06-21",
+   "dur": null
+  },
+  {
+   "n": 113,
+   "title": "Big Deal Earth (Remastered)",
+   "date": "2026-06-13",
+   "dur": null
+  },
+  {
+   "n": 118,
+   "title": "Batenikid",
+   "date": "2026-06-12",
+   "dur": null
+  },
+  {
+   "n": 125,
+   "title": "How doo u?",
+   "date": "2026-06-06",
+   "dur": null
+  },
+  {
+   "n": 124,
+   "title": "Dontlookagain",
+   "date": "2026-06-06",
+   "dur": null
+  },
+  {
+   "n": 128,
+   "title": "Glass Cracks",
+   "date": "2026-06-01",
+   "dur": null
+  },
+  {
+   "n": 146,
+   "title": "I'd go",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 144,
+   "title": "Better than u",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 151,
+   "title": "Sacred Page Clears Throat",
+   "date": "2026-05-20",
+   "dur": null
+  },
+  {
+   "n": 161,
+   "title": "Suno-phobia covered",
+   "date": "2026-05-17",
+   "dur": null
+  },
+  {
+   "n": 162,
+   "title": "UntitledMay102026602PM",
+   "date": "2026-05-11",
+   "dur": null
+  },
+  {
+   "n": 163,
+   "title": "The Amish are NHI",
+   "date": "2026-05-10",
+   "dur": null
+  },
+  {
+   "n": 167,
+   "title": "Middle Miles (Remastered)",
+   "date": "2026-05-07",
+   "dur": null
+  },
+  {
+   "n": 198,
+   "title": "Skipper Stichin' Kingdom 26",
+   "date": "2026-04-19",
+   "dur": null
+  },
+  {
+   "n": 197,
+   "title": "Skipper Stichin' KINGDOM 26",
+   "date": "2026-04-19",
+   "dur": null
+  },
+  {
+   "n": 205,
+   "title": "Highway Van Fireworks",
+   "date": "2026-04-15",
+   "dur": null
+  },
+  {
+   "n": 217,
+   "title": "Listen 2 This",
+   "date": "2026-04-01",
+   "dur": null
+  },
+  {
+   "n": 218,
+   "title": "Same old Sunrisec in the Way",
+   "date": "2026-03-30",
+   "dur": null
+  },
+  {
+   "n": 234,
+   "title": "Luther said he wouldn't trade one heaven",
+   "date": "2026-02-08",
+   "dur": null
+  },
+  {
+   "n": 233,
+   "title": "Faith ain't about believing hard enough",
+   "date": "2026-02-08",
+   "dur": null
+  },
+  {
+   "n": 231,
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "date": "2026-02-08",
+   "dur": null
+  },
+  {
+   "n": 236,
+   "title": "Overthereign (Remastered)",
+   "date": "2026-02-07",
+   "dur": null
+  },
+  {
+   "n": 1074,
+   "title": "Feelings",
+   "date": "2026-01-12",
+   "dur": 242
+  },
+  {
+   "n": 1073,
+   "title": "Feelings",
+   "date": "2026-01-12",
+   "dur": 263
+  },
+  {
+   "n": 1072,
+   "title": "Feelings",
+   "date": "2026-01-12",
+   "dur": 270
+  },
+  {
+   "n": 1083,
+   "title": "I know",
+   "date": "2026-01-06",
+   "dur": 22
+  },
+  {
+   "n": 1082,
+   "title": "2026-01-06_10:53:38",
+   "date": "2026-01-06",
+   "dur": 23
+  },
+  {
+   "n": 1081,
+   "title": "I know",
+   "date": "2026-01-06",
+   "dur": 15
+  },
+  {
+   "n": 1152,
+   "title": "Yuletide Joy (Cover)",
+   "date": "2025-12-04",
+   "dur": 182
+  },
+  {
+   "n": 1084,
+   "title": "Hold on. (Remastered)",
+   "date": "2025-11-19",
+   "dur": 170
+  },
+  {
+   "n": 1077,
+   "title": "Star of Bethlehem",
+   "date": "2025-11-19",
+   "dur": 191
+  },
+  {
+   "n": 1076,
+   "title": "Star of Bethlehem",
+   "date": "2025-11-19",
+   "dur": 220
+  },
+  {
+   "n": 1046,
+   "title": "two little birds   (Cover)",
+   "date": "2025-11-09",
+   "dur": 253
+  },
+  {
+   "n": 1047,
+   "title": "No Bosses",
+   "date": "2025-10-19",
+   "dur": 153
+  },
+  {
+   "n": 1044,
+   "title": "One life event\u2026",
+   "date": "2025-09-30",
+   "dur": 132
+  },
+  {
+   "n": 1043,
+   "title": "Open the Floodgates",
+   "date": "2025-09-26",
+   "dur": 175
+  },
+  {
+   "n": 1042,
+   "title": "Spilled the Wine",
+   "date": "2025-09-26",
+   "dur": 140
+  }
+ ]
+}

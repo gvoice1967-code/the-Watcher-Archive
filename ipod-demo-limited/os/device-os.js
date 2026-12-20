@@ -25,7 +25,7 @@ function restoreState(){if(restored||!songs.length)return false;const st=store.g
  if(!q.length)return false;queue=q;qi=Math.max(0,Math.min(q.length-1,st.qi|0));
  if(typeof st.shuffle==='boolean')shuffle=st.shuffle;if(st.loop)loop=st.loop;
  if(Array.isArray(st.hist)&&typeof hist!=='undefined')hist=st.hist.filter(x=>x>=0&&x<q.length);
- curPlId=st.curPlId||null;screen=['now','menu','all','xmas','notxmas','newest10','playlists','settings','about'].includes(st.screen)?st.screen:'now';
+ curPlId=st.curPlId||null;screen=['now','menu','all','xmas','notxmas','newest10','playlists','genres','moods','settings','about'].includes(st.screen)?st.screen:'now';
  restored=true;const s=queue[qi];
  /* preload paused at saved time, never autoplay */
  (async()=>{try{const url=s.demo?await demoUrl(s):s.url;if(!url||playing||wantPlay)return;
@@ -40,7 +40,7 @@ let songs=[],queue=[],qi=0,playing=false,shuffle=store.get('shuffle',false),loop
  screen='now',sel=0,listItems=[],unlocked=(identity!=='locked'),eqOn=store.get('eq',true),vizOn=store.get('viz',true),
  bgAudio=store.get('bg',true),tooltips=store.get('tips',true),pulseGlow=store.get('pulseGlow',true),loadTimer=null,retries=0,wantPlay=false,
  playlists=null,vizStyle=store.get('vizStyle',0),unlockDraft=null,
- curPlId=null,plNameMode='create',plPickSong=null,plFilter='';
+ curPlId=null,plNameMode='create',plPickSong=null,plFilter='',playlistManifest=null,curDefaultId=null,curDefaultCat='genre';
 const VIZ_STYLES=['Spectrum','Neon Wave','Orbit','Fireworks'];
 const LOCK_SVG='<svg width="11" height="13" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="6" width="10" height="7" rx="1.6" fill="currentColor" stroke="none"/><path d="M3.5 6V4.5a2.5 2.5 0 0 1 5 0V6"/></svg>';
 const UNLOCK_SVG='<svg width="11" height="13" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="6" width="10" height="7" rx="1.6" fill="currentColor" stroke="none"/><path d="M3.5 6V4.5a2.5 2.5 0 0 1 4.9-.7"/></svg>';
@@ -651,9 +651,9 @@ async function load(){setLoading(true);try{
   if(unlocked)songs=idx.songs; else CFG._disk=idx.songs;
   store.set('indexCount',idx.count);}catch(e){}
  try{const pm=await (await fetchBoxed(SRC.base+'gitdisk/playlists/playlists.json?v='+CFG.build)).json();
-  playlists={};
-  for(const pl of pm.playlists){const d=await (await fetchBoxed(SRC.base+'gitdisk/'+pl.file+'?v='+CFG.build)).json();
-   playlists[pl.id]=d;}}catch(e){playlists=null}
+  playlistManifest=pm.playlists||[];playlists={};
+  for(const pl of playlistManifest.filter(p=>!p.id.startsWith('genre-')&&!p.id.startsWith('mood-'))){const d=await (await fetchBoxed(SRC.base+'gitdisk/'+pl.file+'?v='+CFG.build)).json();
+   playlists[pl.id]=d;}}catch(e){playlists=null;playlistManifest=null}
  if(!unlocked){try{const em=store.get('email',''),key=store.get('key','');
    if(em&&key&&await checkGrant(em,key)){identity='supporter';unlock(false)}
   }catch(e){}}
@@ -762,6 +762,18 @@ function playlistSongs(id){if(id==='newest-10')return newest10Songs();
  const byN={};songs.forEach(s=>byN[s.n]=s);
  if(playlists&&playlists[id])return playlists[id].songs.map(e=>byN[e.n]).filter(Boolean);
  return songs.filter(s=>id==='ai'?s.ai:id==='christmas'?s.christmas:!s.christmas)}
+/* Default genre/mood playlists (Ralph 2026-12-20): selectable under
+   Playlists > Genres / Moods. Files load on demand, counts come from the
+   manifest, locked device resolves only its demo songs like every list. */
+function defaultPlaylists(cat){return (playlistManifest||[]).filter(p=>p.category===cat)}
+function defaultPlaylistMeta(id){return (playlistManifest||[]).find(p=>p.id===id)||null}
+async function openDefaultPlaylist(id,cat){curDefaultId=id;curDefaultCat=cat;screen='defaultPlaylist';sel=0;render();
+ if(playlists&&playlists[id])return;
+ const meta=defaultPlaylistMeta(id);if(!meta)return;
+ try{const d=await (await fetchBoxed(SRC.base+'gitdisk/'+meta.file+'?v='+CFG.build)).json();
+  if(!playlists)playlists={};playlists[id]=d;
+  if(screen==='defaultPlaylist'&&curDefaultId===id)render()}
+ catch(e){tip('Playlist could not load — check connection')}}
 /* rc31 My Playlists (Ralph 2026-12-18): make playlists like a real iPod.
    Create/name, add songs, remove, reorder, rename, delete. Stored ONLY
    on this device (localStorage, per edition so release and demo keep
@@ -807,7 +819,7 @@ function bindRows(fn){document.querySelectorAll('.row').forEach(r=>r.onclick=()=
    if(listDragMoved)lw.scrollTop=dragTop-dy});
   const endDrag=()=>{dragY=null;setTimeout(()=>listDragMoved=false,60)};
   lw.addEventListener('pointerup',endDrag);lw.addEventListener('pointercancel',endDrag)}}
-const LIST_SCREENS=['menu','all','newest10','ai','xmas','notxmas','videos','playlists','playlist','plAdd','plEdit','plPick'];
+const LIST_SCREENS=['menu','all','newest10','ai','xmas','notxmas','videos','playlists','genres','moods','defaultPlaylist','playlist','plAdd','plEdit','plPick'];
 let renderQueued=false;
 function scheduleRender(){if(renderQueued)return;renderQueued=true;
  requestAnimationFrame(()=>{renderQueued=false;render()})} /* rc36: coalesce wheel-step renders to one per frame */
@@ -880,7 +892,9 @@ function renderInner(){const v=$('#view');if(!v)return;
     {label:'Newest 10',sub:playlistSongs('newest-10').length+' songs',go:'newest10'},
    {label:'AI',sub:playlistSongs('ai').length+' songs',go:'ai'},
    {label:'Christmas',sub:playlistSongs('christmas').length+' songs',go:'xmas'},
-   {label:'Not Christmas',sub:playlistSongs('not-christmas').length+' songs',go:'notxmas'}]
+   {label:'Not Christmas',sub:playlistSongs('not-christmas').length+' songs',go:'notxmas'},
+   {label:'Genres',sub:defaultPlaylists('genre').length+' playlists',go:'genres'},
+   {label:'Moods',sub:defaultPlaylists('mood').length+' playlists',go:'moods'}]
    .concat(mine.map(pl=>({label:pl.name,sub:myPlaylistSongs(pl).length+' songs',plId:pl.id})));
   sel=Math.max(0,Math.min(sel,items.length-1));
   v.innerHTML='<div class="screenFit"><div class="listHead"><h3>Playlists</h3></div><div class="listWin">'+
@@ -888,6 +902,30 @@ function renderInner(){const v=$('#view');if(!v)return;
   bindRows(it=>{if(it.act==='new'){plNameMode='create';screen='plName';render()}
    else if(it.go){screen=it.go;sel=0;render()}
    else{curPlId=it.plId;screen='playlist';sel=0;render()}});
+  return}
+ if(screen==='genres'||screen==='moods'){const cat=screen==='genres'?'genre':'mood';
+  const items=defaultPlaylists(cat).map(p=>({label:p.name,sub:p.count+' songs',defId:p.id}));
+  sel=Math.max(0,Math.min(sel,Math.max(0,items.length-1)));
+  v.innerHTML='<div class="screenFit"><div class="listHead"><h3>'+(cat==='genre'?'Genres':'Moods')+'</h3></div><div class="listWin">'+
+   (items.length?rows(items):'<p class="plHint">Playlists are still loading.</p>')+'</div>'+
+   '<div class="plTools two" style="margin:6px 0 0"><button id="plBack">Playlists</button></div></div>';
+  $('#plBack').onclick=()=>{screen='playlists';sel=0;render()};
+  bindRows(it=>openDefaultPlaylist(it.defId,cat));
+  return}
+ if(screen==='defaultPlaylist'){const meta=defaultPlaylistMeta(curDefaultId);
+  const loaded=!!(playlists&&playlists[curDefaultId]);
+  const list=loaded?sortedSongs(playlistSongs(curDefaultId)):[];
+  sel=Math.max(0,Math.min(sel,Math.max(0,list.length-1)));
+  v.innerHTML='<div class="screenFit"><div class="listHead"><h3>'+esc(meta?meta.name:'Playlist')+'</h3>'+sortControl()+'</div>'+
+   '<div class="plTools two"><button id="defPlay" '+(list.length?'':'disabled')+'>Play</button>'+
+   '<button id="defBack">'+(curDefaultCat==='mood'?'Moods':'Genres')+'</button></div><div class="listWin">'+
+   (loaded?(list.length?rows(list.map(s=>({label:s.title,sub:fmt(s.dur),s})))
+     :'<p class="plHint">No songs here yet'+(!unlocked?' — sign in in Settings for the full playlist.':'.')+'</p>')
+    :'<p class="plHint">Loading playlist…</p>')+'</div></div>';
+  bindSort();
+  $('#defPlay').onclick=()=>{if(list.length){queue=list.slice();playAt(0,true)}};
+  $('#defBack').onclick=()=>{screen=curDefaultCat==='mood'?'moods':'genres';sel=0;render()};
+  bindRows(it=>{queue=list.slice();playAt(list.indexOf(it.s),true)});
   return}
  if(screen==='plPick'){const mine=myPlaylists();
   const song=songs.find(x=>x.n===plPickSong);
@@ -1062,7 +1100,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   return}
  if(screen==='about'){v.innerHTML=`<div class="screenFit aboutFit"><h3>About</h3><p class="aboutInfo"><b>FLOGGING MARS iPod</b><br>Model ${CFG.model} · OS ${CFG.version} · Build ${CFG.build} · Black Metallic LED<br>${CFG.demoUnlocked?'Demo device (clone of release)':'One device'} · ${identityLabel()}<br>
   Songs: ${songs.length}${!unlocked?' demo':''}<br>
-  Playlists: Newest 10 ${playlistSongs('newest-10').length} · AI ${playlistSongs('ai').length} · Christmas ${playlistSongs('christmas').length} · Not Christmas ${playlistSongs('not-christmas').length} · Mine ${myPlaylists().length}<br>Video display: always (no option)</p>
+  Playlists: Newest 10 ${playlistSongs('newest-10').length} · AI ${playlistSongs('ai').length} · Christmas ${playlistSongs('christmas').length} · Not Christmas ${playlistSongs('not-christmas').length} · Genres ${defaultPlaylists('genre').length} · Moods ${defaultPlaylists('mood').length} · Mine ${myPlaylists().length}<br>Video display: always (no option)</p>
   <div class="legal"><h3>Read Me / Legal</h3>
   <p>Not-for-profit fan production and public demonstration. All rights reserved in the music; Ralph's own music is reserved to Ralph Koschnitzke / FLOGGING MARS. No reproduction rights are granted. Made with AI assistance. Trademarks belong to their owners. Provided as-is, without warranty.</p>
   <p>Settings, email and key are stored only on this device (local storage / cookies). Only if you choose Count me in, anonymous play, heart and flag totals are sent to the house counter; city/state aggregate only, no account, no GPS, no listening profile. Device only sends nothing. Donation unlock is checked against the access list; keep your key private.</p></div>

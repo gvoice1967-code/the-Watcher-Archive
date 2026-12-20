@@ -1,0 +1,810 @@
+{
+ "name": "Metal & Industrial",
+ "id": "genre-metal-industrial",
+ "default": true,
+ "category": "genre",
+ "sort": "creation-date-desc",
+ "updated": "2026-12-20T22:08:26.140741+00:00",
+ "count": 133,
+ "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
+ "songs": [
+  {
+   "n": 1818,
+   "title": "Callback v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 200
+  },
+  {
+   "n": 1817,
+   "title": "Callback v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 195
+  },
+  {
+   "n": 1782,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1781,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 210
+  },
+  {
+   "n": 1780,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 207
+  },
+  {
+   "n": 1779,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 244
+  },
+  {
+   "n": 1778,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 214
+  },
+  {
+   "n": 1777,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 240
+  },
+  {
+   "n": 1776,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 227
+  },
+  {
+   "n": 1775,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 229
+  },
+  {
+   "n": 1774,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1773,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 218
+  },
+  {
+   "n": 1772,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 222
+  },
+  {
+   "n": 1771,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 213
+  },
+  {
+   "n": 1770,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1769,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1768,
+   "title": "Carol of the Bells (fused n funked) (Remastered) v6.1",
+   "date": "2026-12-20",
+   "dur": 228
+  },
+  {
+   "n": 1767,
+   "title": "Carol of the Bells (fused n funked) (Remastered) v6.1",
+   "date": "2026-12-20",
+   "dur": 242
+  },
+  {
+   "n": 1625,
+   "title": "FORGIVEN",
+   "date": "2026-12-19",
+   "dur": 363
+  },
+  {
+   "n": 1624,
+   "title": "FORGIVEN",
+   "date": "2026-12-19",
+   "dur": 362
+  },
+  {
+   "n": 1307,
+   "title": "Prays Four the Mourning",
+   "date": "2026-12-06",
+   "dur": 150
+  },
+  {
+   "n": 1294,
+   "title": "Prays Four the Mourning",
+   "date": "2026-12-06",
+   "dur": 158
+  },
+  {
+   "n": 1283,
+   "title": "Good Times for a Change",
+   "date": "2026-12-04",
+   "dur": 166
+  },
+  {
+   "n": 1282,
+   "title": "Good Times for a Change",
+   "date": "2026-12-04",
+   "dur": 145
+  },
+  {
+   "n": 1281,
+   "title": "AwhiterShaydeofwhenaMan",
+   "date": "2026-12-04",
+   "dur": 175
+  },
+  {
+   "n": 1280,
+   "title": "AwhiterShaydeofwhenaMan",
+   "date": "2026-12-04",
+   "dur": 164
+  },
+  {
+   "n": 1279,
+   "title": "AwhiterShaydeofwhenaMan",
+   "date": "2026-12-04",
+   "dur": 191
+  },
+  {
+   "n": 1277,
+   "title": "Izz-inn-it Good Norweejinn",
+   "date": "2026-12-03",
+   "dur": 124
+  },
+  {
+   "n": 1276,
+   "title": "Izz-inn-it Good Norweejinn (Remastered)",
+   "date": "2026-12-03",
+   "dur": 124
+  },
+  {
+   "n": 1173,
+   "title": "Mrscrooge",
+   "date": "2026-11-27",
+   "dur": 298
+  },
+  {
+   "n": 1157,
+   "title": "HO HO HO\u2014WRONG! (Cover)",
+   "date": "2026-11-26",
+   "dur": 252
+  },
+  {
+   "n": 1156,
+   "title": "HO HO HO\u2014WRONG! (Cover)",
+   "date": "2026-11-26",
+   "dur": 249
+  },
+  {
+   "n": 1142,
+   "title": "Frostee the Snowman",
+   "date": "2026-11-26",
+   "dur": 195
+  },
+  {
+   "n": 1139,
+   "title": "Be Not Afraid",
+   "date": "2026-11-25",
+   "dur": 430
+  },
+  {
+   "n": 1135,
+   "title": "A Bent Tin Pan and a",
+   "date": "2026-11-25",
+   "dur": 240
+  },
+  {
+   "n": 1134,
+   "title": "Paradise Without the Love",
+   "date": "2026-11-25",
+   "dur": 188
+  },
+  {
+   "n": 1123,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 213
+  },
+  {
+   "n": 1122,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 197
+  },
+  {
+   "n": 1104,
+   "title": "Yuletide Joy (Cover)",
+   "date": "2026-11-24",
+   "dur": 202
+  },
+  {
+   "n": 1103,
+   "title": "Yuletide Joy (Cover)",
+   "date": "2026-11-24",
+   "dur": 203
+  },
+  {
+   "n": 1102,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 234
+  },
+  {
+   "n": 1101,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 217
+  },
+  {
+   "n": 1093,
+   "title": "Eye Sang the Carol",
+   "date": "2026-11-24",
+   "dur": 281
+  },
+  {
+   "n": 1092,
+   "title": "Eye Sang the Carol",
+   "date": "2026-11-24",
+   "dur": 259
+  },
+  {
+   "n": 1091,
+   "title": "Eye Sang the Carol",
+   "date": "2026-11-24",
+   "dur": 230
+  },
+  {
+   "n": 1090,
+   "title": "Eye Sang the Carol",
+   "date": "2026-11-24",
+   "dur": 243
+  },
+  {
+   "n": 1089,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 297
+  },
+  {
+   "n": 1088,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 283
+  },
+  {
+   "n": 1087,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 277
+  },
+  {
+   "n": 1086,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 290
+  },
+  {
+   "n": 1085,
+   "title": "Age of Ahquarious",
+   "date": "2026-11-24",
+   "dur": 243
+  },
+  {
+   "n": 985,
+   "title": "One More Step",
+   "date": "2026-11-23",
+   "dur": 232
+  },
+  {
+   "n": 1057,
+   "title": "This Is The Day",
+   "date": "2026-11-15",
+   "dur": 195
+  },
+  {
+   "n": 1063,
+   "title": "reemember",
+   "date": "2026-11-13",
+   "dur": 253
+  },
+  {
+   "n": 1058,
+   "title": "Mee and My Drum",
+   "date": "2026-11-13",
+   "dur": 228
+  },
+  {
+   "n": 1067,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 202
+  },
+  {
+   "n": 1066,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 171
+  },
+  {
+   "n": 1065,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 198
+  },
+  {
+   "n": 1064,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 215
+  },
+  {
+   "n": 84,
+   "title": "The One I've Been Running",
+   "date": "2026-09-26",
+   "dur": null
+  },
+  {
+   "n": 85,
+   "title": "Way",
+   "date": "2026-09-25",
+   "dur": 1392
+  },
+  {
+   "n": 92,
+   "title": "When the Spotlight Fades",
+   "date": "2026-09-07",
+   "dur": null
+  },
+  {
+   "n": 96,
+   "title": "christshack (Add Instrumental) x WIPEIT (Mashup)",
+   "date": "2026-07-11",
+   "dur": null
+  },
+  {
+   "n": 102,
+   "title": "MupputIvth",
+   "date": "2026-07-07",
+   "dur": null
+  },
+  {
+   "n": 101,
+   "title": "Golden Ticket (Fade Out) (Remastered)",
+   "date": "2026-07-07",
+   "dur": null
+  },
+  {
+   "n": 103,
+   "title": "MajorMayor",
+   "date": "2026-06-30",
+   "dur": null
+  },
+  {
+   "n": 107,
+   "title": "Clear Borders",
+   "date": "2026-06-23",
+   "dur": null
+  },
+  {
+   "n": 111,
+   "title": "eyminnHeaven",
+   "date": "2026-06-21",
+   "dur": null
+  },
+  {
+   "n": 110,
+   "title": "callMeBruce x Mrnagain (Mashup)",
+   "date": "2026-06-21",
+   "dur": null
+  },
+  {
+   "n": 120,
+   "title": "callMeBruce",
+   "date": "2026-06-07",
+   "dur": null
+  },
+  {
+   "n": 124,
+   "title": "Dontlookagain",
+   "date": "2026-06-06",
+   "dur": null
+  },
+  {
+   "n": 155,
+   "title": "Preapproved Rage",
+   "date": "2026-05-19",
+   "dur": null
+  },
+  {
+   "n": 161,
+   "title": "Suno-phobia covered",
+   "date": "2026-05-17",
+   "dur": null
+  },
+  {
+   "n": 158,
+   "title": "Blinded",
+   "date": "2026-05-17",
+   "dur": null
+  },
+  {
+   "n": 166,
+   "title": "Skeleton Stiffen",
+   "date": "2026-05-08",
+   "dur": null
+  },
+  {
+   "n": 169,
+   "title": "Rock On 4 Christ!",
+   "date": "2026-05-02",
+   "dur": 184
+  },
+  {
+   "n": 170,
+   "title": "VirgilBach x Carousel x Waltz God Drop (Mashup)",
+   "date": "2026-05-01",
+   "dur": null
+  },
+  {
+   "n": 193,
+   "title": "Barefoot Heart",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 186,
+   "title": "Take a dip in the water... (Remastered) (Cover)",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 185,
+   "title": "Take a dip in the water... (Remastered) (Cover)",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 199,
+   "title": "Skipper Stichin' Kingdom 26",
+   "date": "2026-04-19",
+   "dur": null
+  },
+  {
+   "n": 198,
+   "title": "Skipper Stichin' Kingdom 26",
+   "date": "2026-04-19",
+   "dur": null
+  },
+  {
+   "n": 197,
+   "title": "Skipper Stichin' KINGDOM 26",
+   "date": "2026-04-19",
+   "dur": null
+  },
+  {
+   "n": 213,
+   "title": "Green Shoots Melt",
+   "date": "2026-04-08",
+   "dur": null
+  },
+  {
+   "n": 212,
+   "title": "(Sunday Remastered)",
+   "date": "2026-04-08",
+   "dur": null
+  },
+  {
+   "n": 215,
+   "title": "Wakin on the Edge",
+   "date": "2026-04-07",
+   "dur": null
+  },
+  {
+   "n": 214,
+   "title": "Lacquered Thimble",
+   "date": "2026-04-07",
+   "dur": null
+  },
+  {
+   "n": 220,
+   "title": "No label\u2026 no system\u2026",
+   "date": "2026-03-23",
+   "dur": null
+  },
+  {
+   "n": 226,
+   "title": "HE IS",
+   "date": "2026-03-03",
+   "dur": null
+  },
+  {
+   "n": 241,
+   "title": "EndtimesBop (Remastered)",
+   "date": "2026-01-16",
+   "dur": null
+  },
+  {
+   "n": 1074,
+   "title": "Feelings",
+   "date": "2026-01-12",
+   "dur": 242
+  },
+  {
+   "n": 1073,
+   "title": "Feelings",
+   "date": "2026-01-12",
+   "dur": 263
+  },
+  {
+   "n": 1072,
+   "title": "Feelings",
+   "date": "2026-01-12",
+   "dur": 270
+  },
+  {
+   "n": 1151,
+   "title": "Celebrate the King (early) (Cover)",
+   "date": "2025-11-27",
+   "dur": 282
+  },
+  {
+   "n": 1150,
+   "title": "Celebrate the King (early) (Cover)",
+   "date": "2025-11-27",
+   "dur": 300
+  },
+  {
+   "n": 1149,
+   "title": "Joy",
+   "date": "2025-11-27",
+   "dur": 180
+  },
+  {
+   "n": 1148,
+   "title": "odetomeep (Cover)",
+   "date": "2025-11-27",
+   "dur": 176
+  },
+  {
+   "n": 1147,
+   "title": "O Holy Night (Cover)",
+   "date": "2025-11-27",
+   "dur": 300
+  },
+  {
+   "n": 979,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 226
+  },
+  {
+   "n": 975,
+   "title": "DLB (Remastered)",
+   "date": "",
+   "dur": 268
+  },
+  {
+   "n": 974,
+   "title": "DLB (Remastered)",
+   "date": "",
+   "dur": 257
+  },
+  {
+   "n": 973,
+   "title": "DLB (Remastered)",
+   "date": "",
+   "dur": 278
+  },
+  {
+   "n": 972,
+   "title": "DLB (Remastered)",
+   "date": "",
+   "dur": 270
+  },
+  {
+   "n": 971,
+   "title": "DLB (Remastered)",
+   "date": "",
+   "dur": 267
+  },
+  {
+   "n": 970,
+   "title": "DLB (Remastered)",
+   "date": "",
+   "dur": 269
+  },
+  {
+   "n": 969,
+   "title": "The Rebell Jesus",
+   "date": "",
+   "dur": 240
+  },
+  {
+   "n": 968,
+   "title": "The Rebell Jesus",
+   "date": "",
+   "dur": 223
+  },
+  {
+   "n": 963,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 259
+  },
+  {
+   "n": 962,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 265
+  },
+  {
+   "n": 956,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 274
+  },
+  {
+   "n": 953,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 265
+  },
+  {
+   "n": 952,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 262
+  },
+  {
+   "n": 947,
+   "title": "Bakk Two The Cross",
+   "date": "",
+   "dur": 303
+  },
+  {
+   "n": 946,
+   "title": "Bakk Two The Cross",
+   "date": "",
+   "dur": 274
+  },
+  {
+   "n": 945,
+   "title": "Bakk Two The Cross",
+   "date": "",
+   "dur": 268
+  },
+  {
+   "n": 944,
+   "title": "Bakk Two The Cross",
+   "date": "",
+   "dur": 252
+  },
+  {
+   "n": 943,
+   "title": "Bakk Two The Cross",
+   "date": "",
+   "dur": 263
+  },
+  {
+   "n": 942,
+   "title": "Bakk Two The Cross (Remastered)",
+   "date": "",
+   "dur": 262
+  },
+  {
+   "n": 941,
+   "title": "Bakk Two The Cross",
+   "date": "",
+   "dur": 257
+  },
+  {
+   "n": 940,
+   "title": "Bakk Two The Cross",
+   "date": "",
+   "dur": 262
+  },
+  {
+   "n": 936,
+   "title": "Watch Your Words",
+   "date": "",
+   "dur": 213
+  },
+  {
+   "n": 935,
+   "title": "Watch Your Words",
+   "date": "",
+   "dur": 286
+  },
+  {
+   "n": 934,
+   "title": "Watch Your Words",
+   "date": "",
+   "dur": 210
+  },
+  {
+   "n": 933,
+   "title": "Watch Your Words",
+   "date": "",
+   "dur": 208
+  },
+  {
+   "n": 917,
+   "title": "Master master",
+   "date": "",
+   "dur": 397
+  },
+  {
+   "n": 916,
+   "title": "Master master",
+   "date": "",
+   "dur": 454
+  },
+  {
+   "n": 914,
+   "title": "Master master",
+   "date": "",
+   "dur": 345
+  },
+  {
+   "n": 913,
+   "title": "Master master",
+   "date": "",
+   "dur": 322
+  },
+  {
+   "n": 912,
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "date": "",
+   "dur": 305
+  },
+  {
+   "n": 911,
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "date": "",
+   "dur": 317
+  },
+  {
+   "n": 901,
+   "title": "Sewthisizz",
+   "date": "",
+   "dur": 479
+  },
+  {
+   "n": 900,
+   "title": "Mary Chrisstmass",
+   "date": "",
+   "dur": 480
+  },
+  {
+   "n": 899,
+   "title": "Mary Chrisstmass",
+   "date": "",
+   "dur": 225
+  }
+ ]
+}

@@ -1,0 +1,480 @@
+{
+ "name": "Ballads, Crooner & Jazz",
+ "id": "genre-ballad-crooner-jazz",
+ "default": true,
+ "category": "genre",
+ "sort": "creation-date-desc",
+ "updated": "2026-12-20T22:08:26.140741+00:00",
+ "count": 78,
+ "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
+ "songs": [
+  {
+   "n": 1836,
+   "title": "Mentor's Hand",
+   "date": "2026-12-20",
+   "dur": 267
+  },
+  {
+   "n": 1835,
+   "title": "Mentor's Hand",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1834,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 294
+  },
+  {
+   "n": 1833,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 276
+  },
+  {
+   "n": 1782,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1781,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 210
+  },
+  {
+   "n": 1780,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 207
+  },
+  {
+   "n": 1779,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 244
+  },
+  {
+   "n": 1778,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 214
+  },
+  {
+   "n": 1777,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 240
+  },
+  {
+   "n": 1776,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 227
+  },
+  {
+   "n": 1775,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 229
+  },
+  {
+   "n": 1766,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 164
+  },
+  {
+   "n": 1765,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1764,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 160
+  },
+  {
+   "n": 1763,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 165
+  },
+  {
+   "n": 1762,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 148
+  },
+  {
+   "n": 1761,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 131
+  },
+  {
+   "n": 1758,
+   "title": "Snow Myzer",
+   "date": "2026-12-19",
+   "dur": 239
+  },
+  {
+   "n": 1757,
+   "title": "Snow Myzer",
+   "date": "2026-12-19",
+   "dur": 237
+  },
+  {
+   "n": 1744,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 219
+  },
+  {
+   "n": 1743,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 221
+  },
+  {
+   "n": 1742,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 232
+  },
+  {
+   "n": 1741,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 233
+  },
+  {
+   "n": 1740,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 238
+  },
+  {
+   "n": 1739,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 227
+  },
+  {
+   "n": 1571,
+   "title": "Christmas Let Him Say It At Last",
+   "date": "2026-12-17",
+   "dur": 324
+  },
+  {
+   "n": 1570,
+   "title": "Christmas Let Him Say It At Last",
+   "date": "2026-12-17",
+   "dur": 335
+  },
+  {
+   "n": 1314,
+   "title": "The Yellow Rose of Texas",
+   "date": "2026-12-07",
+   "dur": 203
+  },
+  {
+   "n": 1313,
+   "title": "The Yellow Rose of Texas",
+   "date": "2026-12-07",
+   "dur": 185
+  },
+  {
+   "n": 1306,
+   "title": "Christmas Time in the Glass",
+   "date": "2026-12-07",
+   "dur": 204
+  },
+  {
+   "n": 1305,
+   "title": "Christmastime in the Glass",
+   "date": "2026-12-07",
+   "dur": 192
+  },
+  {
+   "n": 1304,
+   "title": "Christmastime in the Glass",
+   "date": "2026-12-07",
+   "dur": 226
+  },
+  {
+   "n": 1290,
+   "title": "One Night in December",
+   "date": "2026-12-05",
+   "dur": 218
+  },
+  {
+   "n": 1289,
+   "title": "One Night in December",
+   "date": "2026-12-05",
+   "dur": 188
+  },
+  {
+   "n": 1288,
+   "title": "Punk Rock Christmas",
+   "date": "2026-12-05",
+   "dur": 225
+  },
+  {
+   "n": 1287,
+   "title": "Punk Rock Christmas",
+   "date": "2026-12-05",
+   "dur": 208
+  },
+  {
+   "n": 1278,
+   "title": "AwhiterShaydeofwhenaMan",
+   "date": "2026-12-04",
+   "dur": 205
+  },
+  {
+   "n": 1199,
+   "title": "Brick by Brick",
+   "date": "2026-12-01",
+   "dur": 297
+  },
+  {
+   "n": 1190,
+   "title": "Christmas Lites",
+   "date": "2026-11-29",
+   "dur": 210
+  },
+  {
+   "n": 1188,
+   "title": "Christmas Lites",
+   "date": "2026-11-29",
+   "dur": 238
+  },
+  {
+   "n": 1134,
+   "title": "Paradise Without the Love",
+   "date": "2026-11-25",
+   "dur": 188
+  },
+  {
+   "n": 565,
+   "title": "Wee Knead Eh Lid-dill",
+   "date": "2026-11-19",
+   "dur": 185
+  },
+  {
+   "n": 678,
+   "title": "Nativity (Kenya)",
+   "date": "2026-11-17",
+   "dur": 249
+  },
+  {
+   "n": 1067,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 202
+  },
+  {
+   "n": 74,
+   "title": "Judahrise (Cover)",
+   "date": "2026-11-06",
+   "dur": null
+  },
+  {
+   "n": 88,
+   "title": "ImposterlikeMe",
+   "date": "2026-09-22",
+   "dur": null
+  },
+  {
+   "n": 98,
+   "title": "You wanna draw close to me, the calling",
+   "date": "2026-07-11",
+   "dur": null
+  },
+  {
+   "n": 97,
+   "title": "Go Fishy Fishy in the Hot Tub",
+   "date": "2026-07-11",
+   "dur": null
+  },
+  {
+   "n": 122,
+   "title": "yoothtoday",
+   "date": "2026-06-06",
+   "dur": null
+  },
+  {
+   "n": 131,
+   "title": "Scroll Thesis Emoji",
+   "date": "2026-05-28",
+   "dur": null
+  },
+  {
+   "n": 145,
+   "title": "I'd GO",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 139,
+   "title": "Cat Sanctuary Scatter",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 135,
+   "title": "Ritzit",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 151,
+   "title": "Sacred Page Clears Throat",
+   "date": "2026-05-20",
+   "dur": null
+  },
+  {
+   "n": 150,
+   "title": "Better Than Yours",
+   "date": "2026-05-20",
+   "dur": null
+  },
+  {
+   "n": 171,
+   "title": "God is in the Reign",
+   "date": "2026-05-01",
+   "dur": null
+  },
+  {
+   "n": 191,
+   "title": "Barefoot Heart",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 183,
+   "title": "Jesus Captain Starship",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 182,
+   "title": "Jesus Captain Starship",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 215,
+   "title": "Wakin on the Edge",
+   "date": "2026-04-07",
+   "dur": null
+  },
+  {
+   "n": 214,
+   "title": "Lacquered Thimble",
+   "date": "2026-04-07",
+   "dur": null
+  },
+  {
+   "n": 226,
+   "title": "HE IS",
+   "date": "2026-03-03",
+   "dur": null
+  },
+  {
+   "n": 251,
+   "title": "POYSON1 (Remastered)",
+   "date": "2026-01-06",
+   "dur": null
+  },
+  {
+   "n": 978,
+   "title": "DLB (Remastered)",
+   "date": "",
+   "dur": 256
+  },
+  {
+   "n": 961,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 212
+  },
+  {
+   "n": 960,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 225
+  },
+  {
+   "n": 925,
+   "title": "Rosie",
+   "date": "",
+   "dur": 245
+  },
+  {
+   "n": 924,
+   "title": "Rosie",
+   "date": "",
+   "dur": 237
+  },
+  {
+   "n": 923,
+   "title": "Rosie",
+   "date": "",
+   "dur": 231
+  },
+  {
+   "n": 922,
+   "title": "Rosie",
+   "date": "",
+   "dur": 251
+  },
+  {
+   "n": 921,
+   "title": "Rosie",
+   "date": "",
+   "dur": 284
+  },
+  {
+   "n": 910,
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "date": "",
+   "dur": 302
+  },
+  {
+   "n": 909,
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "date": "",
+   "dur": 260
+  },
+  {
+   "n": 908,
+   "title": "A Little Help From My King",
+   "date": "",
+   "dur": 214
+  },
+  {
+   "n": 907,
+   "title": "A Little Help From My King",
+   "date": "",
+   "dur": 250
+  },
+  {
+   "n": 906,
+   "title": "A Little Help From My King",
+   "date": "",
+   "dur": 268
+  },
+  {
+   "n": 905,
+   "title": "A Little Help From My King",
+   "date": "",
+   "dur": 212
+  }
+ ]
+}

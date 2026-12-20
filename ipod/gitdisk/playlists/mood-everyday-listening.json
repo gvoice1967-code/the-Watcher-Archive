@@ -1,0 +1,822 @@
+{
+ "name": "Everyday Listening",
+ "id": "mood-everyday-listening",
+ "default": true,
+ "category": "mood",
+ "sort": "creation-date-desc",
+ "updated": "2026-12-20T22:08:26.140741+00:00",
+ "count": 135,
+ "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
+ "songs": [
+  {
+   "n": 1689,
+   "title": "If I Could Grow Wings",
+   "date": "2026-12-19",
+   "dur": 203
+  },
+  {
+   "n": 1687,
+   "title": "I WANT YOU II (Remastered)",
+   "date": "2026-12-19",
+   "dur": 220
+  },
+  {
+   "n": 1686,
+   "title": "Mr Blue (Cover)",
+   "date": "2026-12-19",
+   "dur": 211
+  },
+  {
+   "n": 1684,
+   "title": "Time (Cover) (Cover) (Remastered)",
+   "date": "2026-12-19",
+   "dur": 297
+  },
+  {
+   "n": 1683,
+   "title": "World is burning",
+   "date": "2026-12-19",
+   "dur": 247
+  },
+  {
+   "n": 1676,
+   "title": "(What can wash away my sin\u2026) (Cover)",
+   "date": "2026-12-19",
+   "dur": 340
+  },
+  {
+   "n": 1675,
+   "title": "(Ooh-wee!) Talkbox: \u201cAnybody in here bee",
+   "date": "2026-12-19",
+   "dur": 228
+  },
+  {
+   "n": 1674,
+   "title": "BORROWED ONE MO TIME",
+   "date": "2026-12-19",
+   "dur": 187
+  },
+  {
+   "n": 1673,
+   "title": "Inspired by Ho ho ho WRONG (Remastered) (Cover)",
+   "date": "2026-12-19",
+   "dur": 223
+  },
+  {
+   "n": 1671,
+   "title": "A shaking stirs the earth below, (Cover) (Cover) (Remastered)",
+   "date": "2026-12-19",
+   "dur": 232
+  },
+  {
+   "n": 1669,
+   "title": "Take a dip in the water... (Remastered) (Cover)",
+   "date": "2026-12-19",
+   "dur": 279
+  },
+  {
+   "n": 1668,
+   "title": "vhs2 (Cover)",
+   "date": "2026-12-19",
+   "dur": 262
+  },
+  {
+   "n": 1667,
+   "title": "BACK 2 IT",
+   "date": "2026-12-19",
+   "dur": 167
+  },
+  {
+   "n": 1666,
+   "title": "dbmd (Cover) (Remastered)",
+   "date": "2026-12-19",
+   "dur": 289
+  },
+  {
+   "n": 1665,
+   "title": "Inspired by The Past Remastered",
+   "date": "2026-12-19",
+   "dur": 259
+  },
+  {
+   "n": 1664,
+   "title": "jch (Cover)",
+   "date": "2026-12-19",
+   "dur": 225
+  },
+  {
+   "n": 1662,
+   "title": "HERBIE (Cover)",
+   "date": "2026-12-19",
+   "dur": 300
+  },
+  {
+   "n": 1661,
+   "title": "Stay (I Found You)",
+   "date": "2026-12-19",
+   "dur": 242
+  },
+  {
+   "n": 1660,
+   "title": "The Fringe",
+   "date": "2026-12-19",
+   "dur": 272
+  },
+  {
+   "n": 1659,
+   "title": "A Lot of Disco (Cover)",
+   "date": "2026-12-19",
+   "dur": 311
+  },
+  {
+   "n": 1657,
+   "title": "RUN 2 THE WORD (reborn)",
+   "date": "2026-12-19",
+   "dur": 384
+  },
+  {
+   "n": 1656,
+   "title": "Muney (Cover)",
+   "date": "2026-12-19",
+   "dur": 413
+  },
+  {
+   "n": 1652,
+   "title": "Always There",
+   "date": "2026-12-19",
+   "dur": 222
+  },
+  {
+   "n": 1649,
+   "title": "(hey-hey\u2026 hey-hey\u2026) (Remastered) x 396.8s Recording (Feb 8 @ 2:06 PM) (Mashup)",
+   "date": "2026-12-19",
+   "dur": 262
+  },
+  {
+   "n": 1647,
+   "title": "rUn 2 The Word (Remastered) x rUn\u2026 x themostremasteredx2 (Mashup)",
+   "date": "2026-12-19",
+   "dur": 107
+  },
+  {
+   "n": 1646,
+   "title": "My Brain's a Blender",
+   "date": "2026-12-19",
+   "dur": 197
+  },
+  {
+   "n": 1643,
+   "title": "YouCut_20260207_163232109_07022026 x audio_2whata x ULF Bass music vio\u2026 (Mashup)",
+   "date": "2026-12-19",
+   "dur": 177
+  },
+  {
+   "n": 1641,
+   "title": "Overthereign (Remastered)",
+   "date": "2026-12-19",
+   "dur": 381
+  },
+  {
+   "n": 1640,
+   "title": "UntitledJan312026946PM x rHowse (\u2026 x UntitledJan312026946PM x rHowse (\u2026 (Mashup)",
+   "date": "2026-12-19",
+   "dur": 304
+  },
+  {
+   "n": 1639,
+   "title": "After Work",
+   "date": "2026-12-19",
+   "dur": 151
+  },
+  {
+   "n": 1638,
+   "title": "DLB",
+   "date": "2026-12-19",
+   "dur": 242
+  },
+  {
+   "n": 1637,
+   "title": "Leeeen x (Bum bum bum bum bum bum\u2026 x Satisfaction x Satisfaction (Mash\u2026 (Mashup)",
+   "date": "2026-12-19",
+   "dur": 69
+  },
+  {
+   "n": 1636,
+   "title": "Cowbells? x Satisfaction x Satisfaction (Mash\u2026 (Mashup)",
+   "date": "2026-12-19",
+   "dur": 349
+  },
+  {
+   "n": 1635,
+   "title": "Satisfaction x Satisfaction (Mash\u2026 x Satisfaction x Satisfaction (Mash\u2026 (Mashup)",
+   "date": "2026-12-19",
+   "dur": 260
+  },
+  {
+   "n": 1633,
+   "title": "HANDS FULL OF SEED",
+   "date": "2026-12-19",
+   "dur": 365
+  },
+  {
+   "n": 1632,
+   "title": "GET FREE",
+   "date": "2026-12-19",
+   "dur": 228
+  },
+  {
+   "n": 1631,
+   "title": "Papalis",
+   "date": "2026-12-19",
+   "dur": 316
+  },
+  {
+   "n": 1599,
+   "title": "Andrew Cover",
+   "date": "2026-12-18",
+   "dur": 380
+  },
+  {
+   "n": 1597,
+   "title": "Andrew Cover",
+   "date": "2026-12-18",
+   "dur": 369
+  },
+  {
+   "n": 1596,
+   "title": "Andrew Cover",
+   "date": "2026-12-18",
+   "dur": 359
+  },
+  {
+   "n": 1589,
+   "title": "What a Beautiful Name (reimagined)",
+   "date": "2026-12-17",
+   "dur": 122
+  },
+  {
+   "n": 1588,
+   "title": "What a Beautiful Name (reimagined)",
+   "date": "2026-12-17",
+   "dur": 61
+  },
+  {
+   "n": 1587,
+   "title": "What a Beautiful Name (reimagined)",
+   "date": "2026-12-17",
+   "dur": 177
+  },
+  {
+   "n": 1586,
+   "title": "What a Beautiful Name (reimagined)",
+   "date": "2026-12-17",
+   "dur": 155
+  },
+  {
+   "n": 1585,
+   "title": "Come What May (B Linked Redo)",
+   "date": "2026-12-17",
+   "dur": 280
+  },
+  {
+   "n": 1584,
+   "title": "Come What May (B Linked Redo)",
+   "date": "2026-12-17",
+   "dur": 288
+  },
+  {
+   "n": 1582,
+   "title": "Come What May (A Source Redo)",
+   "date": "2026-12-17",
+   "dur": 307
+  },
+  {
+   "n": 1559,
+   "title": "SAD-SET-FREE",
+   "date": "2026-12-16",
+   "dur": 278
+  },
+  {
+   "n": 1558,
+   "title": "SAD-SET-FREE",
+   "date": "2026-12-16",
+   "dur": 280
+  },
+  {
+   "n": 1557,
+   "title": "NUTHING-ELS",
+   "date": "2026-12-16",
+   "dur": 257
+  },
+  {
+   "n": 1556,
+   "title": "NUTHING-ELS",
+   "date": "2026-12-16",
+   "dur": 302
+  },
+  {
+   "n": 1553,
+   "title": "SleeepWithBothEyesOhpen",
+   "date": "2026-12-16",
+   "dur": 303
+  },
+  {
+   "n": 1552,
+   "title": "SleeepWithBothEyesOhpen",
+   "date": "2026-12-16",
+   "dur": 265
+  },
+  {
+   "n": 1551,
+   "title": "Mas-ter-srv",
+   "date": "2026-12-16",
+   "dur": 467
+  },
+  {
+   "n": 1550,
+   "title": "Mas-ter-srv",
+   "date": "2026-12-16",
+   "dur": 386
+  },
+  {
+   "n": 1549,
+   "title": "(Billywho?)",
+   "date": "2026-12-16",
+   "dur": 340
+  },
+  {
+   "n": 1548,
+   "title": "(Billywho?)",
+   "date": "2026-12-16",
+   "dur": 337
+  },
+  {
+   "n": 1547,
+   "title": "wtbtm",
+   "date": "2026-12-16",
+   "dur": 276
+  },
+  {
+   "n": 1546,
+   "title": "wtbtm",
+   "date": "2026-12-16",
+   "dur": 257
+  },
+  {
+   "n": 1545,
+   "title": "THE TOLL",
+   "date": "2026-12-16",
+   "dur": 263
+  },
+  {
+   "n": 1544,
+   "title": "THE TOLL",
+   "date": "2026-12-16",
+   "dur": 256
+  },
+  {
+   "n": 1541,
+   "title": "SAD-SET-FREE",
+   "date": "2026-12-16",
+   "dur": 297
+  },
+  {
+   "n": 1540,
+   "title": "SAD-SET-FREE",
+   "date": "2026-12-16",
+   "dur": 284
+  },
+  {
+   "n": 1539,
+   "title": "NUTHING-ELS",
+   "date": "2026-12-16",
+   "dur": 262
+  },
+  {
+   "n": 1538,
+   "title": "NUTHING-ELS",
+   "date": "2026-12-16",
+   "dur": 260
+  },
+  {
+   "n": 1535,
+   "title": "SleeepWithBothEyesOhpen",
+   "date": "2026-12-16",
+   "dur": 330
+  },
+  {
+   "n": 1534,
+   "title": "SleeepWithBothEyesOhpen",
+   "date": "2026-12-16",
+   "dur": 317
+  },
+  {
+   "n": 1533,
+   "title": "Mas-ter-srv",
+   "date": "2026-12-16",
+   "dur": 362
+  },
+  {
+   "n": 1532,
+   "title": "Mas-ter-srv",
+   "date": "2026-12-16",
+   "dur": 369
+  },
+  {
+   "n": 1531,
+   "title": "(Billywho?)",
+   "date": "2026-12-16",
+   "dur": 304
+  },
+  {
+   "n": 1530,
+   "title": "(Billywho?)",
+   "date": "2026-12-16",
+   "dur": 322
+  },
+  {
+   "n": 1529,
+   "title": "wtbtm",
+   "date": "2026-12-16",
+   "dur": 263
+  },
+  {
+   "n": 1528,
+   "title": "wtbtm",
+   "date": "2026-12-16",
+   "dur": 262
+  },
+  {
+   "n": 1276,
+   "title": "Izz-inn-it Good Norweejinn (Remastered)",
+   "date": "2026-12-03",
+   "dur": 124
+  },
+  {
+   "n": 1274,
+   "title": "Izz-inn-it Good Norweejinn (Remastered)",
+   "date": "2026-12-03",
+   "dur": 174
+  },
+  {
+   "n": 1134,
+   "title": "Paradise Without the Love",
+   "date": "2026-11-25",
+   "dur": 188
+  },
+  {
+   "n": 89,
+   "title": "Batenikid (Remastered)",
+   "date": "2026-09-22",
+   "dur": null
+  },
+  {
+   "n": 88,
+   "title": "ImposterlikeMe",
+   "date": "2026-09-22",
+   "dur": null
+  },
+  {
+   "n": 90,
+   "title": "M love (Cover)",
+   "date": "2026-09-14",
+   "dur": null
+  },
+  {
+   "n": 102,
+   "title": "MupputIvth",
+   "date": "2026-07-07",
+   "dur": null
+  },
+  {
+   "n": 106,
+   "title": "JaneBillieBeatTheLaundry release (Remastered x2)",
+   "date": "2026-06-26",
+   "dur": null
+  },
+  {
+   "n": 112,
+   "title": "Mraishood2",
+   "date": "2026-06-21",
+   "dur": null
+  },
+  {
+   "n": 108,
+   "title": "Head Over Heels for You",
+   "date": "2026-06-21",
+   "dur": null
+  },
+  {
+   "n": 116,
+   "title": "His Love Is the Only Thing",
+   "date": "2026-06-12",
+   "dur": null
+  },
+  {
+   "n": 120,
+   "title": "callMeBruce",
+   "date": "2026-06-07",
+   "dur": null
+  },
+  {
+   "n": 119,
+   "title": "DizzPaygeIsAldoKleenmuz x DizzPaygeIsAldoKleen (Mashup)",
+   "date": "2026-06-07",
+   "dur": null
+  },
+  {
+   "n": 124,
+   "title": "Dontlookagain",
+   "date": "2026-06-06",
+   "dur": null
+  },
+  {
+   "n": 256,
+   "title": "Rusted Cage",
+   "date": "2026-05-23",
+   "dur": 228
+  },
+  {
+   "n": 255,
+   "title": "He is Enough",
+   "date": "2026-05-23",
+   "dur": 216
+  },
+  {
+   "n": 148,
+   "title": "Void Climb",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 136,
+   "title": "Untitled",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 155,
+   "title": "Preapproved Rage",
+   "date": "2026-05-19",
+   "dur": null
+  },
+  {
+   "n": 258,
+   "title": "VirgilBach x Ode 2 (Mashup)",
+   "date": "2026-05-01",
+   "dur": 208
+  },
+  {
+   "n": 259,
+   "title": "Untitled 2",
+   "date": "2026-04-28",
+   "dur": 227
+  },
+  {
+   "n": 208,
+   "title": "All good (Remastered)",
+   "date": "2026-04-15",
+   "dur": null
+  },
+  {
+   "n": 213,
+   "title": "Green Shoots Melt",
+   "date": "2026-04-08",
+   "dur": null
+  },
+  {
+   "n": 229,
+   "title": "Fill Me Up",
+   "date": "2026-02-12",
+   "dur": null
+  },
+  {
+   "n": 240,
+   "title": "The Most",
+   "date": "2026-01-25",
+   "dur": null
+  },
+  {
+   "n": 1083,
+   "title": "I know",
+   "date": "2026-01-06",
+   "dur": 22
+  },
+  {
+   "n": 1081,
+   "title": "I know",
+   "date": "2026-01-06",
+   "dur": 15
+  },
+  {
+   "n": 1075,
+   "title": "I know",
+   "date": "2026-01-06",
+   "dur": 72
+  },
+  {
+   "n": 1039,
+   "title": "New_Project-7 (Cover)",
+   "date": "2025-12-15",
+   "dur": 244
+  },
+  {
+   "n": 1080,
+   "title": "Child  (Remastered)",
+   "date": "2025-11-19",
+   "dur": 232
+  },
+  {
+   "n": 1079,
+   "title": "Child  (Remastered)",
+   "date": "2025-11-19",
+   "dur": 231
+  },
+  {
+   "n": 1020,
+   "title": "Capsule Meltdown",
+   "date": "",
+   "dur": 158
+  },
+  {
+   "n": 1019,
+   "title": "Stay in the Vine",
+   "date": "",
+   "dur": 198
+  },
+  {
+   "n": 1018,
+   "title": "Parmeshwar Sadi Panah",
+   "date": "",
+   "dur": 284
+  },
+  {
+   "n": 1017,
+   "title": "I Will Sit With You",
+   "date": "",
+   "dur": 242
+  },
+  {
+   "n": 1015,
+   "title": "No Stranger to Me",
+   "date": "",
+   "dur": 257
+  },
+  {
+   "n": 1013,
+   "title": "Is This an Eternal Flame?",
+   "date": "",
+   "dur": 262
+  },
+  {
+   "n": 1012,
+   "title": "Eternal Flame",
+   "date": "",
+   "dur": 245
+  },
+  {
+   "n": 1011,
+   "title": "Eternal Flame",
+   "date": "",
+   "dur": 239
+  },
+  {
+   "n": 1010,
+   "title": "Eternal Flame",
+   "date": "",
+   "dur": 174
+  },
+  {
+   "n": 1007,
+   "title": "Lokt Them Up",
+   "date": "",
+   "dur": 240
+  },
+  {
+   "n": 1005,
+   "title": "Rockynbullwynkle",
+   "date": "",
+   "dur": 226
+  },
+  {
+   "n": 1003,
+   "title": "Egg Mann",
+   "date": "",
+   "dur": 266
+  },
+  {
+   "n": 1000,
+   "title": "I Am He",
+   "date": "",
+   "dur": 293
+  },
+  {
+   "n": 999,
+   "title": "I Am He",
+   "date": "",
+   "dur": 112
+  },
+  {
+   "n": 996,
+   "title": "I Am He",
+   "date": "",
+   "dur": 114
+  },
+  {
+   "n": 992,
+   "title": "Rockynbullwynkle",
+   "date": "",
+   "dur": 216
+  },
+  {
+   "n": 991,
+   "title": "Begin With Their Dignity",
+   "date": "",
+   "dur": 269
+  },
+  {
+   "n": 990,
+   "title": "Begin With Their Dignity",
+   "date": "",
+   "dur": 214
+  },
+  {
+   "n": 989,
+   "title": "Executive Version",
+   "date": "",
+   "dur": 210
+  },
+  {
+   "n": 988,
+   "title": "Raising Cain",
+   "date": "",
+   "dur": 170
+  },
+  {
+   "n": 986,
+   "title": "One More Step",
+   "date": "",
+   "dur": 249
+  },
+  {
+   "n": 977,
+   "title": "DLB (Remastered)",
+   "date": "",
+   "dur": 247
+  },
+  {
+   "n": 976,
+   "title": "DLB (Remastered)",
+   "date": "",
+   "dur": 273
+  },
+  {
+   "n": 938,
+   "title": "Watch Your Mouth",
+   "date": "",
+   "dur": 208
+  },
+  {
+   "n": 937,
+   "title": "Watch Your Mouth",
+   "date": "",
+   "dur": 212
+  },
+  {
+   "n": 916,
+   "title": "Master master",
+   "date": "",
+   "dur": 454
+  },
+  {
+   "n": 914,
+   "title": "Master master",
+   "date": "",
+   "dur": 345
+  },
+  {
+   "n": 913,
+   "title": "Master master",
+   "date": "",
+   "dur": 322
+  },
+  {
+   "n": 912,
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "date": "",
+   "dur": 305
+  },
+  {
+   "n": 911,
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "date": "",
+   "dur": 317
+  },
+  {
+   "n": 901,
+   "title": "Sewthisizz",
+   "date": "",
+   "dur": 479
+  }
+ ]
+}
