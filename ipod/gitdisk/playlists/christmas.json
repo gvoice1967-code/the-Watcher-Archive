@@ -3,9 +3,93 @@
  "id": "christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-20T05:55:45.165202+00:00",
- "count": 274,
+ "updated": "2026-12-20T07:27:44.808917+00:00",
+ "count": 288,
  "songs": [
+  {
+   "n": 1782,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1781,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 210
+  },
+  {
+   "n": 1780,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 207
+  },
+  {
+   "n": 1779,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 244
+  },
+  {
+   "n": 1778,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 214
+  },
+  {
+   "n": 1777,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 240
+  },
+  {
+   "n": 1776,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 227
+  },
+  {
+   "n": 1775,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 229
+  },
+  {
+   "n": 1774,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1773,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 218
+  },
+  {
+   "n": 1772,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 222
+  },
+  {
+   "n": 1771,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 213
+  },
+  {
+   "n": 1770,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1769,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 217
+  },
   {
    "n": 1768,
    "title": "Carol of the Bells (fused n funked) (Remastered) v6.1",

@@ -1,0 +1,19 @@
+{
+ "n": 1779,
+ "title": "Little Blackbird",
+ "date": "2026-12-20",
+ "dur": 244,
+ "audio": "https://xtools.questloops.com/api/suno/audio/fe38b3a0-f892-48d0-ad52-ea3aa7bd4e31",
+ "cover": "https://cdn1.suno.ai/image_large_fe38b3a0-f892-48d0-ad52-ea3aa7bd4e31.jpeg",
+ "suno": "https://suno.com/song/fe38b3a0-f892-48d0-ad52-ea3aa7bd4e31",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Little Blackbird"
+ }
+}

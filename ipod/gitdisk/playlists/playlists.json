@@ -1,6 +1,6 @@
 {
  "name": "FLOGGING MARS default playlists",
- "updated": "2026-12-20T05:55:45.165202+00:00",
+ "updated": "2026-12-20T07:27:44.808917+00:00",
  "playlists": [
   {
    "id": "newest-10",
@@ -13,7 +13,7 @@
    "id": "christmas",
    "name": "Christmas",
    "default": true,
-   "count": 274,
+   "count": 288,
    "file": "playlists/christmas.json"
   },
   {
