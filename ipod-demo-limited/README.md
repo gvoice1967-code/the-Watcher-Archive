@@ -1,0 +1,18 @@
+# FLOGGING MARS iPod Demo — Limited Time
+
+Limited-time clone of the demo iPod (Ralph 2026-12-20), maintained in
+parity with `ipod-demo/`: same OS 3.0.0-rc38, design, playlists,
+EQ, visualizer, video, background audio and song index (825
+songs, authoritative in `health.json`), all songs unlocked, no identity
+gate. Separate local settings (`edition: demo-limited`).
+
+- Entry: https://gvoice1967-code.github.io/the-Watcher-Archive/ipod-demo-limited/
+- Expires **January 2, 2027 at 12:00 AM Eastern** (2027-01-02T05:00:00Z). At/after
+  expiry the shell routes to the public iPod (`../ipod/` on the same
+  host) before loading any OS; an already-open clone routes itself then.
+- Maintenance: regenerated from the current demo by
+  `~/workspace/flogging-mars-ipod-system/sync_limited_demo.py` after
+  every demo build; songs/playlists come from the release gitdisk, so
+  catalog updates reach public, demo, and limited together. Push the
+  `ipod-demo-limited/` files with the demo files on every update.
+  The public iPod and the standing demo are untouched by this clone.

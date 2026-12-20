@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta http-equiv="Cache-Control" content="no-cache,no-store,must-revalidate">
+<meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<meta name="apple-mobile-web-app-title" content="FLOGGING MARS iPod Demo — Limited Time">
+<title>FLOGGING MARS iPod Demo — Limited Time</title><style>body{margin:0;min-height:100dvh;background:radial-gradient(120% 90% at 50% 0%,#1b1e25,#000 72%)}</style></head><body>
+<div id="boot" style="font-family:-apple-system,Helvetica,Arial,sans-serif;text-align:center;padding:40px;color:#eef2f8;font-weight:700;letter-spacing:.06em">FLOGGING MARS iPod Demo — Limited Time<br><small style="color:#7d8798;font-weight:500;letter-spacing:.04em">Model FM-POD-1 · Black Metallic LED · Limited-time demo — all songs unlocked until January 2, 2027 · checking for OS update…</small></div>
+<script>
+// Limited-time gate (Ralph 2026-12-20): expires Jan 2, 2027 12:00 AM EST;
+// at/after expiry route to the public iPod on this host before any OS loads.
+(()=>{const EXP=Date.parse('2027-01-02T05:00:00Z');const go=()=>location.replace(new URL('../ipod/',location.href).href);if(Date.now()>=EXP){go();return}setTimeout(go,Math.min(EXP-Date.now(),2147483647));})();
+</script>
+<script>
+// Device shell: model FM-POD-1. Only changes on a virtual-hardware model change (versioned).
+// OS auto-updates at startup; cached copy runs offline.
+(async()=>{const KEY='fm3-os-demo-limited-'+'rc38-20261219-clean-resume';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
+ /* rc22 (Ralph): GitHub PRIMARY, house Mac site MIRROR. OS fetch order:
+    GitHub, house LAN, house Tailscale, same-host relative, then cache.
+    From an HTTPS GitHub shell the HTTP house fetch is mixed-content
+    blocked and simply falls through until DDNS+HTTPS; locally served
+    shells can reach GitHub. rc21: timestamp query, no pinned build. */
+ for(const u of ['https://gvoice1967-code.github.io/the-Watcher-Archive/ipod-demo-limited/os/device-os.js?ts='+Date.now(),
+  'http://192.168.40.168:8081/ipod-demo-limited/os/device-os.js?ts='+Date.now(),
+  'http://100.94.195.85:8081/ipod-demo-limited/os/device-os.js?ts='+Date.now(),
+  'os/device-os.js?ts='+Date.now(),'../os/device-os.js?ts='+Date.now(),'os/device-os.js?v=rc38-20261219-clean-resume','../os/device-os.js?v=rc38-20261219-clean-resume']){
+  try{const r=await fetch(u,{cache:'no-store'});
+   if(r.ok){code=await r.text();try{localStorage.setItem(KEY,code)}catch(e){}break}}catch(e){}}
+ if(!code){try{code=localStorage.getItem(KEY)}catch(e){}}
+ if(code){document.getElementById('boot').remove();(0,eval)(code)}
+ else document.getElementById('boot').innerHTML='Could not load OS. Check connection and reopen.';
+})();
+</script></body></html>
