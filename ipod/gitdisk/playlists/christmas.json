@@ -3,9 +3,69 @@
  "id": "christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-20T05:12:06.728108+00:00",
- "count": 264,
+ "updated": "2026-12-20T05:55:45.165202+00:00",
+ "count": 274,
  "songs": [
+  {
+   "n": 1768,
+   "title": "Carol of the Bells (fused n funked) (Remastered) v6.1",
+   "date": "2026-12-20",
+   "dur": 228
+  },
+  {
+   "n": 1767,
+   "title": "Carol of the Bells (fused n funked) (Remastered) v6.1",
+   "date": "2026-12-20",
+   "dur": 242
+  },
+  {
+   "n": 1766,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 164
+  },
+  {
+   "n": 1765,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1764,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 160
+  },
+  {
+   "n": 1763,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 165
+  },
+  {
+   "n": 1762,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 148
+  },
+  {
+   "n": 1761,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 131
+  },
+  {
+   "n": 1760,
+   "title": "Mbs25 (Cover) v6.1",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1759,
+   "title": "Mbs25 (Cover) v6.1",
+   "date": "2026-12-20",
+   "dur": 147
+  },
   {
    "n": 1758,
    "title": "Snow Myzer",

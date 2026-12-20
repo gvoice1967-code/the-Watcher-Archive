@@ -1,0 +1,19 @@
+{
+ "n": 1766,
+ "title": "Blackbird v6.1",
+ "date": "2026-12-20",
+ "dur": 164,
+ "audio": "https://xtools.questloops.com/api/suno/audio/ee212a59-1c9d-4fc3-ad67-d9c80c3603d4",
+ "cover": "https://cdn1.suno.ai/image_large_ee212a59-1c9d-4fc3-ad67-d9c80c3603d4.jpeg",
+ "suno": "https://suno.com/song/ee212a59-1c9d-4fc3-ad67-d9c80c3603d4",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Blackbird v6.1"
+ }
+}

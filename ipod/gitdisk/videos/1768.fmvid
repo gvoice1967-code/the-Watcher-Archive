@@ -1,0 +1,19 @@
+{
+ "n": 1768,
+ "title": "Carol of the Bells (fused n funked) (Remastered) v6.1",
+ "date": "2026-12-20",
+ "dur": 228,
+ "audio": "https://xtools.questloops.com/api/suno/audio/04ebb742-f25c-4512-909f-1504cbf6d7e6",
+ "cover": "https://cdn1.suno.ai/image_large_04ebb742-f25c-4512-909f-1504cbf6d7e6.jpeg",
+ "suno": "https://suno.com/song/04ebb742-f25c-4512-909f-1504cbf6d7e6",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Carol of the Bells (fused n funked) (Remastered) v6.1"
+ }
+}

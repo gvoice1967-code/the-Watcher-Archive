@@ -1,0 +1,19 @@
+{
+ "n": 1759,
+ "title": "Mbs25 (Cover) v6.1",
+ "date": "2026-12-20",
+ "dur": 147,
+ "audio": "https://xtools.questloops.com/api/suno/audio/023bb70a-a9e4-470a-ad75-e14e72765b21",
+ "cover": "https://cdn1.suno.ai/image_large_023bb70a-a9e4-470a-ad75-e14e72765b21.jpeg",
+ "suno": "https://suno.com/song/023bb70a-a9e4-470a-ad75-e14e72765b21",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Mbs25 (Cover) v6.1"
+ }
+}
