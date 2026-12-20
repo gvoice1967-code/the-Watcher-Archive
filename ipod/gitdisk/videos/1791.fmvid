@@ -1,0 +1,19 @@
+{
+ "n": 1791,
+ "title": "Stomp the Silence, Emmanuel",
+ "date": "2026-12-20",
+ "dur": 235,
+ "audio": "https://xtools.questloops.com/api/suno/audio/8b0716b8-72a9-4fb2-9748-ee7d7e9806ec",
+ "cover": "https://cdn1.suno.ai/image_large_8b0716b8-72a9-4fb2-9748-ee7d7e9806ec.jpeg",
+ "suno": "https://suno.com/song/8b0716b8-72a9-4fb2-9748-ee7d7e9806ec",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Stomp the Silence, Emmanuel"
+ }
+}

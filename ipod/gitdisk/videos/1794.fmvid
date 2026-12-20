@@ -1,0 +1,19 @@
+{
+ "n": 1794,
+ "title": "Seven Beats of Waiting",
+ "date": "2026-12-20",
+ "dur": 300,
+ "audio": "https://xtools.questloops.com/api/suno/audio/9f822e9c-12fd-4bfe-9d09-8b1a3145fa0f",
+ "cover": "https://cdn1.suno.ai/image_large_9f822e9c-12fd-4bfe-9d09-8b1a3145fa0f.jpeg",
+ "suno": "https://suno.com/song/9f822e9c-12fd-4bfe-9d09-8b1a3145fa0f",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Seven Beats of Waiting"
+ }
+}

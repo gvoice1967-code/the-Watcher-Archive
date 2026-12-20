@@ -1,0 +1,19 @@
+{
+ "n": 1795,
+ "title": "Enough for Today",
+ "date": "2026-12-20",
+ "dur": 268,
+ "audio": "https://xtools.questloops.com/api/suno/audio/e5aed33f-c352-4dda-badf-40e719a19f00",
+ "cover": "https://cdn1.suno.ai/image_large_e5aed33f-c352-4dda-badf-40e719a19f00.jpeg",
+ "suno": "https://suno.com/song/e5aed33f-c352-4dda-badf-40e719a19f00",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Enough for Today"
+ }
+}

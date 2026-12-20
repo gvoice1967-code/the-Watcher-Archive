@@ -3,9 +3,45 @@
  "id": "christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-20T10:26:18.475310+00:00",
- "count": 294,
+ "updated": "2026-12-20T11:48:11.555905+00:00",
+ "count": 300,
  "songs": [
+  {
+   "n": 1794,
+   "title": "Seven Beats of Waiting",
+   "date": "2026-12-20",
+   "dur": 300
+  },
+  {
+   "n": 1793,
+   "title": "Seven Beats of Waiting",
+   "date": "2026-12-20",
+   "dur": 272
+  },
+  {
+   "n": 1792,
+   "title": "Stomp the Silence, Emmanuel",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1791,
+   "title": "Stomp the Silence, Emmanuel",
+   "date": "2026-12-20",
+   "dur": 235
+  },
+  {
+   "n": 1790,
+   "title": "Joy Came Rushing In",
+   "date": "2026-12-20",
+   "dur": 255
+  },
+  {
+   "n": 1789,
+   "title": "Joy Came Rushing In",
+   "date": "2026-12-20",
+   "dur": 254
+  },
   {
    "n": 1788,
    "title": "Nations Rejoice, Peace for the Hungry",

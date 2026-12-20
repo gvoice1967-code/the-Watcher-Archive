@@ -1,0 +1,19 @@
+{
+ "n": 1790,
+ "title": "Joy Came Rushing In",
+ "date": "2026-12-20",
+ "dur": 255,
+ "audio": "https://xtools.questloops.com/api/suno/audio/6c699e05-3dc2-45ba-b0e5-6646f090eaa9",
+ "cover": "https://cdn1.suno.ai/image_large_6c699e05-3dc2-45ba-b0e5-6646f090eaa9.jpeg",
+ "suno": "https://suno.com/song/6c699e05-3dc2-45ba-b0e5-6646f090eaa9",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Joy Came Rushing In"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "n": 1798,
+ "title": "I Forgive You First",
+ "date": "2026-12-20",
+ "dur": 254,
+ "audio": "https://xtools.questloops.com/api/suno/audio/55f9a8f8-ecf0-410d-b590-b7f12e41ebb7",
+ "cover": "https://cdn1.suno.ai/image_large_55f9a8f8-ecf0-410d-b590-b7f12e41ebb7.jpeg",
+ "suno": "https://suno.com/song/55f9a8f8-ecf0-410d-b590-b7f12e41ebb7",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "I Forgive You First"
+ }
+}
