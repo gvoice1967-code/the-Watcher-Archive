@@ -61,10 +61,10 @@ html,body{margin:0;height:100%;color:#e9eef7;-webkit-font-smoothing:antialiased;
  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;
  background:radial-gradient(120% 90% at 50% 0%,#1b1e25 0%,#0b0c10 48%,#000 100%)}
 input{-webkit-user-select:text;user-select:text}
-#wrap{height:100dvh;display:flex;align-items:center;justify-content:center;padding:8px;overflow:hidden}
+#wrap{height:100vh;height:100svh;display:flex;align-items:center;justify-content:center;padding:8px;overflow:hidden}
 /* FM-POD-1 Black Metallic LED model: black brushed-metal body, LED glass screen,
    red LED glow ring/selection/progress. Same layout/features both editions. */
-#pod{position:relative;width:min(94vw,392px);height:min(calc(100dvh - 16px),760px);touch-action:none;border-radius:34px;
+#pod{position:relative;width:min(94vw,392px);height:min(calc(100vh - 16px),760px);height:min(calc(100svh - 16px),760px);touch-action:none;border-radius:34px;
  padding:16px 16px 10px;display:flex;flex-direction:column;color:#e9eef7;
  background:
   repeating-linear-gradient(90deg,rgba(255,255,255,.016) 0 1px,transparent 1px 3px),
@@ -81,7 +81,7 @@ input{-webkit-user-select:text;user-select:text}
  border:1px solid #2b313c;
  box-shadow:inset 0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.07),
   inset 0 -18px 30px rgba(0,0,0,.55),0 1px 0 rgba(255,255,255,.05)}
-#bar{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:nowrap;white-space:nowrap;padding:7px 10px;font-size:10.5px;
+#bar{flex:none;height:32px;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:nowrap;white-space:nowrap;padding:7px 10px;font-size:10.5px;
  font-weight:700;letter-spacing:.08em;color:#c3ccd9;font-variant-numeric:tabular-nums;
  background:linear-gradient(#171b23,#0b0e13);border-bottom:1px solid rgba(255,255,255,.07)}
 .leddot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#ff2d2d;
@@ -90,7 +90,7 @@ input{-webkit-user-select:text;user-select:text}
 #bar>*{flex:none;white-space:nowrap}
 #bar .brand{letter-spacing:.10em}
 #clock{white-space:nowrap}
-#srcBar{font-size:9.5px;font-weight:800;letter-spacing:.06em;color:#e2d4ff;border:1px solid rgba(150,110,255,.65);
+#srcBar{min-width:64px;text-align:center;font-size:9.5px;font-weight:800;letter-spacing:.06em;color:#e2d4ff;border:1px solid rgba(150,110,255,.65);
  border-radius:999px;padding:1px 7px;white-space:nowrap;background:rgba(123,77,255,.28)}
 #srcBar.mirror{color:#bbf7d0;border-color:rgba(34,197,94,.6);background:rgba(34,197,94,.20)}
 #srcBar.loading{color:#fef08a;border-color:rgba(250,204,21,.65);background:rgba(250,204,21,.18)}
@@ -187,8 +187,8 @@ input[type=range]{accent-color:#d92323}
 #coverPh{display:flex;align-items:center;justify-content:center;text-align:center;
  background:radial-gradient(120% 120% at 50% 0%,#1a1f29,#07090e 75%);
  color:#ff5a5a;font-weight:800;font-size:15px;letter-spacing:.22em;line-height:1.7}
-#title{flex:none;text-align:center;font-weight:700;font-size:15.5px;letter-spacing:.01em;line-height:1.22;margin:5px 6px 1px;text-wrap:balance;overflow-wrap:anywhere;color:#fff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-#sub{flex:none;text-align:center;color:#7d8798;font-size:12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#title{flex:none;min-height:2.44em;text-align:center;font-weight:700;font-size:15.5px;letter-spacing:.01em;line-height:1.22;margin:5px 6px 1px;text-wrap:balance;overflow-wrap:anywhere;color:#fff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#sub{flex:none;height:1.35em;line-height:1.35;text-align:center;color:#7d8798;font-size:12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #prog{flex:none;height:4px;background:#1c212b;border-radius:2px;margin:7px 6px 0;cursor:pointer}
 #fill{position:relative;height:100%;width:0;border-radius:2px;background:linear-gradient(90deg,#ff5a3c,#e02323);box-shadow:0 0 10px rgba(255,45,45,.7)}
 #fill:after{content:"";position:absolute;right:-5px;top:50%;width:10px;height:10px;border-radius:50%;
@@ -213,8 +213,8 @@ input[type=range]{accent-color:#d92323}
 .bootMeta{position:relative;flex:none;color:#7d8798;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-top:8px}
 .bootHint{position:relative;flex:none;color:#a9b4c6;font-size:11px;font-weight:600;letter-spacing:.08em;margin-top:3px}
 @keyframes sway{0%,100%{transform:rotate(-1.6deg) translateY(0)}50%{transform:rotate(1.6deg) translateY(-6px)}}
-@media(max-height:720px){.eqrow{height:18px}.vizstyles button{min-height:32px}label{min-height:26px}.settingsFit{gap:4px}.unlockBox{gap:4px}.legal{font-size:11px;line-height:1.35}.aboutInfo{font-size:12px;line-height:1.4}#cover,#coverPh{max-width:124px;max-height:124px}#wheel{width:min(50vw,196px);margin-top:9px}#engrave{display:none}#viz{height:42px!important;margin-top:5px}#title{font-size:15px;margin-top:4px}.tgls{margin-top:6px}.tgls button{min-height:38px;font-size:12.5px}}
-@media(max-height:640px){#cover,#coverPh{max-width:104px;max-height:104px}#wheel{width:min(48vw,184px);margin-top:8px}.bootRemy{max-height:30%}#engrave{display:none}#viz{height:36px!important;margin-top:5px}#title{font-size:14.5px}.menu .row{font-size:15px;min-height:30px}.eqrow{height:18px}.vizstyles button{min-height:32px}.tgls button{min-height:36px}}
+#pod.h720 .eqrow{height:18px}#pod.h720 .vizstyles button{min-height:32px}#pod.h720 label{min-height:26px}#pod.h720 .settingsFit{gap:4px}#pod.h720 .unlockBox{gap:4px}#pod.h720 .legal{font-size:11px;line-height:1.35}#pod.h720 .aboutInfo{font-size:12px;line-height:1.4}#pod.h720 #cover,#pod.h720 #coverPh{max-width:124px;max-height:124px}#pod.h720 #wheel{width:min(50vw,196px);margin-top:9px}#pod.h720 #engrave{display:none}#pod.h720 #viz{height:42px!important;margin-top:5px}#pod.h720 #title{font-size:15px;margin-top:4px}#pod.h720 .tgls{margin-top:6px}#pod.h720 .tgls button{min-height:38px;font-size:12.5px}
+#pod.h640 #cover,#pod.h640 #coverPh{max-width:104px;max-height:104px}#pod.h640 #wheel{width:min(48vw,184px);margin-top:8px}#pod.h640 .bootRemy{max-height:30%}#pod.h640 #engrave{display:none}#pod.h640 #viz{height:36px!important;margin-top:5px}#pod.h640 #title{font-size:14.5px}#pod.h640 .menu .row{font-size:15px;min-height:30px}#pod.h640 .eqrow{height:18px}#pod.h640 .vizstyles button{min-height:32px}#pod.h640 .tgls button{min-height:36px}
 @media(prefers-reduced-motion:reduce){.bootRemy,#verse{animation:none}}
 #static canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55;image-rendering:pixelated}
 #verse{position:relative;flex:none;color:#f2f5fa;font-size:clamp(14.5px,4.2vw,17.5px);line-height:1.4;text-wrap:balance;background:rgba(5,8,13,.58);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:10px 14px 9px;margin-top:8px;max-width:min(92%,320px);box-shadow:0 10px 26px rgba(0,0,0,.65);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:fade 1.2s;text-shadow:0 1px 5px #000}
@@ -229,7 +229,7 @@ h3{margin:0 2px 6px;font-size:16.5px;flex:none;font-weight:700;letter-spacing:.0
 h3 small{color:#7d8798;font-size:12px;font-weight:500}
 #lockState{color:#a9b4c6;font-size:12px;line-height:1.3;margin:0 2px}
 .eqrow{display:flex;align-items:center;gap:8px;height:21px}.eqrow input[type=range]{height:21px;margin:0;padding:0}.eqrow input{flex:1}.eqrow span{color:#7d8798;font-size:12px;font-variant-numeric:tabular-nums}
-#viz{flex:none;display:block;width:100%;height:clamp(38px,7dvh,54px);margin-top:6px;border-radius:12px;cursor:pointer;background:#04060b;border:1px solid rgba(255,255,255,.10);box-shadow:inset 0 0 18px rgba(0,0,0,.85)}
+#viz{flex:none;display:block;width:100%;height:clamp(38px,7vh,54px);height:clamp(38px,7svh,54px);margin-top:6px;border-radius:12px;cursor:pointer;background:#04060b;border:1px solid rgba(255,255,255,.10);box-shadow:inset 0 0 18px rgba(0,0,0,.85)}
 .vizstyles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0}
 .vizstyles button{min-height:36px;border-radius:9px;border:1px solid #2a3342;color:#dbe2ee;font-size:12px;padding:4px 2px;line-height:1.15;font-weight:600;cursor:pointer;background:#12161e}
 .screenFit{height:100%;display:flex;flex-direction:column;min-height:0;overflow:hidden}
@@ -245,7 +245,7 @@ h3 small{color:#7d8798;font-size:12px;font-weight:500}
    phone behavior unchanged (wheel-driven selection window, no LCD
    swipe/scrollbar, Now Playing never scrolls, page never scrolls). */
 @media(min-width:900px) and (hover:hover) and (pointer:fine){
- #pod{width:min(94vw,440px);height:min(calc(100dvh - 16px),820px)}
+ #pod{width:min(94vw,440px);height:min(calc(100vh - 16px),820px);height:min(calc(100svh - 16px),820px)}
  .listWin{overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#c81e1e #14181f;
   overscroll-behavior:contain;touch-action:pan-y;cursor:grab}
  .listWin:active{cursor:grabbing}
@@ -352,6 +352,12 @@ h3 small{color:#7d8798;font-size:12px;font-weight:500}
 <div id="engrave">FM-POD-1 · BLACK METALLIC LED</div>
 </div></div><audio id="au" preload="auto" playsinline crossorigin="anonymous"></audio><audio id="auBg" preload="auto" playsinline></audio>`;
 const au=$('#au'),auBg=$('#auBg');
+/* rc38 stability (Ralph 2026-12-20 extended playing): controls must not kick up during extended playing. Height classes are set once at boot and re-set only on rotation/width change; iOS toolbar height changes are ignored. Classes live on #pod because paintSrcBar rewrites body.className. */
+(function(){const pod=$('#pod');if(!pod)return;let lastW=innerWidth;
+ const apply=()=>{const h=innerHeight;pod.classList.toggle('h720',h<=720);pod.classList.toggle('h640',h<=640)};
+ apply();
+ addEventListener('orientationchange',()=>setTimeout(()=>{lastW=innerWidth;apply()},60));
+ addEventListener('resize',()=>{if(Math.abs(innerWidth-lastW)>40){lastW=innerWidth;apply()}});})();
 setInterval(()=>{const c=$('#clock');if(!c)return;const t=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});if(c.textContent!==t)c.textContent=t},1000);
 function tip(t){if(!tooltips)return;const e=$('#tip');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2200)}
 function fmt(s){s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
@@ -548,7 +554,7 @@ function setPulse(v){v=Math.max(0,Math.min(1,v));
  pulseLevel=v;document.body.style.setProperty('--pulse',pulseLevel.toFixed(3))}
 function pulseWanted(){return pulseGlow&&!reducedMotion.matches&&playing&&!deck().paused&&!document.hidden}
 function pulseFrame(now){pulseRaf=0;if(!pulseWanted()){pulseLevel=0;document.body.style.setProperty('--pulse','0');pulseMode='rest';return}
- if(now-pulseLast<33){pulseRaf=requestAnimationFrame(pulseFrame);return}pulseLast=now; /* rc36 ~30fps */
+ if(now-pulseLast<66){pulseRaf=requestAnimationFrame(pulseFrame);return}pulseLast=now; /* stability ~15fps: blurred shadow repaint */
  let target=null;
  if(route==='fg'&&analyser&&graphDone){if(!pulseTd||pulseTd.length!==analyser.fftSize)pulseTd=new Uint8Array(analyser.fftSize);const td=pulseTd;
   analyser.getByteTimeDomainData(td);let sum=0;
@@ -564,7 +570,7 @@ function pulseFrame(now){pulseRaf=0;if(!pulseWanted()){pulseLevel=0;document.bod
     target=.30+.22*Math.sin(now/900)}}}
  else{pulseMode='breathing-fallback';target=.30+.22*Math.sin(now/900)}
  if(target==null)target=pulseLevel*.92;
- const k=target>pulseLevel?.45:.07; /* fast attack, slow release */
+ const k=target>pulseLevel?.65:.13; /* fast attack, slow release */
  setPulse(pulseLevel+(target-pulseLevel)*k);
  pulseRaf=requestAnimationFrame(pulseFrame)}
 function pulseSync(){if(pulseWanted()){if(!pulseRaf)pulseRaf=requestAnimationFrame(pulseFrame)}
@@ -580,6 +586,7 @@ if(reducedMotion.addEventListener)reducedMotion.addEventListener('change',pulseS
    GitHub cannot fetch the HTTP house mirror (browser mixed-content
    block) until the house gets DDNS+HTTPS; a locally served shell can
    test GitHub fine, and the cached OS covers both-down. */
+let pendingSourceLoad=false;
 let SRC=(CFG.sources&&CFG.sources[0])||{name:'GitHub',role:'primary',base:CFG.base};
 const DESKTOP=()=>window.matchMedia('(min-width:900px) and (hover:hover) and (pointer:fine)').matches;
 /* rc23 (Ralph): little status bar indicates the live server. */
@@ -630,12 +637,12 @@ async function testSource(src){try{const c=new AbortController();
   const t=setTimeout(()=>c.abort(),2500);
   const r=await fetch(src.base+'health.json?ts='+Date.now(),{cache:'no-store',signal:c.signal});
   clearTimeout(t);return r.ok}catch(e){return false}}
-async function pickSource(){setLoading(true);try{for(const src of (CFG.sources||[])){
+async function pickSource(quiet){if(!quiet)setLoading(true);try{for(const src of (CFG.sources||[])){
    if(await testSource(src)){SRC={...src,cached:false};store.set('source',src.name);paintSrcBar();return SRC}}
-  SRC={...SRC,cached:true};paintSrcBar();return SRC}finally{setLoading(false)}}
+  SRC={...SRC,cached:true};paintSrcBar();return SRC}finally{if(!quiet)setLoading(false)}}
 paintSrcBar();
-setInterval(async()=>{const before=SRC.name+'|'+!!SRC.cached;await pickSource();
-  if(SRC.name+'|'+!!SRC.cached!==before){tip('Source: '+srcShort()+' — '+SRC.name+(SRC.role==='primary'?' (primary)':' (mirror)'));load()}},300000);
+setInterval(async()=>{const before=SRC.name+'|'+!!SRC.cached;await pickSource(true); /* quiet: no Loading paint mid-song */
+  if(SRC.name+'|'+!!SRC.cached!==before){tip('Source: '+srcShort()+' — '+SRC.name+(SRC.role==='primary'?' (primary)':' (mirror)'));if(playing&&!deck().paused)pendingSourceLoad=true;else load()}},300000);
 async function load(){setLoading(true);try{
  await pickSource();
  if(CFG.locked){songs=CFG.demo.map(d=>({...d,demo:true,date:'Demo'}))}
@@ -683,7 +690,7 @@ async function playAt(i,auto=false,stay=false){if(!(document.hidden&&bgAudio))un
    el.src=s.demo?await demoUrl(s):s.url;if(seq!==playSeq)return;el.load();
    await Promise.race([el.play(),new Promise((_,rej)=>setTimeout(()=>rej(new Error('stall')),Math.max(1,7000-(Date.now()-start))))]);
    if(seq!==playSeq)return;
-   if(el===au){unlockAudio();applyEq()} requestWake();playing=true;failStreak=0;setErr('');if(window._playLoad){window._playLoad=false;setLoading(false)}media(s);try{HouseCounts.start(s.n,s.dur||el.duration||0)}catch(e){}if(screen==='now')render()}
+   if(el===au){unlockAudio();applyEq()} requestWake();playing=true;failStreak=0;setErr('');if(window._playLoad){window._playLoad=false;setLoading(false)}media(s);try{HouseCounts.start(s.n,s.dur||el.duration||0)}catch(e){}syncPlayBtn()}
   catch(e){if(seq!==playSeq)return;
    if(Date.now()-start<7000){retries++;setErr('Retrying… ('+retries+')');
      loadTimer=setTimeout(attempt,1200)}
@@ -703,19 +710,20 @@ function media(s){if('mediaSession'in navigator){navigator.mediaSession.metadata
  try{navigator.mediaSession.setActionHandler('seekto',e=>{const d=deck();if(d.duration&&e.seekTime!=null)d.currentTime=Math.max(0,Math.min(d.duration,e.seekTime))})}catch(e){}}}
 function toggle(){const d=deck();if(route==='fg')unlockAudio();if(!d.src){playAt(qi,true);return}
  if(d.paused){wantPlay=true;(async()=>{if(route==='fg'&&d.src&&!(await graphAudible())){await handoff(true);if(route==='bg'&&auBg.paused)await playBoxed(auBg,switchGen);playing=!deck().paused;render();return}
-   await d.play();if(route==='fg'){unlockAudio();applyEq()}requestWake();playing=true;render()})()
-   .catch(()=>{playing=false;render()});playing=true}
- else{wantPlay=false;playSeq++;clearTimeout(loadTimer);d.pause();playing=false;saveState(true)}
+   await d.play();if(route==='fg'){unlockAudio();applyEq()}requestWake();playing=true;syncPlayBtn()})()
+   .catch(()=>{playing=false;syncPlayBtn()});playing=true}
+ else{wantPlay=false;playSeq++;clearTimeout(loadTimer);d.pause();playing=false;saveState(true);if(pendingSourceLoad){pendingSourceLoad=false;load()}}
  if('mediaSession'in navigator)navigator.mediaSession.playbackState=playing?'playing':'paused';
- if(screen==='now')render()}
-function next(auto=false,stay=false){if(loop==='song'&&auto){const d=deck();d.currentTime=0;try{const s=queue[qi];if(s)HouseCounts.start(s.n,s.dur||d.duration||0)}catch(e){}playing=true;d.play().catch(()=>{playing=false;if(screen==='now')render()});if(screen==='now')render();return}
+ syncPlayBtn()}
+function next(auto=false,stay=false){if(loop==='song'&&auto){const d=deck();d.currentTime=0;try{const s=queue[qi];if(s)HouseCounts.start(s.n,s.dur||d.duration||0)}catch(e){}playing=true;d.play().catch(()=>{playing=false;syncPlayBtn()});syncPlayBtn();return}
  let n;if(shuffle&&queue.length>1){do{n=Math.floor(Math.random()*queue.length)}while(n===qi);hist.push(qi);if(hist.length>200)hist.shift()}
  else n=qi+1;
  if(n>=queue.length){if(loop==='playlist'||!auto)n=0;else{playing=false;wantPlay=false;if('mediaSession'in navigator)navigator.mediaSession.playbackState='paused';if(screen==='now')render();return}}
  playAt(n,true,stay||screen!=='now')}
-function prevTrack(){const d=deck();if(d.currentTime>3){d.currentTime=0;if(screen==='now')render();return}
+function prevTrack(){const d=deck();if(d.currentTime>3){d.currentTime=0;return}
  if(shuffle&&hist.length){const p=hist.pop();if(p>=0&&p<queue.length){playAt(p,true,screen!=='now');return}}
  playAt(qi-1,true,screen!=='now')}
+let lastPosState=0;
 [au,auBg].forEach(el=>{
  el.addEventListener('ended',()=>{if(el===deck()&&!switching){pulseSync();next(true)}});
  el.addEventListener('playing',()=>{if(el===au&&route==='fg'){unlockAudio();applyEq()}});
@@ -725,7 +733,7 @@ function prevTrack(){const d=deck();if(d.currentTime>3){d.currentTime=0;if(scree
  el.addEventListener('timeupdate',()=>{if(el!==deck())return;try{HouseCounts.heard(el.currentTime)}catch(e){}saveState(false);const f=$('#fill');if(f&&el.duration){
   f.style.width=(el.currentTime/el.duration*100)+'%';
   const tc=$('#tcur'),tr=$('#trem');if(tc)tc.textContent=fmt(el.currentTime);if(tr)tr.textContent='-'+fmt(el.duration-el.currentTime)}
-  if('mediaSession'in navigator&&el.duration&&isFinite(el.duration)){try{navigator.mediaSession.setPositionState({duration:el.duration,position:Math.min(el.currentTime,el.duration),playbackRate:el.playbackRate||1})}catch(e){}}});
+  const nowMs=Date.now();if('mediaSession'in navigator&&el.duration&&isFinite(el.duration)&&nowMs-lastPosState>1000){lastPosState=nowMs;try{navigator.mediaSession.setPositionState({duration:el.duration,position:Math.min(el.currentTime,el.duration),playbackRate:el.playbackRate||1})}catch(e){}}});
 });
 function syncPlayBtn(){const b=$('#bPlay');if(b)b.textContent=(playing&&!deck().paused)?'\u275a\u275a Pause':'\u25b6\ufe0e Play'}
 document.addEventListener('visibilitychange',()=>{if(document.hidden){saveState(true);
@@ -1064,7 +1072,8 @@ const vidImg={};
 function drawVideo(s){const c=$('#vid');if(!c)return;const x=c.getContext('2d');
  let img=null;
  if(s.cover){img=vidImg[s.n];if(!img){img=new Image();img.crossOrigin='anonymous';
-  img.src=s.cover;vidImg[s.n]=img}}
+  img.src=s.cover;vidImg[s.n]=img;
+  const keys=Object.keys(vidImg).filter(k=>k!=='__logo');while(keys.length>8)delete vidImg[keys.shift()]}}
  if(!vidImg.__logo){vidImg.__logo=new Image();vidImg.__logo.src=CFG.logo}
  const logo=vidImg.__logo;
  const t0=Date.now();let lastDraw=0,ttlCache=null;
