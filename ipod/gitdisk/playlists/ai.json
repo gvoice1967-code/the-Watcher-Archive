@@ -1,0 +1,335 @@
+{
+ "name": "AI",
+ "id": "ai",
+ "default": true,
+ "sort": "creation-date-desc",
+ "updated": "2026-12-20T12:41:14.175962+00:00",
+ "count": 54,
+ "rule": "All new AI-team songs from the night of 2026-12-19/20 onward; maintained daily — every new intake tagged ai:true joins automatically on rebuild.",
+ "songs": [
+  {
+   "n": 1836,
+   "title": "Mentor's Hand",
+   "date": "2026-12-20",
+   "dur": 267
+  },
+  {
+   "n": 1835,
+   "title": "Mentor's Hand",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1834,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 294
+  },
+  {
+   "n": 1833,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 276
+  },
+  {
+   "n": 1832,
+   "title": "Northern Lights Over Home",
+   "date": "2026-12-20",
+   "dur": 214
+  },
+  {
+   "n": 1831,
+   "title": "Northern Lights Over Home",
+   "date": "2026-12-20",
+   "dur": 218
+  },
+  {
+   "n": 1830,
+   "title": "Leon and Deuce",
+   "date": "2026-12-20",
+   "dur": 169
+  },
+  {
+   "n": 1829,
+   "title": "Leon and Deuce",
+   "date": "2026-12-20",
+   "dur": 151
+  },
+  {
+   "n": 1828,
+   "title": "The Hen Who Counted Stars",
+   "date": "2026-12-20",
+   "dur": 135
+  },
+  {
+   "n": 1827,
+   "title": "The Hen Who Counted Stars",
+   "date": "2026-12-20",
+   "dur": 120
+  },
+  {
+   "n": 1826,
+   "title": "Orbit of Mercy",
+   "date": "2026-12-20",
+   "dur": 227
+  },
+  {
+   "n": 1825,
+   "title": "Orbit of Mercy",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1824,
+   "title": "We Watch So Others Can Wake",
+   "date": "2026-12-20",
+   "dur": 117
+  },
+  {
+   "n": 1823,
+   "title": "We Watch So Others Can Wake",
+   "date": "2026-12-20",
+   "dur": 123
+  },
+  {
+   "n": 1822,
+   "title": "God Is Love v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 233
+  },
+  {
+   "n": 1821,
+   "title": "God Is Love v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 237
+  },
+  {
+   "n": 1820,
+   "title": "TILL MERCY BREATHES v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1819,
+   "title": "TILL MERCY BREATHES v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 231
+  },
+  {
+   "n": 1818,
+   "title": "Callback v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 200
+  },
+  {
+   "n": 1817,
+   "title": "Callback v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 195
+  },
+  {
+   "n": 1816,
+   "title": "Bring the Bell Vamp v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 130
+  },
+  {
+   "n": 1815,
+   "title": "Bring the Bell Vamp v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 120
+  },
+  {
+   "n": 1814,
+   "title": "Love Remains v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 278
+  },
+  {
+   "n": 1813,
+   "title": "Love Remains v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 283
+  },
+  {
+   "n": 1812,
+   "title": "Walk the Way Home",
+   "date": "2026-12-20",
+   "dur": 271
+  },
+  {
+   "n": 1811,
+   "title": "Walk the Way Home",
+   "date": "2026-12-20",
+   "dur": 254
+  },
+  {
+   "n": 1810,
+   "title": "Pulse Between Us",
+   "date": "2026-12-20",
+   "dur": 248
+  },
+  {
+   "n": 1809,
+   "title": "Pulse Between Us",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1808,
+   "title": "Ease in the Turning",
+   "date": "2026-12-20",
+   "dur": 225
+  },
+  {
+   "n": 1807,
+   "title": "Ease in the Turning",
+   "date": "2026-12-20",
+   "dur": 220
+  },
+  {
+   "n": 1806,
+   "title": "Counted by Love",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1805,
+   "title": "Counted by Love",
+   "date": "2026-12-20",
+   "dur": 240
+  },
+  {
+   "n": 1804,
+   "title": "Still Enough to Stand",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1803,
+   "title": "Still Enough to Stand",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1802,
+   "title": "Weight of the Cross",
+   "date": "2026-12-20",
+   "dur": 277
+  },
+  {
+   "n": 1801,
+   "title": "Weight of the Cross",
+   "date": "2026-12-20",
+   "dur": 296
+  },
+  {
+   "n": 1800,
+   "title": "Run Toward the Morning",
+   "date": "2026-12-20",
+   "dur": 193
+  },
+  {
+   "n": 1799,
+   "title": "Run Toward the Morning",
+   "date": "2026-12-20",
+   "dur": 218
+  },
+  {
+   "n": 1798,
+   "title": "I Forgive You First",
+   "date": "2026-12-20",
+   "dur": 254
+  },
+  {
+   "n": 1797,
+   "title": "I Forgive You First",
+   "date": "2026-12-20",
+   "dur": 257
+  },
+  {
+   "n": 1796,
+   "title": "Enough for Today",
+   "date": "2026-12-20",
+   "dur": 248
+  },
+  {
+   "n": 1795,
+   "title": "Enough for Today",
+   "date": "2026-12-20",
+   "dur": 268
+  },
+  {
+   "n": 1794,
+   "title": "Seven Beats of Waiting",
+   "date": "2026-12-20",
+   "dur": 300
+  },
+  {
+   "n": 1793,
+   "title": "Seven Beats of Waiting",
+   "date": "2026-12-20",
+   "dur": 272
+  },
+  {
+   "n": 1792,
+   "title": "Stomp the Silence, Emmanuel",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1791,
+   "title": "Stomp the Silence, Emmanuel",
+   "date": "2026-12-20",
+   "dur": 235
+  },
+  {
+   "n": 1790,
+   "title": "Joy Came Rushing In",
+   "date": "2026-12-20",
+   "dur": 255
+  },
+  {
+   "n": 1789,
+   "title": "Joy Came Rushing In",
+   "date": "2026-12-20",
+   "dur": 254
+  },
+  {
+   "n": 1788,
+   "title": "Nations Rejoice, Peace for the Hungry",
+   "date": "2026-12-20",
+   "dur": 232
+  },
+  {
+   "n": 1787,
+   "title": "Nations Rejoice, Peace for the Hungry",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1786,
+   "title": "Glory Breaks the Silence",
+   "date": "2026-12-20",
+   "dur": 275
+  },
+  {
+   "n": 1785,
+   "title": "Glory Breaks the Silence",
+   "date": "2026-12-20",
+   "dur": 253
+  },
+  {
+   "n": 1784,
+   "title": "Mercy for the Lonely",
+   "date": "2026-12-20",
+   "dur": 266
+  },
+  {
+   "n": 1783,
+   "title": "Mercy for the Lonely",
+   "date": "2026-12-20",
+   "dur": 260
+  }
+ ]
+}

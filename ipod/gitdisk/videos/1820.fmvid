@@ -1,0 +1,19 @@
+{
+ "n": 1820,
+ "title": "TILL MERCY BREATHES v6.1 Strict Source",
+ "date": "2026-12-20",
+ "dur": 234,
+ "audio": "https://xtools.questloops.com/api/suno/audio/09a47c8a-2267-42af-96ff-c78d15e8c76e",
+ "cover": "https://cdn2.suno.ai/image_large_09a47c8a-2267-42af-96ff-c78d15e8c76e.jpeg",
+ "suno": "https://suno.com/song/09a47c8a-2267-42af-96ff-c78d15e8c76e",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "TILL MERCY BREATHES v6.1 Strict Source"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "n": 1804,
+ "title": "Still Enough to Stand",
+ "date": "2026-12-20",
+ "dur": 217,
+ "audio": "https://xtools.questloops.com/api/suno/audio/c2dee65b-5e1d-4ce9-aac7-088977e2f7a4",
+ "cover": "https://cdn2.suno.ai/image_large_c2dee65b-5e1d-4ce9-aac7-088977e2f7a4.jpeg",
+ "suno": "https://suno.com/song/c2dee65b-5e1d-4ce9-aac7-088977e2f7a4",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Still Enough to Stand"
+ }
+}

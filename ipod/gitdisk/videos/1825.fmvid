@@ -1,0 +1,19 @@
+{
+ "n": 1825,
+ "title": "Orbit of Mercy",
+ "date": "2026-12-20",
+ "dur": 234,
+ "audio": "https://xtools.questloops.com/api/suno/audio/cbbd6f98-b7bd-4bc1-b71d-a3e49c6ae9cd",
+ "cover": "https://cdn2.suno.ai/image_large_cbbd6f98-b7bd-4bc1-b71d-a3e49c6ae9cd.jpeg",
+ "suno": "https://suno.com/song/cbbd6f98-b7bd-4bc1-b71d-a3e49c6ae9cd",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Orbit of Mercy"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "n": 1817,
+ "title": "Callback v6.1 Strict Source",
+ "date": "2026-12-20",
+ "dur": 195,
+ "audio": "https://xtools.questloops.com/api/suno/audio/7daaaf33-9b14-4984-8741-fa0faab46066",
+ "cover": "https://cdn2.suno.ai/image_large_7daaaf33-9b14-4984-8741-fa0faab46066.jpeg",
+ "suno": "https://suno.com/song/7daaaf33-9b14-4984-8741-fa0faab46066",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Callback v6.1 Strict Source"
+ }
+}

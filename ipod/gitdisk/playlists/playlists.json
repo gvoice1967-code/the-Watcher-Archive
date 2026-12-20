@@ -1,6 +1,6 @@
 {
  "name": "FLOGGING MARS default playlists",
- "updated": "2026-12-20T11:48:11.555905+00:00",
+ "updated": "2026-12-20T12:41:14.175962+00:00",
  "playlists": [
   {
    "id": "newest-10",
@@ -10,17 +10,24 @@
    "file": "playlists/newest-10.json"
   },
   {
+   "id": "ai",
+   "name": "AI",
+   "default": true,
+   "count": 54,
+   "file": "playlists/ai.json"
+  },
+  {
    "id": "christmas",
    "name": "Christmas",
    "default": true,
-   "count": 300,
+   "count": 304,
    "file": "playlists/christmas.json"
   },
   {
    "id": "not-christmas",
    "name": "Not Christmas",
    "default": true,
-   "count": 489,
+   "count": 521,
    "file": "playlists/not-christmas.json"
   }
  ]

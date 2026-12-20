@@ -1,0 +1,19 @@
+{
+ "n": 1814,
+ "title": "Love Remains v6.1 Strict Source",
+ "date": "2026-12-20",
+ "dur": 278,
+ "audio": "https://xtools.questloops.com/api/suno/audio/b3ed1aa3-76ce-4dd8-b792-02bf52e66897",
+ "cover": "https://cdn2.suno.ai/image_large_b3ed1aa3-76ce-4dd8-b792-02bf52e66897.jpeg",
+ "suno": "https://suno.com/song/b3ed1aa3-76ce-4dd8-b792-02bf52e66897",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Love Remains v6.1 Strict Source"
+ }
+}

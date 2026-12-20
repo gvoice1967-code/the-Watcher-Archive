@@ -1,0 +1,19 @@
+{
+ "n": 1829,
+ "title": "Leon and Deuce",
+ "date": "2026-12-20",
+ "dur": 151,
+ "audio": "https://xtools.questloops.com/api/suno/audio/111a1ba3-a8fa-40be-a58c-4089c5c876ca",
+ "cover": "https://cdn2.suno.ai/image_large_111a1ba3-a8fa-40be-a58c-4089c5c876ca.jpeg",
+ "suno": "https://suno.com/song/111a1ba3-a8fa-40be-a58c-4089c5c876ca",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Leon and Deuce"
+ }
+}

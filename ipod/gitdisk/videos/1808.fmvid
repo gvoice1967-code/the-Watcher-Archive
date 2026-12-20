@@ -1,0 +1,19 @@
+{
+ "n": 1808,
+ "title": "Ease in the Turning",
+ "date": "2026-12-20",
+ "dur": 225,
+ "audio": "https://xtools.questloops.com/api/suno/audio/216edd13-2ffb-4d92-afde-c8a24150c254",
+ "cover": "https://cdn2.suno.ai/image_large_216edd13-2ffb-4d92-afde-c8a24150c254.jpeg",
+ "suno": "https://suno.com/song/216edd13-2ffb-4d92-afde-c8a24150c254",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Ease in the Turning"
+ }
+}

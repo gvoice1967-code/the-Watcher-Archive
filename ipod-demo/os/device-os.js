@@ -623,7 +623,7 @@ function newest10Songs(){return songs.slice().sort((x,y)=>
 function playlistSongs(id){if(id==='newest-10')return newest10Songs();
  const byN={};songs.forEach(s=>byN[s.n]=s);
  if(playlists&&playlists[id])return playlists[id].songs.map(e=>byN[e.n]).filter(Boolean);
- return songs.filter(s=>id==='christmas'?s.christmas:!s.christmas)}
+ return songs.filter(s=>id==='ai'?s.ai:id==='christmas'?s.christmas:!s.christmas)}
 /* rc31 My Playlists (Ralph 2026-12-18): make playlists like a real iPod.
    Create/name, add songs, remove, reorder, rename, delete. Stored ONLY
    on this device (localStorage, per edition so release and demo keep
@@ -669,7 +669,7 @@ function bindRows(fn){document.querySelectorAll('.row').forEach(r=>r.onclick=()=
    if(listDragMoved)lw.scrollTop=dragTop-dy});
   const endDrag=()=>{dragY=null;setTimeout(()=>listDragMoved=false,60)};
   lw.addEventListener('pointerup',endDrag);lw.addEventListener('pointercancel',endDrag)}}
-const LIST_SCREENS=['menu','all','newest10','xmas','notxmas','videos','playlists','playlist','plAdd','plEdit','plPick'];
+const LIST_SCREENS=['menu','all','newest10','ai','xmas','notxmas','videos','playlists','playlist','plAdd','plEdit','plPick'];
 let renderQueued=false;
 function scheduleRender(){if(renderQueued)return;renderQueued=true;
  requestAnimationFrame(()=>{renderQueued=false;render()})} /* rc36: coalesce wheel-step renders to one per frame */
@@ -717,11 +717,11 @@ function renderInner(){const v=$('#view');if(!v)return;
   v.innerHTML='<div class="screenFit"><h3 class="menuTitle">Menu</h3><div class="menu">'+rows(menuItems,true,99)+'</div></div>';
   bindRows(it=>{if(it.go==='shuffle'){shuffle=!shuffle;store.set('shuffle',shuffle);render()}
    else{screen=it.go;sel=0;render()}});return}
- if(screen==='all'||screen==='newest10'||screen==='xmas'||screen==='notxmas'){
+ if(screen==='all'||screen==='newest10'||screen==='ai'||screen==='xmas'||screen==='notxmas'){
   /* Newest 10 keeps its newest-first order (no sort pill reshuffle) */
   const list=screen==='newest10'?playlistSongs('newest-10')
-   :sortedSongs(screen==='all'?songs:playlistSongs(screen==='xmas'?'christmas':'not-christmas'));
-  const ttl=screen==='all'?'All Songs':screen==='newest10'?'Newest 10':screen==='xmas'?'Christmas':'Not Christmas';
+   :sortedSongs(screen==='all'?songs:playlistSongs(screen==='ai'?'ai':screen==='xmas'?'christmas':'not-christmas'));
+  const ttl=screen==='all'?'All Songs':screen==='newest10'?'Newest 10':screen==='ai'?'AI':screen==='xmas'?'Christmas':'Not Christmas';
   v.innerHTML=`<div class="screenFit"><div class="listHead"><h3>${ttl}</h3>${screen==='newest10'?'':sortControl()}</div><div class="listWin">`+
    (list.length?rows(list.map(s=>({label:s.title,sub:fmt(s.dur),s})))
     :'<p>No songs here yet'+(!unlocked?' — sign in in Settings for the full playlist.':'.')+'</p>')+'</div></div>';
@@ -737,6 +737,7 @@ function renderInner(){const v=$('#view');if(!v)return;
  if(screen==='playlists'){const mine=myPlaylists();
   const items=[{label:'+ New Playlist',sub:'create',act:'new'},
    {label:'Newest 10',sub:playlistSongs('newest-10').length+' songs',go:'newest10'},
+   {label:'AI',sub:playlistSongs('ai').length+' songs',go:'ai'},
    {label:'Christmas',sub:playlistSongs('christmas').length+' songs',go:'xmas'},
    {label:'Not Christmas',sub:playlistSongs('not-christmas').length+' songs',go:'notxmas'}]
    .concat(mine.map(pl=>({label:pl.name,sub:myPlaylistSongs(pl).length+' songs',plId:pl.id})));
@@ -919,7 +920,7 @@ function renderInner(){const v=$('#view');if(!v)return;
  if(screen==='about'){v.innerHTML=`<div class="screenFit aboutFit"><h3>About</h3><p class="aboutInfo"><b>FLOGGING MARS iPod</b> · Model ${CFG.model} Black Metallic LED<br>
   OS ${CFG.version}<br>${CFG.demoUnlocked?'Demo device (clone of release)':'One device'} · ${identityLabel()}<br>
   Songs: ${songs.length}${!unlocked?' demo':''}<br>
-  Playlists: Newest 10 ${playlistSongs('newest-10').length} · Christmas ${playlistSongs('christmas').length} · Not Christmas ${playlistSongs('not-christmas').length} · Mine ${myPlaylists().length}<br>Video display: always (no option)</p>
+  Playlists: Newest 10 ${playlistSongs('newest-10').length} · AI ${playlistSongs('ai').length} · Christmas ${playlistSongs('christmas').length} · Not Christmas ${playlistSongs('not-christmas').length} · Mine ${myPlaylists().length}<br>Video display: always (no option)</p>
   <div class="legal"><h3>Read Me / Legal</h3>
   <p>Not-for-profit fan production and public demonstration. All rights reserved in the music; Ralph's own music is reserved to Ralph Koschnitzke / FLOGGING MARS. No reproduction rights are granted. Made with AI assistance. Trademarks belong to their owners. Provided as-is, without warranty.</p>
   <p>Settings, email and key are stored only on this device (local storage / cookies). This page sends and stores nothing on a server. Donation unlock is checked against the access list; keep your key private.</p></div>

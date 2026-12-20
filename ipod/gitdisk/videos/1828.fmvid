@@ -1,0 +1,19 @@
+{
+ "n": 1828,
+ "title": "The Hen Who Counted Stars",
+ "date": "2026-12-20",
+ "dur": 135,
+ "audio": "https://xtools.questloops.com/api/suno/audio/58cb287b-498b-4f04-936b-9ee7c3764847",
+ "cover": "https://cdn2.suno.ai/image_large_58cb287b-498b-4f04-936b-9ee7c3764847.jpeg",
+ "suno": "https://suno.com/song/58cb287b-498b-4f04-936b-9ee7c3764847",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "The Hen Who Counted Stars"
+ }
+}

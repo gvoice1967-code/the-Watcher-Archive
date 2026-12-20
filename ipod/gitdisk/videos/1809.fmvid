@@ -1,0 +1,19 @@
+{
+ "n": 1809,
+ "title": "Pulse Between Us",
+ "date": "2026-12-20",
+ "dur": 224,
+ "audio": "https://xtools.questloops.com/api/suno/audio/2dd7f8fe-2366-4687-8abb-91020cc34fee",
+ "cover": "https://cdn2.suno.ai/image_large_2dd7f8fe-2366-4687-8abb-91020cc34fee.jpeg",
+ "suno": "https://suno.com/song/2dd7f8fe-2366-4687-8abb-91020cc34fee",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Pulse Between Us"
+ }
+}

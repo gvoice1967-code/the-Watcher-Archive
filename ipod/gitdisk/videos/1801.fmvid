@@ -1,0 +1,19 @@
+{
+ "n": 1801,
+ "title": "Weight of the Cross",
+ "date": "2026-12-20",
+ "dur": 296,
+ "audio": "https://xtools.questloops.com/api/suno/audio/932c93d4-d013-4baa-9b85-a5f7fb9bdefd",
+ "cover": "https://cdn2.suno.ai/image_large_932c93d4-d013-4baa-9b85-a5f7fb9bdefd.jpeg",
+ "suno": "https://suno.com/song/932c93d4-d013-4baa-9b85-a5f7fb9bdefd",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Weight of the Cross"
+ }
+}

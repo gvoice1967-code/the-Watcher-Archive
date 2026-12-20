@@ -1,0 +1,19 @@
+{
+ "n": 1816,
+ "title": "Bring the Bell Vamp v6.1 Strict Source",
+ "date": "2026-12-20",
+ "dur": 130,
+ "audio": "https://xtools.questloops.com/api/suno/audio/43469773-f758-4c33-9814-b24ed3c30eea",
+ "cover": "https://cdn2.suno.ai/image_large_43469773-f758-4c33-9814-b24ed3c30eea.jpeg",
+ "suno": "https://suno.com/song/43469773-f758-4c33-9814-b24ed3c30eea",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Bring the Bell Vamp v6.1 Strict Source"
+ }
+}

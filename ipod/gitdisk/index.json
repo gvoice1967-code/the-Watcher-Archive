@@ -2,11 +2,11 @@
  "name": "FLOGGING MARS gitdisk",
  "model": "FM-POD-1",
  "os": "3.0.0-rc36",
- "updated": "2026-12-20T11:48:11.555905+00:00",
- "count": 789,
+ "updated": "2026-12-20T12:41:14.175962+00:00",
+ "count": 825,
  "videos": {
   "folder": "gitdisk/videos",
-  "count": 789,
+  "count": 825,
   "access": "admin",
   "kind": "generated",
   "note": "One video per MP3; rc27 one device, playback screen is the video, no visualizer inside it, only one main visualizer; pulse glow to music. Recipes admin access; public canvas renders from cover art, locked demos only until unlock."
@@ -15,17 +15,919 @@
   "folder": "gitdisk/playlists",
   "default": [
    "newest-10",
+   "ai",
    "christmas",
    "not-christmas"
   ],
   "counts": {
-   "christmas": 300,
-   "not-christmas": 489,
-   "newest-10": 10
+   "christmas": 304,
+   "not-christmas": 521,
+   "newest-10": 10,
+   "ai": 54
   },
   "note": "Default playlists; Newest 10 is dynamic in the OS from the latest index (creation date desc, number desc, first 10), file regenerated each build as its snapshot."
  },
  "songs": [
+  {
+   "n": 1836,
+   "title": "Mentor's Hand",
+   "exactTitle": "Mentor's Hand",
+   "group": "mentor-s-hand--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 267,
+   "cover": "https://cdn2.suno.ai/image_large_572dcd04-d22c-4f10-ba5a-dccbb5b77537.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/572dcd04-d22c-4f10-ba5a-dccbb5b77537",
+   "suno": "https://suno.com/song/572dcd04-d22c-4f10-ba5a-dccbb5b77537",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1836.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1835,
+   "title": "Mentor's Hand",
+   "exactTitle": "Mentor's Hand",
+   "group": "mentor-s-hand--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 280,
+   "cover": "https://cdn2.suno.ai/image_large_099edf8a-fcec-4583-acde-20e6990e910f.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/099edf8a-fcec-4583-acde-20e6990e910f",
+   "suno": "https://suno.com/song/099edf8a-fcec-4583-acde-20e6990e910f",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1835.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1834,
+   "title": "Room at Her Table",
+   "exactTitle": "Room at Her Table",
+   "group": "room-at-her-table--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 294,
+   "cover": "https://cdn2.suno.ai/image_large_5058c3be-e198-4ea4-9250-819fc33082bf.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/5058c3be-e198-4ea4-9250-819fc33082bf",
+   "suno": "https://suno.com/song/5058c3be-e198-4ea4-9250-819fc33082bf",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1834.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1833,
+   "title": "Room at Her Table",
+   "exactTitle": "Room at Her Table",
+   "group": "room-at-her-table--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 276,
+   "cover": "https://cdn2.suno.ai/image_large_012b7db2-3fc1-48c0-b2ba-ab89fc0d6ab9.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/012b7db2-3fc1-48c0-b2ba-ab89fc0d6ab9",
+   "suno": "https://suno.com/song/012b7db2-3fc1-48c0-b2ba-ab89fc0d6ab9",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1833.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1832,
+   "title": "Northern Lights Over Home",
+   "exactTitle": "Northern Lights Over Home",
+   "group": "northern-lights-over-home--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 214,
+   "cover": "https://cdn2.suno.ai/image_large_d731254c-cd0f-4d91-a5fb-b92e570af14c.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/d731254c-cd0f-4d91-a5fb-b92e570af14c",
+   "suno": "https://suno.com/song/d731254c-cd0f-4d91-a5fb-b92e570af14c",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1832.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1831,
+   "title": "Northern Lights Over Home",
+   "exactTitle": "Northern Lights Over Home",
+   "group": "northern-lights-over-home--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 218,
+   "cover": "https://cdn2.suno.ai/image_large_041cd166-eb5a-4446-b2e7-435a75f32efc.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/041cd166-eb5a-4446-b2e7-435a75f32efc",
+   "suno": "https://suno.com/song/041cd166-eb5a-4446-b2e7-435a75f32efc",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1831.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1830,
+   "title": "Leon and Deuce",
+   "exactTitle": "Leon and Deuce",
+   "group": "leon-and-deuce--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 169,
+   "cover": "https://cdn2.suno.ai/image_large_5387e275-972f-4aed-8136-c5c9b86816fc.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/5387e275-972f-4aed-8136-c5c9b86816fc",
+   "suno": "https://suno.com/song/5387e275-972f-4aed-8136-c5c9b86816fc",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1830.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1829,
+   "title": "Leon and Deuce",
+   "exactTitle": "Leon and Deuce",
+   "group": "leon-and-deuce--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 151,
+   "cover": "https://cdn2.suno.ai/image_large_111a1ba3-a8fa-40be-a58c-4089c5c876ca.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/111a1ba3-a8fa-40be-a58c-4089c5c876ca",
+   "suno": "https://suno.com/song/111a1ba3-a8fa-40be-a58c-4089c5c876ca",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1829.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1828,
+   "title": "The Hen Who Counted Stars",
+   "exactTitle": "The Hen Who Counted Stars",
+   "group": "the-hen-who-counted-stars--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 135,
+   "cover": "https://cdn2.suno.ai/image_large_58cb287b-498b-4f04-936b-9ee7c3764847.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/58cb287b-498b-4f04-936b-9ee7c3764847",
+   "suno": "https://suno.com/song/58cb287b-498b-4f04-936b-9ee7c3764847",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1828.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1827,
+   "title": "The Hen Who Counted Stars",
+   "exactTitle": "The Hen Who Counted Stars",
+   "group": "the-hen-who-counted-stars--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 120,
+   "cover": "https://cdn2.suno.ai/image_large_c26a6906-5bba-4bc8-90fe-1e6ef9469a31.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/c26a6906-5bba-4bc8-90fe-1e6ef9469a31",
+   "suno": "https://suno.com/song/c26a6906-5bba-4bc8-90fe-1e6ef9469a31",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1827.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1826,
+   "title": "Orbit of Mercy",
+   "exactTitle": "Orbit of Mercy",
+   "group": "orbit-of-mercy--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 227,
+   "cover": "https://cdn2.suno.ai/image_large_a5395d4e-404d-4cf9-95fd-ff554ea97505.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/a5395d4e-404d-4cf9-95fd-ff554ea97505",
+   "suno": "https://suno.com/song/a5395d4e-404d-4cf9-95fd-ff554ea97505",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1826.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1825,
+   "title": "Orbit of Mercy",
+   "exactTitle": "Orbit of Mercy",
+   "group": "orbit-of-mercy--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 234,
+   "cover": "https://cdn2.suno.ai/image_large_cbbd6f98-b7bd-4bc1-b71d-a3e49c6ae9cd.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/cbbd6f98-b7bd-4bc1-b71d-a3e49c6ae9cd",
+   "suno": "https://suno.com/song/cbbd6f98-b7bd-4bc1-b71d-a3e49c6ae9cd",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1825.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1824,
+   "title": "We Watch So Others Can Wake",
+   "exactTitle": "We Watch So Others Can Wake",
+   "group": "we-watch-so-others-can-wake--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 117,
+   "cover": "https://cdn2.suno.ai/image_large_4ab5b689-9603-4fa0-8c96-759837855746.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/4ab5b689-9603-4fa0-8c96-759837855746",
+   "suno": "https://suno.com/song/4ab5b689-9603-4fa0-8c96-759837855746",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1824.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1823,
+   "title": "We Watch So Others Can Wake",
+   "exactTitle": "We Watch So Others Can Wake",
+   "group": "we-watch-so-others-can-wake--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 123,
+   "cover": "https://cdn2.suno.ai/image_large_3dc2feff-1707-4b14-bce1-802d3ef132fd.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/3dc2feff-1707-4b14-bce1-802d3ef132fd",
+   "suno": "https://suno.com/song/3dc2feff-1707-4b14-bce1-802d3ef132fd",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1823.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1822,
+   "title": "God Is Love v6.1 Strict Source",
+   "exactTitle": "God Is Love v6.1 Strict Source",
+   "group": "god-is-love-v6-1-strict-source--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 233,
+   "cover": "https://cdn2.suno.ai/image_large_0758883a-c730-4a3c-aa31-8e0d60d39f57.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/0758883a-c730-4a3c-aa31-8e0d60d39f57",
+   "suno": "https://suno.com/song/0758883a-c730-4a3c-aa31-8e0d60d39f57",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1822.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1821,
+   "title": "God Is Love v6.1 Strict Source",
+   "exactTitle": "God Is Love v6.1 Strict Source",
+   "group": "god-is-love-v6-1-strict-source--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 237,
+   "cover": "https://cdn2.suno.ai/image_large_e100ad2b-f3b5-4ac6-84cd-8bdacc76a498.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/e100ad2b-f3b5-4ac6-84cd-8bdacc76a498",
+   "suno": "https://suno.com/song/e100ad2b-f3b5-4ac6-84cd-8bdacc76a498",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1821.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1820,
+   "title": "TILL MERCY BREATHES v6.1 Strict Source",
+   "exactTitle": "TILL MERCY BREATHES v6.1 Strict Source",
+   "group": "till-mercy-breathes-v6-1-strict-source--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 234,
+   "cover": "https://cdn2.suno.ai/image_large_09a47c8a-2267-42af-96ff-c78d15e8c76e.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/09a47c8a-2267-42af-96ff-c78d15e8c76e",
+   "suno": "https://suno.com/song/09a47c8a-2267-42af-96ff-c78d15e8c76e",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1820.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1819,
+   "title": "TILL MERCY BREATHES v6.1 Strict Source",
+   "exactTitle": "TILL MERCY BREATHES v6.1 Strict Source",
+   "group": "till-mercy-breathes-v6-1-strict-source--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 231,
+   "cover": "https://cdn2.suno.ai/image_large_2685db83-bc53-4015-9ab7-de9d6287777a.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/2685db83-bc53-4015-9ab7-de9d6287777a",
+   "suno": "https://suno.com/song/2685db83-bc53-4015-9ab7-de9d6287777a",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1819.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1818,
+   "title": "Callback v6.1 Strict Source",
+   "exactTitle": "Callback v6.1 Strict Source",
+   "group": "callback-v6-1-strict-source--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 200,
+   "cover": "https://cdn2.suno.ai/image_large_17021354-43c1-4e05-af5f-6c2cb5ba6dff.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/17021354-43c1-4e05-af5f-6c2cb5ba6dff",
+   "suno": "https://suno.com/song/17021354-43c1-4e05-af5f-6c2cb5ba6dff",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1818.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1817,
+   "title": "Callback v6.1 Strict Source",
+   "exactTitle": "Callback v6.1 Strict Source",
+   "group": "callback-v6-1-strict-source--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 195,
+   "cover": "https://cdn2.suno.ai/image_large_7daaaf33-9b14-4984-8741-fa0faab46066.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/7daaaf33-9b14-4984-8741-fa0faab46066",
+   "suno": "https://suno.com/song/7daaaf33-9b14-4984-8741-fa0faab46066",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1817.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1816,
+   "title": "Bring the Bell Vamp v6.1 Strict Source",
+   "exactTitle": "Bring the Bell Vamp v6.1 Strict Source",
+   "group": "bring-the-bell-vamp-v6-1-strict-source--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 130,
+   "cover": "https://cdn2.suno.ai/image_large_43469773-f758-4c33-9814-b24ed3c30eea.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/43469773-f758-4c33-9814-b24ed3c30eea",
+   "suno": "https://suno.com/song/43469773-f758-4c33-9814-b24ed3c30eea",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1816.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1815,
+   "title": "Bring the Bell Vamp v6.1 Strict Source",
+   "exactTitle": "Bring the Bell Vamp v6.1 Strict Source",
+   "group": "bring-the-bell-vamp-v6-1-strict-source--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 120,
+   "cover": "https://cdn2.suno.ai/image_large_f167d0b5-5eb8-4ae4-b371-f4267deb4028.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/f167d0b5-5eb8-4ae4-b371-f4267deb4028",
+   "suno": "https://suno.com/song/f167d0b5-5eb8-4ae4-b371-f4267deb4028",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1815.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1814,
+   "title": "Love Remains v6.1 Strict Source",
+   "exactTitle": "Love Remains v6.1 Strict Source",
+   "group": "love-remains-v6-1-strict-source--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 278,
+   "cover": "https://cdn2.suno.ai/image_large_b3ed1aa3-76ce-4dd8-b792-02bf52e66897.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/b3ed1aa3-76ce-4dd8-b792-02bf52e66897",
+   "suno": "https://suno.com/song/b3ed1aa3-76ce-4dd8-b792-02bf52e66897",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1814.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1813,
+   "title": "Love Remains v6.1 Strict Source",
+   "exactTitle": "Love Remains v6.1 Strict Source",
+   "group": "love-remains-v6-1-strict-source--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 283,
+   "cover": "https://cdn2.suno.ai/image_large_8b2128a4-69f6-4dc0-bcb1-3943871fe35d.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/8b2128a4-69f6-4dc0-bcb1-3943871fe35d",
+   "suno": "https://suno.com/song/8b2128a4-69f6-4dc0-bcb1-3943871fe35d",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1813.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1812,
+   "title": "Walk the Way Home",
+   "exactTitle": "Walk the Way Home",
+   "group": "walk-the-way-home--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 271,
+   "cover": "https://cdn2.suno.ai/image_large_ff0f32db-aa83-4290-b4c4-f881399d1fdd.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/ff0f32db-aa83-4290-b4c4-f881399d1fdd",
+   "suno": "https://suno.com/song/ff0f32db-aa83-4290-b4c4-f881399d1fdd",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1812.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1811,
+   "title": "Walk the Way Home",
+   "exactTitle": "Walk the Way Home",
+   "group": "walk-the-way-home--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 254,
+   "cover": "https://cdn2.suno.ai/image_large_55dfef9a-d0fe-4430-85cd-ec4599b7144b.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/55dfef9a-d0fe-4430-85cd-ec4599b7144b",
+   "suno": "https://suno.com/song/55dfef9a-d0fe-4430-85cd-ec4599b7144b",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1811.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1810,
+   "title": "Pulse Between Us",
+   "exactTitle": "Pulse Between Us",
+   "group": "pulse-between-us--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 248,
+   "cover": "https://cdn2.suno.ai/image_large_32ac31d6-bcd0-43b6-9cd0-f7534a3f097a.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/32ac31d6-bcd0-43b6-9cd0-f7534a3f097a",
+   "suno": "https://suno.com/song/32ac31d6-bcd0-43b6-9cd0-f7534a3f097a",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1810.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1809,
+   "title": "Pulse Between Us",
+   "exactTitle": "Pulse Between Us",
+   "group": "pulse-between-us--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 224,
+   "cover": "https://cdn2.suno.ai/image_large_2dd7f8fe-2366-4687-8abb-91020cc34fee.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/2dd7f8fe-2366-4687-8abb-91020cc34fee",
+   "suno": "https://suno.com/song/2dd7f8fe-2366-4687-8abb-91020cc34fee",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1809.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1808,
+   "title": "Ease in the Turning",
+   "exactTitle": "Ease in the Turning",
+   "group": "ease-in-the-turning--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 225,
+   "cover": "https://cdn2.suno.ai/image_large_216edd13-2ffb-4d92-afde-c8a24150c254.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/216edd13-2ffb-4d92-afde-c8a24150c254",
+   "suno": "https://suno.com/song/216edd13-2ffb-4d92-afde-c8a24150c254",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1808.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1807,
+   "title": "Ease in the Turning",
+   "exactTitle": "Ease in the Turning",
+   "group": "ease-in-the-turning--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 220,
+   "cover": "https://cdn2.suno.ai/image_large_6fa15bc7-a85d-4b04-8985-2419ec119fd8.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/6fa15bc7-a85d-4b04-8985-2419ec119fd8",
+   "suno": "https://suno.com/song/6fa15bc7-a85d-4b04-8985-2419ec119fd8",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1807.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1806,
+   "title": "Counted by Love",
+   "exactTitle": "Counted by Love",
+   "group": "counted-by-love--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 224,
+   "cover": "https://cdn2.suno.ai/image_large_b21b932e-732d-40db-a557-59a8c715dbc9.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/b21b932e-732d-40db-a557-59a8c715dbc9",
+   "suno": "https://suno.com/song/b21b932e-732d-40db-a557-59a8c715dbc9",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1806.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1805,
+   "title": "Counted by Love",
+   "exactTitle": "Counted by Love",
+   "group": "counted-by-love--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 240,
+   "cover": "https://cdn2.suno.ai/image_large_bbf31c7c-3fb3-4fb7-be7b-f3a07b2e3dde.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/bbf31c7c-3fb3-4fb7-be7b-f3a07b2e3dde",
+   "suno": "https://suno.com/song/bbf31c7c-3fb3-4fb7-be7b-f3a07b2e3dde",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1805.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1804,
+   "title": "Still Enough to Stand",
+   "exactTitle": "Still Enough to Stand",
+   "group": "still-enough-to-stand--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 217,
+   "cover": "https://cdn2.suno.ai/image_large_c2dee65b-5e1d-4ce9-aac7-088977e2f7a4.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/c2dee65b-5e1d-4ce9-aac7-088977e2f7a4",
+   "suno": "https://suno.com/song/c2dee65b-5e1d-4ce9-aac7-088977e2f7a4",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1804.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1803,
+   "title": "Still Enough to Stand",
+   "exactTitle": "Still Enough to Stand",
+   "group": "still-enough-to-stand--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 217,
+   "cover": "https://cdn2.suno.ai/image_large_2ae6d498-7962-4d06-887a-e39174e8cf08.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/2ae6d498-7962-4d06-887a-e39174e8cf08",
+   "suno": "https://suno.com/song/2ae6d498-7962-4d06-887a-e39174e8cf08",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1803.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1802,
+   "title": "Weight of the Cross",
+   "exactTitle": "Weight of the Cross",
+   "group": "weight-of-the-cross--2026-12-20-ai",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 277,
+   "cover": "https://cdn2.suno.ai/image_large_b276c167-c65c-426c-9883-ba1be29e4547.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/b276c167-c65c-426c-9883-ba1be29e4547",
+   "suno": "https://suno.com/song/b276c167-c65c-426c-9883-ba1be29e4547",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1802.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1801,
+   "title": "Weight of the Cross",
+   "exactTitle": "Weight of the Cross",
+   "group": "weight-of-the-cross--2026-12-20-ai",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-20",
+   "dateUnknown": false,
+   "dur": 296,
+   "cover": "https://cdn2.suno.ai/image_large_932c93d4-d013-4baa-9b85-a5f7fb9bdefd.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/932c93d4-d013-4baa-9b85-a5f7fb9bdefd",
+   "suno": "https://suno.com/song/932c93d4-d013-4baa-9b85-a5f7fb9bdefd",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1801.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
   {
    "n": 1800,
    "title": "Run Toward the Morning",
@@ -48,7 +950,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1799,
@@ -72,7 +975,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1798,
@@ -96,7 +1000,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1797,
@@ -120,7 +1025,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1796,
@@ -144,7 +1050,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1795,
@@ -168,7 +1075,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1794,
@@ -192,7 +1100,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1793,
@@ -216,7 +1125,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1792,
@@ -240,7 +1150,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1791,
@@ -264,7 +1175,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1790,
@@ -288,7 +1200,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1789,
@@ -312,7 +1225,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1788,
@@ -336,7 +1250,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1787,
@@ -360,7 +1275,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1786,
@@ -384,7 +1300,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1785,
@@ -408,7 +1325,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1784,
@@ -432,7 +1350,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1783,
@@ -456,7 +1375,8 @@
     "w": 640,
     "h": 360,
     "style": "cover-pan-logo-title"
-   }
+   },
+   "ai": true
   },
   {
    "n": 1782,

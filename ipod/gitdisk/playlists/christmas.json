@@ -3,9 +3,33 @@
  "id": "christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-20T11:48:11.555905+00:00",
- "count": 300,
+ "updated": "2026-12-20T12:41:14.175962+00:00",
+ "count": 304,
  "songs": [
+  {
+   "n": 1834,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 294
+  },
+  {
+   "n": 1833,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 276
+  },
+  {
+   "n": 1828,
+   "title": "The Hen Who Counted Stars",
+   "date": "2026-12-20",
+   "dur": 135
+  },
+  {
+   "n": 1827,
+   "title": "The Hen Who Counted Stars",
+   "date": "2026-12-20",
+   "dur": 120
+  },
   {
    "n": 1794,
    "title": "Seven Beats of Waiting",

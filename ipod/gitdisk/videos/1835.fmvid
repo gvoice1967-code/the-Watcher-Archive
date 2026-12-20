@@ -1,0 +1,19 @@
+{
+ "n": 1835,
+ "title": "Mentor's Hand",
+ "date": "2026-12-20",
+ "dur": 280,
+ "audio": "https://xtools.questloops.com/api/suno/audio/099edf8a-fcec-4583-acde-20e6990e910f",
+ "cover": "https://cdn2.suno.ai/image_large_099edf8a-fcec-4583-acde-20e6990e910f.jpeg",
+ "suno": "https://suno.com/song/099edf8a-fcec-4583-acde-20e6990e910f",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Mentor's Hand"
+ }
+}

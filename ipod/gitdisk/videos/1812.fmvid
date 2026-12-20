@@ -1,0 +1,19 @@
+{
+ "n": 1812,
+ "title": "Walk the Way Home",
+ "date": "2026-12-20",
+ "dur": 271,
+ "audio": "https://xtools.questloops.com/api/suno/audio/ff0f32db-aa83-4290-b4c4-f881399d1fdd",
+ "cover": "https://cdn2.suno.ai/image_large_ff0f32db-aa83-4290-b4c4-f881399d1fdd.jpeg",
+ "suno": "https://suno.com/song/ff0f32db-aa83-4290-b4c4-f881399d1fdd",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Walk the Way Home"
+ }
+}

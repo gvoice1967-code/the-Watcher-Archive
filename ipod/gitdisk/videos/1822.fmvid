@@ -1,0 +1,19 @@
+{
+ "n": 1822,
+ "title": "God Is Love v6.1 Strict Source",
+ "date": "2026-12-20",
+ "dur": 233,
+ "audio": "https://xtools.questloops.com/api/suno/audio/0758883a-c730-4a3c-aa31-8e0d60d39f57",
+ "cover": "https://cdn2.suno.ai/image_large_0758883a-c730-4a3c-aa31-8e0d60d39f57.jpeg",
+ "suno": "https://suno.com/song/0758883a-c730-4a3c-aa31-8e0d60d39f57",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "God Is Love v6.1 Strict Source"
+ }
+}
