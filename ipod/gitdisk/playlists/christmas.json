@@ -3,9 +3,45 @@
  "id": "christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-20T07:27:44.808917+00:00",
- "count": 288,
+ "updated": "2026-12-20T10:26:18.475310+00:00",
+ "count": 294,
  "songs": [
+  {
+   "n": 1788,
+   "title": "Nations Rejoice, Peace for the Hungry",
+   "date": "2026-12-20",
+   "dur": 232
+  },
+  {
+   "n": 1787,
+   "title": "Nations Rejoice, Peace for the Hungry",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1786,
+   "title": "Glory Breaks the Silence",
+   "date": "2026-12-20",
+   "dur": 275
+  },
+  {
+   "n": 1785,
+   "title": "Glory Breaks the Silence",
+   "date": "2026-12-20",
+   "dur": 253
+  },
+  {
+   "n": 1784,
+   "title": "Mercy for the Lonely",
+   "date": "2026-12-20",
+   "dur": 266
+  },
+  {
+   "n": 1783,
+   "title": "Mercy for the Lonely",
+   "date": "2026-12-20",
+   "dur": 260
+  },
   {
    "n": 1782,
    "title": "Little Blackbird",

@@ -1,0 +1,19 @@
+{
+ "n": 1788,
+ "title": "Nations Rejoice, Peace for the Hungry",
+ "date": "2026-12-20",
+ "dur": 232,
+ "audio": "https://xtools.questloops.com/api/suno/audio/eb51368d-fa70-4e96-87b6-2a0d975660e1",
+ "cover": "https://cdn1.suno.ai/image_large_eb51368d-fa70-4e96-87b6-2a0d975660e1.jpeg",
+ "suno": "https://suno.com/song/eb51368d-fa70-4e96-87b6-2a0d975660e1",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Nations Rejoice, Peace for the Hungry"
+ }
+}

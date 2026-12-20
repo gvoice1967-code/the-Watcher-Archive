@@ -1,0 +1,19 @@
+{
+ "n": 1783,
+ "title": "Mercy for the Lonely",
+ "date": "2026-12-20",
+ "dur": 260,
+ "audio": "https://xtools.questloops.com/api/suno/audio/507b0ad7-cc01-4e5e-94e2-4cfda17bcaca",
+ "cover": "https://cdn1.suno.ai/image_large_507b0ad7-cc01-4e5e-94e2-4cfda17bcaca.jpeg",
+ "suno": "https://suno.com/song/507b0ad7-cc01-4e5e-94e2-4cfda17bcaca",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Mercy for the Lonely"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "n": 1785,
+ "title": "Glory Breaks the Silence",
+ "date": "2026-12-20",
+ "dur": 253,
+ "audio": "https://xtools.questloops.com/api/suno/audio/956a2ace-bb56-4518-9fe6-40f50405d746",
+ "cover": "https://cdn1.suno.ai/image_large_956a2ace-bb56-4518-9fe6-40f50405d746.jpeg",
+ "suno": "https://suno.com/song/956a2ace-bb56-4518-9fe6-40f50405d746",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Glory Breaks the Silence"
+ }
+}
