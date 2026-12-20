@@ -283,6 +283,18 @@ h3 small{color:#7d8798;font-size:12px;font-weight:500}
 .plNameBox{display:flex;flex-direction:column;gap:8px;flex:none}
 .plNameBox input{font-size:16px;min-height:44px}
 .plHint{color:#7d8798;font-size:12px;line-height:1.35;margin:0 2px}
+
+/* House counts: heart + sick overlay on Now Playing art (no layout shift) */
+.fmReact{position:absolute;top:6px;z-index:5;display:flex;gap:6px}
+.fmReact.left{left:6px}.fmReact.right{right:6px}
+.fmReact button{border:1px solid rgba(255,255,255,.25);background:rgba(10,13,20,.72);
+ color:#fff;border-radius:999px;min-width:44px;min-height:36px;padding:4px 10px;
+ font-size:15px;font-weight:800;cursor:pointer;backdrop-filter:blur(4px)}
+.fmReact button.on{background:linear-gradient(#c81e1e,#8f1414);border-color:rgba(255,107,107,.6);
+ box-shadow:0 0 12px rgba(255,45,45,.45)}
+.fmReact button.sickOn{background:linear-gradient(#7a5a00,#4d3900);border-color:rgba(255,214,10,.65)}
+.countsBox{border:1px solid #2c333f;border-radius:12px;padding:10px;display:grid;gap:8px}
+.countsBox p{margin:0;font-size:12.5px;line-height:1.45;color:#c3ccd9}
 </style><div id="wrap"><div id="pod">
 <div id="lcd"><div id="bar"><span class="brand"><i class="leddot"></i>FLOGGING MARS</span><span id="clock"></span><span id="srcBar" title="Live server source">GitHub</span><span><span id="lockIco">${unlocked?UNLOCK_SVG:LOCK_SVG}</span><span class="batt"><i></i></span></span></div>
 <div id="view"></div><div id="tip"></div>
@@ -324,6 +336,81 @@ function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt
    x.putImageData(id,0,0)}
   c.style.opacity=(.55*(1-.82*t)).toFixed(3);
   if(t<1)raf=requestAnimationFrame(draw);else dismiss()})(t0);})();
+/* House counts wired (Ralph 2026-12-20) */
+/* House counts client — shared by public/demo/limited iPods + studio.
+   Consent-first, offline outbox, never blocks playback or studio work.
+   Set window.HOUSE_BACKEND='https://your-deployment' before loading.
+   Edition: window.HOUSE_EDITION='public'|'demo'|'demo-limited'|'studio'|'album' */
+(function(){
+'use strict';
+var ENDPOINT='https://house-of-sirius-backend.house-of-sirius.workers.dev';
+var EDITION=CFG.edition==='demo'?'demo':CFG.edition==='demo-limited'?'demo-limited':'public';
+var SYSTEM=EDITION==='studio'?'studio':EDITION==='album'?'album':'ipod';
+var KEY='house-counts-'+EDITION;
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+var state=load(); state.loved=state.loved||{}; state.sick=state.sick||{};
+state.localPlays=state.localPlays||{}; state.outbox=state.outbox||[];
+var dnt=navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true;
+function consented(){return state.consent==='in'&&!dnt&&!!ENDPOINT}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,12)}
+function queue(type,song,extra){
+  if(!consented())return;
+  var ev={id:uid(),type:type}; if(song)ev.song=song;
+  if(extra)for(var k in extra)ev[k]=extra[k];
+  state.outbox.push(ev); if(state.outbox.length>200)state.outbox=state.outbox.slice(-200);
+  save(state); flush();
+}
+var flushing=false;
+function flush(){
+  if(flushing||!consented()||!state.outbox.length||navigator.onLine===false)return;
+  flushing=true; var batch=state.outbox.slice(0,20),sentOk=false;
+  fetch(ENDPOINT+'/api/events',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({edition:EDITION,system:SYSTEM,events:batch}),keepalive:true})
+  .then(function(r){if(r.ok){sentOk=true;state.outbox=state.outbox.slice(batch.length);save(state);}})
+  .catch(function(){/* stays in outbox; playback untouched */})
+  .finally(function(){flushing=false; if(state.outbox.length)setTimeout(flush,sentOk?50:3000);});
+}
+window.addEventListener('online',flush);
+document.addEventListener('visibilitychange',function(){if(document.hidden)flush();});
+/* Qualified play: call start(song,durationSec), tick via timeupdate or
+   report heard seconds; counts once at 30s or half of a short song. */
+var cur=null;
+function start(song,dur){cur={song:song,dur:dur||0,heard:0,last:null,counted:false,completed:false};queue('song_start',song);}
+/* Heard time accumulates in small forward steps only, so seeking to
+   the end cannot manufacture a qualified play or completion. */
+function heard(sec){if(!cur)return;sec=sec||0;
+  if(cur.last!=null){var d=sec-cur.last;if(d>0&&d<=2)cur.heard+=d;}
+  cur.last=sec;
+  var need=cur.dur&&cur.dur<60?cur.dur/2:30;
+  if(!cur.counted&&cur.heard>=need){cur.counted=true;
+    state.localPlays[cur.song]=(state.localPlays[cur.song]||0)+1;save(state);
+    queue('qualified_play',cur.song);}
+  if(!cur.completed&&cur.dur&&cur.heard>=cur.dur*0.9){cur.completed=true;queue('song_completed',cur.song);}}
+function toggle(mapName,typeOn,typeOff,song){
+  var map=state[mapName]; var on=!map[song];
+  if(on)map[song]=1;else delete map[song]; save(state);
+  queue(on?typeOn:typeOff,song); return on;
+}
+window.HouseCounts={
+  setConsent:function(v){state.consent=v==='in'?'in':'device';if(v!=='in')state.outbox=[];save(state);flush();},
+  consent:function(){return dnt?'device-only (browser privacy signal)':(state.consent||'not asked')},
+  notice:'Plays and loves update anonymous totals. City/state only in aggregate, no account, no GPS, no listening profile. We ain\'t Flock.',
+  start:start,heard:heard,
+  love:function(song){return toggle('loved','love_add','love_remove',song)},
+  sick:function(song){return toggle('sick','sick_add','sick_remove',song)},
+  isLoved:function(song){return !!state.loved[song]},
+  isSick:function(song){return !!state.sick[song]},
+  myLoved:function(){return Object.keys(state.loved).map(Number)},
+  localPlays:function(song){return state.localPlays[song]||0},
+  pending:function(){return state.outbox.length},
+  event:function(type,extra){queue(type,null,extra)},
+  summary:function(){return ENDPOINT?fetch(ENDPOINT+'/api/summary').then(function(r){return r.json()}):Promise.resolve({ok:false,error:'no_endpoint'})},
+  status:function(){return ENDPOINT?fetch(ENDPOINT+'/api/status').then(function(r){return r.json()}):Promise.resolve({ok:false,error:'no_endpoint'})}
+};
+flush();
+})();
+
 /* audio graph: EQ + visualizer only.
    rc19 EQ fix (Ralph: "Eq has no effect on sound"): the graph used to connect
    only AFTER au.play() resolved, and ANY transient play() rejection set
@@ -553,7 +640,7 @@ async function playAt(i,auto=false,stay=false){if(!(document.hidden&&bgAudio))un
    el.src=s.demo?await demoUrl(s):s.url;if(seq!==playSeq)return;el.load();
    await Promise.race([el.play(),new Promise((_,rej)=>setTimeout(()=>rej(new Error('stall')),Math.max(1,7000-(Date.now()-start))))]);
    if(seq!==playSeq)return;
-   if(el===au){unlockAudio();applyEq()} requestWake();playing=true;failStreak=0;setErr('');if(window._playLoad){window._playLoad=false;setLoading(false)}media(s);if(screen==='now')render()}
+   if(el===au){unlockAudio();applyEq()} requestWake();playing=true;failStreak=0;setErr('');if(window._playLoad){window._playLoad=false;setLoading(false)}media(s);try{HouseCounts.start(s.n,s.dur||el.duration||0)}catch(e){}if(screen==='now')render()}
   catch(e){if(seq!==playSeq)return;
    if(Date.now()-start<7000){retries++;setErr('Retrying… ('+retries+')');
      loadTimer=setTimeout(attempt,1200)}
@@ -578,7 +665,7 @@ function toggle(){const d=deck();if(route==='fg')unlockAudio();if(!d.src){playAt
  else{wantPlay=false;playSeq++;clearTimeout(loadTimer);d.pause();playing=false;saveState(true)}
  if('mediaSession'in navigator)navigator.mediaSession.playbackState=playing?'playing':'paused';
  if(screen==='now')render()}
-function next(auto=false,stay=false){if(loop==='song'&&auto){const d=deck();d.currentTime=0;playing=true;d.play().catch(()=>{playing=false;if(screen==='now')render()});if(screen==='now')render();return}
+function next(auto=false,stay=false){if(loop==='song'&&auto){const d=deck();d.currentTime=0;try{const s=queue[qi];if(s)HouseCounts.start(s.n,s.dur||d.duration||0)}catch(e){}playing=true;d.play().catch(()=>{playing=false;if(screen==='now')render()});if(screen==='now')render();return}
  let n;if(shuffle&&queue.length>1){do{n=Math.floor(Math.random()*queue.length)}while(n===qi);hist.push(qi);if(hist.length>200)hist.shift()}
  else n=qi+1;
  if(n>=queue.length){if(loop==='playlist'||!auto)n=0;else{playing=false;wantPlay=false;if('mediaSession'in navigator)navigator.mediaSession.playbackState='paused';if(screen==='now')render();return}}
@@ -592,7 +679,7 @@ function prevTrack(){const d=deck();if(d.currentTime>3){d.currentTime=0;if(scree
  el.addEventListener('pause',()=>{if(el!==deck()||switching)return;playing=false;pulseSync();if('mediaSession'in navigator)navigator.mediaSession.playbackState='paused';syncPlayBtn()});
  el.addEventListener('play',()=>{if(el!==deck()||switching)return;playing=true;pulseSync();if('mediaSession'in navigator)navigator.mediaSession.playbackState='playing';syncPlayBtn()});
  el.addEventListener('error',()=>{/* retry handled in playAt */});
- el.addEventListener('timeupdate',()=>{if(el!==deck())return;saveState(false);const f=$('#fill');if(f&&el.duration){
+ el.addEventListener('timeupdate',()=>{if(el!==deck())return;try{HouseCounts.heard(el.currentTime)}catch(e){}saveState(false);const f=$('#fill');if(f&&el.duration){
   f.style.width=(el.currentTime/el.duration*100)+'%';
   const tc=$('#tcur'),tr=$('#trem');if(tc)tc.textContent=fmt(el.currentTime);if(tr)tr.textContent='-'+fmt(el.duration-el.currentTime)}
   if('mediaSession'in navigator&&el.duration&&isFinite(el.duration)){try{navigator.mediaSession.setPositionState({duration:el.duration,position:Math.min(el.currentTime,el.duration),playbackRate:el.playbackRate||1})}catch(e){}}});
@@ -682,7 +769,7 @@ function renderInner(){const v=$('#view');if(!v)return;
  if(screen==='now'){const s=queue[qi]||songs[0]||{title:'No songs'};
   const showVid=true; /* rc24 (Ralph): video is the Now Playing display itself, both twins; no Video/Music option. Public locked limits unchanged (demos only until unlock; canvas renders from cover art, gitdisk video recipes stay admin). */
   v.innerHTML=`<div class="nowWrap"><div class="artWrap">${showVid?'<canvas id="vid" width="640" height="360"></canvas>':(s.cover?`<img id="cover" src="${s.cover}" alt="">`:'<div id="coverPh">FLOGGING<br>MARS</div>')}</div><div id="title">${esc(s.title)}</div>
-  <div id="sub">${esc(s.date||'')} ${s.demo?'· Demo':''} · ${qi+1} of ${queue.length} · Vol ${Math.round(vol*100)}%</div>
+  <div class="fmReact left"><button id="bLove" aria-label="Love this song" class="${HouseCounts.isLoved(s.n)?'on':''}">${HouseCounts.isLoved(s.n)?'\u2764 Loved':'\u2764 Love'}</button></div><div class="fmReact right"><button id="bSick" aria-label="Report a problem with this song" class="${HouseCounts.isSick(s.n)?'sickOn':''}">\u{1F922}</button></div><div id="sub">${esc(s.date||'')} ${s.demo?'· Demo':''} · ${qi+1} of ${queue.length} · Vol ${Math.round(vol*100)}%</div>
   ${vizOn?'<canvas id="viz" width="640" height="144" title="Tap to change visualizer style"></canvas>':''}
   <div id="prog"><div id="fill" style="width:${au.duration?Math.min(100,au.currentTime/au.duration*100):0}%"></div></div><div id="times"><span id="tcur">${fmt(au.currentTime||0)}</span><span id="trem">-${fmt(Math.max(0,(au.duration||s.dur||0)-(au.currentTime||0)))}</span></div>
   <div class="tgls"><button id="bSh" class="${shuffle?'on':''}">Shuffle</button>
@@ -693,6 +780,8 @@ function renderInner(){const v=$('#view');if(!v)return;
   $('#bSh').onclick=()=>{shuffle=!shuffle;store.set('shuffle',shuffle);tip('Shuffle '+(shuffle?'on':'off'));render()};
   $('#bLoop').onclick=()=>{loop=loop==='off'?'song':loop==='song'?'playlist':'off';store.set('loop',loop);tip('Loop '+loop);render()};
   $('#bPlay').onclick=toggle;
+   const bl=$('#bLove');if(bl)bl.onclick=()=>{const on=HouseCounts.love(s.n);tip(on?'Loved \u2764':'Love removed');render()};
+   const bk=$('#bSick');if(bk)bk.onclick=()=>{const on=HouseCounts.sick(s.n);tip(on?'Flagged for Ralph to check \u{1F922}':'Flag removed');render()};
   const cycleViz=()=>{vizStyle=(vizStyle+1)%4;store.set('vizStyle',vizStyle);tip('Visualizer: '+VIZ_STYLES[vizStyle]);render()};
   const bvs=$('#bVizStyle');if(bvs)bvs.onclick=cycleViz;
   const vz=$('#viz');if(vz)vz.onclick=cycleViz;
@@ -717,12 +806,12 @@ function renderInner(){const v=$('#view');if(!v)return;
   v.innerHTML='<div class="screenFit"><h3 class="menuTitle">Menu</h3><div class="menu">'+rows(menuItems,true,99)+'</div></div>';
   bindRows(it=>{if(it.go==='shuffle'){shuffle=!shuffle;store.set('shuffle',shuffle);render()}
    else{screen=it.go;sel=0;render()}});return}
- if(screen==='all'||screen==='newest10'||screen==='ai'||screen==='xmas'||screen==='notxmas'){
+ if(screen==='all'||screen==='newest10'||screen==='ai'||screen==='xmas'||screen==='notxmas'||screen==='loved'){
   /* Newest 10 keeps its newest-first order (no sort pill reshuffle) */
   const list=screen==='newest10'?playlistSongs('newest-10')
-   :sortedSongs(screen==='all'?songs:playlistSongs(screen==='ai'?'ai':screen==='xmas'?'christmas':'not-christmas'));
-  const ttl=screen==='all'?'All Songs':screen==='newest10'?'Newest 10':screen==='ai'?'AI':screen==='xmas'?'Christmas':'Not Christmas';
-  v.innerHTML=`<div class="screenFit"><div class="listHead"><h3>${ttl}</h3>${screen==='newest10'?'':sortControl()}</div><div class="listWin">`+
+   :screen==='loved'?songs.filter(x=>HouseCounts.isLoved(x.n)):sortedSongs(screen==='all'?songs:playlistSongs(screen==='ai'?'ai':screen==='xmas'?'christmas':'not-christmas'));
+  const ttl=screen==='all'?'All Songs':screen==='newest10'?'Newest 10':screen==='ai'?'AI':screen==='xmas'?'Christmas':screen==='loved'?'\u2764 My Loved':'Not Christmas';
+  v.innerHTML=`<div class="screenFit"><div class="listHead"><h3>${ttl}</h3>${screen==='newest10'||screen==='loved'?'':sortControl()}</div><div class="listWin">`+
    (list.length?rows(list.map(s=>({label:s.title,sub:fmt(s.dur),s})))
     :'<p>No songs here yet'+(!unlocked?' — sign in in Settings for the full playlist.':'.')+'</p>')+'</div></div>';
   bindSort();
@@ -736,7 +825,8 @@ function renderInner(){const v=$('#view');if(!v)return;
   return}
  if(screen==='playlists'){const mine=myPlaylists();
   const items=[{label:'+ New Playlist',sub:'create',act:'new'},
-   {label:'Newest 10',sub:playlistSongs('newest-10').length+' songs',go:'newest10'},
+   {label:'\u2764 My Loved',sub:HouseCounts.myLoved().length+' songs',go:'loved'},
+    {label:'Newest 10',sub:playlistSongs('newest-10').length+' songs',go:'newest10'},
    {label:'AI',sub:playlistSongs('ai').length+' songs',go:'ai'},
    {label:'Christmas',sub:playlistSongs('christmas').length+' songs',go:'xmas'},
    {label:'Not Christmas',sub:playlistSongs('not-christmas').length+' songs',go:'notxmas'}]
@@ -879,7 +969,7 @@ function renderInner(){const v=$('#view');if(!v)return;
 `}</div>
   <div id="srcState" style="text-align:center;font-size:12px;opacity:.85">Source: ${SRC.name} (${SRC.role}) · GitHub primary, house mirror</div>
   <div class="btnRow"><button class="act" id="bSrc">Re-test source</button></div>
-  <div class="btnRow"><button class="act" id="bSupport">Support Me</button>
+  <div class="countsBox"><p><b>Plays, hearts \u2764 and flags \u{1F922}</b><br>${HouseCounts.notice}<br>Now: <b>${HouseCounts.consent()}</b></p><div class="btnRow"><button class="act" id="bCountIn">Count me in</button><button class="act" id="bCountDevice">Device only</button></div><p><b>Install as an app</b> (works the same after you register/sign in): iPhone/iPad Safari \u2014 Share, then Add to Home Screen. Android Chrome \u2014 menu \u22ee, then Install app / Add to Home screen. Computer Chrome/Edge \u2014 install icon in the address bar.</p></div><div class="btnRow"><button class="act" id="bSupport">Support Me</button>
   <button class="act" id="bAbout">About / Read Me</button></div></div>`;
   $('#sEq').onchange=e=>{eqOn=e.target.checked;store.set('eq',eqOn);
    unlockAudio();applyEq();tip('EQ '+(eqOn?(eqLive?'on — live':'on — starts on Play'):'off'))};
@@ -906,7 +996,9 @@ function renderInner(){const v=$('#view');if(!v)return;
   $('#bSrc').onclick=async()=>{await pickSource();const el=$('#srcState');
    if(el)el.textContent='Source: '+SRC.name+' ('+SRC.role+') · GitHub primary, house mirror';
    tip('Source: '+SRC.name);load()};
-  $('#bSupport').onclick=()=>window.open('https://www.paypal.com/paypalme/RalphKoschnitzke','_blank');
+  $('#bCountIn').onclick=()=>{HouseCounts.setConsent('in');tip('Counting on \u2014 thank you');render()};
+   $('#bCountDevice').onclick=()=>{HouseCounts.setConsent('device');tip('Device only \u2014 nothing sent');render()};
+   $('#bSupport').onclick=()=>window.open('https://www.paypal.com/paypalme/RalphKoschnitzke','_blank');
   $('#bAbout').onclick=()=>{screen='about';render()};
   const bu=$('#bUnlock');if(bu){const saveDraft=()=>unlockDraft={em:$('#em').value,key:$('#key').value};
    $('#em').oninput=saveDraft;$('#key').oninput=saveDraft;
@@ -922,7 +1014,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   Playlists: Newest 10 ${playlistSongs('newest-10').length} · AI ${playlistSongs('ai').length} · Christmas ${playlistSongs('christmas').length} · Not Christmas ${playlistSongs('not-christmas').length} · Mine ${myPlaylists().length}<br>Video display: always (no option)</p>
   <div class="legal"><h3>Read Me / Legal</h3>
   <p>Not-for-profit fan production and public demonstration. All rights reserved in the music; Ralph's own music is reserved to Ralph Koschnitzke / FLOGGING MARS. No reproduction rights are granted. Made with AI assistance. Trademarks belong to their owners. Provided as-is, without warranty.</p>
-  <p>Settings, email and key are stored only on this device (local storage / cookies). This page sends and stores nothing on a server. Donation unlock is checked against the access list; keep your key private.</p></div>
+  <p>Settings, email and key are stored only on this device (local storage / cookies). Only if you choose Count me in, anonymous play, heart and flag totals are sent to the house counter; city/state aggregate only, no account, no GPS, no listening profile. Device only sends nothing. Donation unlock is checked against the access list; keep your key private.</p></div>
   <button class="act" onclick="void(0)" id="bBack" style="margin-top:auto">Back</button></div>`;
   $('#bBack').onclick=()=>{screen='menu';render()};return}}
 const vidImg={};
