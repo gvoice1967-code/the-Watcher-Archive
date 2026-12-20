@@ -1,0 +1,19 @@
+{
+ "n": 1757,
+ "title": "Snow Myzer",
+ "date": "2026-12-19",
+ "dur": 237,
+ "audio": "https://xtools.questloops.com/api/suno/audio/d3f244e5-86a3-45c5-a877-289a245e4dcf",
+ "cover": "https://cdn1.suno.ai/image_large_d3f244e5-86a3-45c5-a877-289a245e4dcf.jpeg",
+ "suno": "https://suno.com/song/d3f244e5-86a3-45c5-a877-289a245e4dcf",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Snow Myzer"
+ }
+}

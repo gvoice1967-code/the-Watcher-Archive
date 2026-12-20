@@ -1,0 +1,19 @@
+{
+ "n": 1756,
+ "title": "Snow Miser vs",
+ "date": "2026-12-19",
+ "dur": 231,
+ "audio": "https://xtools.questloops.com/api/suno/audio/a471d9de-4c83-4f9d-8390-2901ab663031",
+ "cover": "https://cdn1.suno.ai/image_large_a471d9de-4c83-4f9d-8390-2901ab663031.jpeg",
+ "suno": "https://suno.com/song/a471d9de-4c83-4f9d-8390-2901ab663031",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Snow Miser vs"
+ }
+}

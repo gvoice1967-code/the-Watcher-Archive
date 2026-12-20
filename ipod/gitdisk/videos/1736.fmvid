@@ -1,0 +1,19 @@
+{
+ "n": 1736,
+ "title": "Wexford Carol v6.1",
+ "date": "2026-12-19",
+ "dur": 184,
+ "audio": "https://xtools.questloops.com/api/suno/audio/6c952fdd-a05f-4dd7-82cb-5d7eb8e3a833",
+ "cover": "https://cdn1.suno.ai/image_large_6c952fdd-a05f-4dd7-82cb-5d7eb8e3a833.jpeg",
+ "suno": "https://suno.com/song/6c952fdd-a05f-4dd7-82cb-5d7eb8e3a833",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Wexford Carol v6.1"
+ }
+}

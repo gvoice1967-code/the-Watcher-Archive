@@ -1,1 +1,27 @@
-{"name":"FLOGGING MARS default playlists","updated":"2026-12-20T03:40:47.473815+00:00","playlists":[{"id":"newest-10","name":"Newest 10","default":true,"count":10,"file":"playlists/newest-10.json"},{"id":"christmas","name":"Christmas","default":true,"count":232,"file":"playlists/christmas.json"},{"id":"not-christmas","name":"Not Christmas","default":true,"count":483,"file":"playlists/not-christmas.json"}]}
+{
+ "name": "FLOGGING MARS default playlists",
+ "updated": "2026-12-20T05:12:06.728108+00:00",
+ "playlists": [
+  {
+   "id": "newest-10",
+   "name": "Newest 10",
+   "default": true,
+   "count": 10,
+   "file": "playlists/newest-10.json"
+  },
+  {
+   "id": "christmas",
+   "name": "Christmas",
+   "default": true,
+   "count": 264,
+   "file": "playlists/christmas.json"
+  },
+  {
+   "id": "not-christmas",
+   "name": "Not Christmas",
+   "default": true,
+   "count": 483,
+   "file": "playlists/not-christmas.json"
+  }
+ ]
+}

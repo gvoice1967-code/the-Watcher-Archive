@@ -1,0 +1,19 @@
+{
+ "n": 1751,
+ "title": "Eyem Too Mutch",
+ "date": "2026-12-19",
+ "dur": 232,
+ "audio": "https://xtools.questloops.com/api/suno/audio/66cf42d7-8de4-4cf4-8faf-bf676ceb6629",
+ "cover": "https://cdn1.suno.ai/image_large_66cf42d7-8de4-4cf4-8faf-bf676ceb6629.jpeg",
+ "suno": "https://suno.com/song/66cf42d7-8de4-4cf4-8faf-bf676ceb6629",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Eyem Too Mutch"
+ }
+}
