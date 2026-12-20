@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
 <title>Ann Bell OS — Happy Birthday</title>
+<!-- Ann Bell OS save-state clean-resume v2 -->
 <meta name="description" content="A birthday iPod for Ann Bell, Queen of the Tulsa Sound: her videos, interviews, story, and songs from Ralph's Ann project, all inside the display.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -368,6 +369,13 @@ var sel = 0;                  // highlighted row in current list/home
 var queue = [];               // video indices for prev/next
 var videoIdx = 0;             // index into VIDEOS
 var playing = false;
+var ytTime = 0;               // last known YouTube position (seconds)
+var ytState = -1;             // last known YouTube playerState (1 = playing)
+var playerStale = false;      // audio route may be dead; refresh player on resume
+var wasPlayingBeforeHide = false;
+var textKind = null;          // story | about | interview | project
+var textIdx = 0;
+var STATE_KEY = "ann-bell-os-state-v1";
 
 var $ = function (id) { return document.getElementById(id); };
 var screens = { home:$("screen-home"), list:$("screen-list"), video:$("screen-video"), text:$("screen-text") };
@@ -378,8 +386,73 @@ function show(name, status, count) {
   $("statusTitle").textContent = status || "Ann Bell OS";
   $("statusCount").textContent = count || "";
   $("playState").textContent = playing ? "▶" : (name === "video" ? "❚❚" : "");
+  saveState();
 }
 function snapshot() { return { view:view, listKind:listKind, sel:sel, videoIdx:videoIdx, queue:queue.slice() }; }
+
+function currentTime() {
+  var mp4 = $("playerMp4");
+  if (mp4 && mp4.style.display !== "none" && mp4.src && isFinite(mp4.currentTime)) return mp4.currentTime;
+  return ytTime || 0;
+}
+/* Save state on pause, app quit, and as you go, so Ann OS reopens
+   right where it was left: screen, selection, queue, and position. */
+function saveState() {
+  try {
+    localStorage.setItem(STATE_KEY, JSON.stringify({
+      v: 2, view: view, listKind: listKind, sel: sel, videoIdx: videoIdx,
+      queue: queue.slice(), stack: stack.slice(-12), playing: playing,
+      time: Math.floor(currentTime() * 10) / 10,
+      textKind: textKind, textIdx: textIdx,
+      scroll: {
+        home: $("homeRows") ? $("homeRows").scrollTop : 0,
+        list: $("listRows") ? $("listRows").scrollTop : 0,
+        text: $("textBody") ? $("textBody").scrollTop : 0
+      },
+      savedAt: Date.now()
+    }));
+  } catch (e) {}
+}
+function validIdx(i) { return typeof i === "number" && i >= 0 && i < VIDEOS.length; }
+function restoreState() {
+  var s = null;
+  try { s = JSON.parse(localStorage.getItem(STATE_KEY) || "null"); } catch (e) {}
+  if (!s || typeof s !== "object") return false;
+  if (Array.isArray(s.stack)) stack = s.stack.filter(function (x) { return x && typeof x === "object"; });
+  if (typeof s.sel === "number" && s.sel >= 0) sel = s.sel;
+  if (validIdx(s.videoIdx)) videoIdx = s.videoIdx;
+  if (Array.isArray(s.queue)) queue = s.queue.filter(validIdx);
+  if (!queue.length) queue = VIDEOS.map(function (_, i) { return i; });
+  listKind = LIST_DEFS[s.listKind] ? s.listKind : null;
+  textKind = s.textKind || null;
+  textIdx = (typeof s.textIdx === "number" && s.textIdx >= 0) ? s.textIdx : 0;
+  var done = function () {
+    if (s.scroll) requestAnimationFrame(function () {
+      if ($("homeRows")) $("homeRows").scrollTop = s.scroll.home || 0;
+      if ($("listRows")) $("listRows").scrollTop = s.scroll.list || 0;
+      if ($("textBody")) $("textBody").scrollTop = s.scroll.text || 0;
+    });
+    return true;
+  };
+  if (s.view === "video" && validIdx(s.videoIdx)) {
+    /* Reopen paused at the saved position; first Play refreshes the
+       player clean, so a robbed audio route cannot leave it silent. */
+    playVideo(s.videoIdx, queue, { start: s.time || 0, autoplay: false });
+    playerStale = true;
+    return done();
+  }
+  if (s.view === "text" && textKind) {
+    if (textKind === "story") renderText("Her Story", STORY_HTML, "story", 0);
+    else if (textKind === "about") renderText("Happy Birthday", ABOUT_HTML, "about", 0);
+    else if (textKind === "interview" && INTERVIEWS[textIdx]) openInterview(textIdx);
+    else if (textKind === "project" && PROJECT[textIdx]) openProjectText(textIdx);
+    else { renderHome(true); return done(); }
+    return done();
+  }
+  if (s.view === "list" && listKind) { renderList(listKind, true); return done(); }
+  renderHome(true);
+  return done();
+}
 function push() { stack.push(snapshot()); }
 
 function rowEl(item, i, numbered) {
@@ -443,25 +516,62 @@ function renderList(kind, keepSel) {
   paintSel(box);
 }
 
-function renderText(status, html) {
+function renderText(status, html, kind, idx) {
+  textKind = kind || null; textIdx = idx || 0;
   $("textBody").innerHTML = html;
   $("textBody").scrollTop = 0;
   show("text", status);
 }
+function openInterview(i) {
+  var it = INTERVIEWS[i];
+  renderText("Interviews & Reading",
+    '<p class="src"></p><h2></h2><p class="body"></p><p><a class="go" target="_blank" rel="noopener"></a></p>' +
+    '<p style="font-size:11.5px;color:#9a7a82">Opens in your browser. MENU brings you back to the list.</p>',
+    "interview", i);
+  var tb = $("textBody");
+  tb.querySelector(".src").textContent = it.src;
+  tb.querySelector("h2").textContent = it.title;
+  tb.querySelector(".body").textContent = it.body;
+  var a = tb.querySelector(".go"); a.href = it.url; a.textContent = it.cta;
+}
+function openProjectText(i) {
+  var p = PROJECT[i];
+  renderText("Ralph's Ann Project",
+    '<p class="src">From Ralph’s Ann project</p><h2></h2><p class="meta" style="color:#7a5a61"></p><p class="body"></p>',
+    "project", i);
+  var tb = $("textBody");
+  tb.querySelector("h2").textContent = p.title;
+  tb.querySelector(".meta").textContent = p.meta;
+  tb.querySelector(".body").textContent = p.body;
+}
 
-function playVideo(idx, q) {
+function playVideo(idx, q, opts) {
+  opts = opts || {};
+  var start = Math.max(0, Math.floor(opts.start || 0));
+  var autoplay = opts.autoplay !== false;
   videoIdx = idx; queue = q.slice();
   var v = VIDEOS[idx];
-  playing = true;
+  playing = autoplay;
+  playerStale = false;
+  ytTime = start; ytState = autoplay ? 3 : 2;
   var mp4 = $("playerMp4");
   if (v.src) {
     $("player").src = "about:blank"; $("player").style.display = "none";
-    mp4.style.display = "block"; mp4.src = v.src; mp4.play().catch(function(){});
+    mp4.style.display = "block"; mp4.src = v.src;
+    mp4.onloadedmetadata = function () {
+      try { if (start > 0) mp4.currentTime = start; } catch (e) {}
+      if (autoplay) mp4.play().catch(function(){});
+    };
+    if (autoplay) mp4.play().catch(function(){});
   } else {
     mp4.pause(); mp4.removeAttribute("src"); mp4.load(); mp4.style.display = "none";
     $("player").style.display = "block";
+    $("player").onload = function () {
+      try { $("player").contentWindow.postMessage(JSON.stringify({ event:"listening", id:"ann-player" }), "*"); } catch (e) {}
+    };
     $("player").src = "https://www.youtube.com/embed/" + v.id +
-      "?rel=0&autoplay=1&enablejsapi=1&playsinline=1&modestbranding=1&origin=" + encodeURIComponent(location.origin);
+      "?rel=0&autoplay=" + (autoplay ? 1 : 0) + "&start=" + start +
+      "&enablejsapi=1&playsinline=1&modestbranding=1&origin=" + encodeURIComponent(location.origin);
   }
   $("player").title = v.title;
   $("nowTitle").textContent = v.title;
@@ -477,8 +587,14 @@ function stopVideo() {
   var mp4 = $("playerMp4"); mp4.pause(); mp4.removeAttribute("src"); mp4.load();
   $("playState").textContent = "";
 }
+function refreshPlayer() {
+  /* Reload the player at the saved position so resuming is clean
+     after another app has robbed the audio route. */
+  playVideo(videoIdx, queue, { start: currentTime(), autoplay: true });
+}
 function togglePlay() {
   if (view !== "video") { select(); return; }
+  if (!playing && playerStale) { refreshPlayer(); return; }
   playing = !playing;
   var mp4 = $("playerMp4");
   if (mp4.style.display !== "none" && mp4.src) { if (playing) mp4.play().catch(function(){}); else mp4.pause(); }
@@ -488,6 +604,7 @@ function togglePlay() {
     }), "*");
   } catch (e) {}
   $("playState").textContent = playing ? "▶" : "❚❚";
+  saveState();
 }
 function skip(dir) {
   if (view === "video") {
@@ -505,6 +622,7 @@ function move(dir) {
   sel = (sel + dir + n) % n;
   paintSel(currentRows());
   if (view === "list") $("statusCount").textContent = (sel+1) + " of " + n;
+  saveState();
 }
 
 function select() {
@@ -513,8 +631,8 @@ function select() {
   if (view === "home") {
     var go = HOME[sel].go;
     push();
-    if (go === "story") renderText("Her Story", STORY_HTML);
-    else if (go === "about") renderText("Happy Birthday", ABOUT_HTML);
+    if (go === "story") renderText("Her Story", STORY_HTML, "story", 0);
+    else if (go === "about") renderText("Happy Birthday", ABOUT_HTML, "about", 0);
     else renderList(go);
     return;
   }
@@ -525,28 +643,13 @@ function select() {
     push();
     playVideo(q[sel], q);
   } else if (listKind === "interviews") {
-    var it = INTERVIEWS[sel];
     push();
-    renderText("Interviews & Reading",
-      '<p class="src"></p><h2></h2><p class="body"></p><p><a class="go" target="_blank" rel="noopener"></a></p>' +
-      '<p style="font-size:11.5px;color:#9a7a82">Opens in your browser. MENU brings you back to the list.</p>');
-    var tb = $("textBody");
-    tb.querySelector(".src").textContent = it.src;
-    tb.querySelector("h2").textContent = it.title;
-    tb.querySelector(".body").textContent = it.body;
-    var a = tb.querySelector(".go"); a.href = it.url; a.textContent = it.cta;
+    openInterview(sel);
   } else if (listKind === "project") {
     var p = PROJECT[sel];
     push();
     if (typeof p.video === "number") playVideo(p.video, VIDEOS.map(function(_,i){return i;}));
-    else {
-      renderText("Ralph's Ann Project",
-        '<p class="src">From Ralph’s Ann project</p><h2></h2><p class="meta" style="color:#7a5a61"></p><p class="body"></p>');
-      var tb2 = $("textBody");
-      tb2.querySelector("h2").textContent = p.title;
-      tb2.querySelector(".meta").textContent = p.meta;
-      tb2.querySelector(".body").textContent = p.body;
-    }
+    else openProjectText(sel);
   }
 }
 
@@ -612,7 +715,61 @@ document.addEventListener("keydown", function (e) {
   else if (e.key === " ") { e.preventDefault(); togglePlay(); }
 });
 
-renderHome(false);
+/* ---------- save state / clean resume ---------- */
+window.addEventListener("message", function (e) {
+  if (!/youtube\.com$/.test(new URL(e.origin).hostname)) return;
+  var d = null;
+  try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (err) {}
+  if (!d || d.event !== "infoDelivery" || !d.info) return;
+  if (typeof d.info.currentTime === "number") ytTime = d.info.currentTime;
+  if (typeof d.info.playerState === "number") {
+    ytState = d.info.playerState;
+    if (view === "video" && $("player").style.display !== "none") {
+      playing = ytState === 1;
+      $("playState").textContent = playing ? "▶" : "❚❚";
+      if (ytState === 2) saveState();
+    }
+  }
+});
+(function () {
+  var mp4 = $("playerMp4"), lastSave = 0;
+  mp4.addEventListener("timeupdate", function () {
+    var now = Date.now();
+    if (view === "video" && now - lastSave > 2000) { lastSave = now; saveState(); }
+  });
+  mp4.addEventListener("pause", function () {
+    if (view === "video" && mp4.style.display !== "none") { playing = false; $("playState").textContent = "❚❚"; saveState(); }
+  });
+  mp4.addEventListener("play", function () {
+    if (view === "video" && mp4.style.display !== "none") { playing = true; playerStale = false; $("playState").textContent = "▶"; saveState(); }
+  });
+})();
+setInterval(function () { if (view === "video" && playing) saveState(); }, 2000);
+document.addEventListener("visibilitychange", function () {
+  if (document.visibilityState === "hidden") {
+    wasPlayingBeforeHide = playing;
+    saveState();
+  } else if (view === "video") {
+    if (!playing) {
+      /* Paused while away: refresh on resume so audio comes back clean. */
+      playerStale = true;
+    } else if (wasPlayingBeforeHide) {
+      /* Was playing, another app may have robbed the audio: if the
+         player is no longer actually playing, refresh it clean. */
+      setTimeout(function () {
+        if (view !== "video" || document.visibilityState !== "visible") return;
+        var mp4 = $("playerMp4");
+        var actuallyPlaying = (mp4.style.display !== "none" && mp4.src) ? !mp4.paused : ytState === 1;
+        if (!actuallyPlaying) refreshPlayer();
+      }, 700);
+    }
+    wasPlayingBeforeHide = false;
+  }
+});
+window.addEventListener("pagehide", saveState);
+window.addEventListener("beforeunload", saveState);
+
+if (!restoreState()) renderHome(false);
 </script>
 </body>
 </html>
