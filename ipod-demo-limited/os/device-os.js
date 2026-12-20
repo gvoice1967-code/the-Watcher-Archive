@@ -283,6 +283,25 @@ h3 small{color:#7d8798;font-size:12px;font-weight:500}
 .plNameBox{display:flex;flex-direction:column;gap:8px;flex:none}
 .plNameBox input{font-size:16px;min-height:44px}
 .plHint{color:#7d8798;font-size:12px;line-height:1.35;margin:0 2px}
+
+/* Limited-time edition only: rainbow glow on the device edges. */
+#pod{border-color:transparent;
+ box-shadow:0 24px 60px rgba(0,0,0,.85),0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.28),
+  inset 0 -16px 30px rgba(0,0,0,.8),
+  0 0 calc(14px + var(--pulse)*16px) rgba(255,45,85,calc(.55 + var(--pulse)*.35)),
+  0 0 calc(28px + var(--pulse)*26px) rgba(255,149,0,calc(.38 + var(--pulse)*.30)),
+  0 0 calc(44px + var(--pulse)*36px) rgba(50,215,75,calc(.30 + var(--pulse)*.26)),
+  0 0 calc(62px + var(--pulse)*44px) rgba(100,210,255,calc(.32 + var(--pulse)*.28)),
+  0 0 calc(84px + var(--pulse)*52px) rgba(191,90,242,calc(.36 + var(--pulse)*.30))}
+#pod:after{content:"";position:absolute;inset:-4px;border-radius:38px;padding:4px;
+ background:conic-gradient(from 210deg,#ff2d55,#ff9500,#ffd60a,#32d74b,#64d2ff,#bf5af2,#ff2d55);
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+ -webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+ mask-composite:exclude;pointer-events:none;z-index:30;
+ filter:saturate(1.3) drop-shadow(0 0 7px rgba(255,255,255,.45));
+ animation:fmLimitedRainbow 7s linear infinite}
+@keyframes fmLimitedRainbow{to{filter:hue-rotate(360deg) saturate(1.3) drop-shadow(0 0 7px rgba(255,255,255,.45))}}
+@media(prefers-reduced-motion:reduce){#pod:after{animation:none}}
 </style><div id="wrap"><div id="pod">
 <div id="lcd"><div id="bar"><span class="brand"><i class="leddot"></i>FLOGGING MARS</span><span id="clock"></span><span id="srcBar" title="Live server source">GitHub</span><span><span id="lockIco">${unlocked?UNLOCK_SVG:LOCK_SVG}</span><span class="batt"><i></i></span></span></div>
 <div id="view"></div><div id="tip"></div>

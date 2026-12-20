@@ -4,7 +4,10 @@ Limited-time clone of the demo iPod (Ralph 2026-12-20), maintained in
 parity with `ipod-demo/`: same Model FM-POD-1 · OS 3.0.0-rc38 · Build rc38-20261219-clean-resume · Black Metallic LED, playlists,
 EQ, visualizer, video, background audio and song index (825
 songs, authoritative in `health.json`), all songs unlocked, no identity
-gate. Separate local settings (`edition: demo-limited`).
+gate. Separate local settings (`edition: demo-limited`). The device
+edges glow rainbow (conic ring plus layered colored glow, colors
+flowing; static ring under reduced-motion) — limited edition only,
+public and standing demo keep the Black Metallic LED edge.
 
 - Entry: https://gvoice1967-code.github.io/the-Watcher-Archive/ipod-demo-limited/
 - Expires **January 2, 2027 at 12:00 AM Eastern** (2027-01-02T05:00:00Z). At/after
