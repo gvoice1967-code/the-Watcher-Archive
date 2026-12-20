@@ -3,11 +3,11 @@
  "model": "FM-POD-1",
  "os": "3.0.0-rc38",
  "build": "rc38-20261219-clean-resume",
- "updated": "2026-12-20T12:41:14.175962+00:00",
- "count": 825,
+ "updated": "2026-12-20T21:00:18.169766+00:00",
+ "count": 824,
  "videos": {
   "folder": "gitdisk/videos",
-  "count": 825,
+  "count": 824,
   "access": "admin",
   "kind": "generated",
   "note": "One video per MP3; rc27 one device, playback screen is the video, no visualizer inside it, only one main visualizer; pulse glow to music. Recipes admin access; public canvas renders from cover art, locked demos only until unlock."
@@ -22,7 +22,7 @@
   ],
   "counts": {
    "christmas": 304,
-   "not-christmas": 521,
+   "not-christmas": 520,
    "newest-10": 10,
    "ai": 54
   },
@@ -5536,30 +5536,6 @@
    "christmas": true,
    "video": {
     "file": "videos/1610.fmvid",
-    "kind": "generated",
-    "access": "admin",
-    "w": 640,
-    "h": 360,
-    "style": "cover-pan-logo-title"
-   }
-  },
-  {
-   "n": 1609,
-   "title": "Come What May",
-   "exactTitle": "Come What May",
-   "group": "come-what-may--2026-12-18",
-   "take": 1,
-   "takes": 1,
-   "variant": [],
-   "date": "2026-12-18",
-   "dateUnknown": false,
-   "dur": 295,
-   "cover": "https://cdn2.suno.ai/image_302ecb1c-964b-4165-8a2b-035381d7552e.jpeg",
-   "url": "https://xtools.questloops.com/api/suno/audio/302ecb1c-964b-4165-8a2b-035381d7552e",
-   "suno": "https://suno.com/song/302ecb1c-964b-4165-8a2b-035381d7552e",
-   "christmas": false,
-   "video": {
-    "file": "videos/1609.fmvid",
     "kind": "generated",
     "access": "admin",
     "w": 640,

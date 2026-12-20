@@ -3,8 +3,8 @@
  "id": "not-christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-20T12:41:14.175962+00:00",
- "count": 521,
+ "updated": "2026-12-20T21:00:18.169766+00:00",
+ "count": 520,
  "songs": [
   {
    "n": 1836,
@@ -647,12 +647,6 @@
    "title": "Mercy Came Running",
    "date": "2026-12-18",
    "dur": 329
-  },
-  {
-   "n": 1609,
-   "title": "Come What May",
-   "date": "2026-12-18",
-   "dur": 295
   },
   {
    "n": 1608,
