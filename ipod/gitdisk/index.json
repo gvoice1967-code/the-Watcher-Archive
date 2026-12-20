@@ -1,7 +1,8 @@
 {
  "name": "FLOGGING MARS gitdisk",
  "model": "FM-POD-1",
- "os": "3.0.0-rc36",
+ "os": "3.0.0-rc38",
+ "build": "rc38-20261219-clean-resume",
  "updated": "2026-12-20T12:41:14.175962+00:00",
  "count": 825,
  "videos": {

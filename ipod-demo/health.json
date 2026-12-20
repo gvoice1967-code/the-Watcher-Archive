@@ -1,1 +1,1 @@
-{"status": "ok", "source": "github-primary", "service": "flogging-mars-ipod-demo", "os": "3.0.0-rc38", "count": 825, "unlocked": true, "demo": true}
+{"status": "ok", "source": "github-primary", "service": "flogging-mars-ipod-demo", "os": "3.0.0-rc38", "model": "FM-POD-1", "build": "rc38-20261219-clean-resume", "count": 825, "unlocked": true, "demo": true}

@@ -1,7 +1,7 @@
 # FLOGGING MARS iPod Demo — Limited Time
 
 Limited-time clone of the demo iPod (Ralph 2026-12-20), maintained in
-parity with `ipod-demo/`: same OS 3.0.0-rc38, design, playlists,
+parity with `ipod-demo/`: same Model FM-POD-1 · OS 3.0.0-rc38 · Build rc38-20261219-clean-resume · Black Metallic LED, playlists,
 EQ, visualizer, video, background audio and song index (825
 songs, authoritative in `health.json`), all songs unlocked, no identity
 gate. Separate local settings (`edition: demo-limited`).

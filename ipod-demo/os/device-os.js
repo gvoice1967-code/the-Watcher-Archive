@@ -288,7 +288,7 @@ h3 small{color:#7d8798;font-size:12px;font-weight:500}
 <div id="view"></div><div id="tip"></div>
 <div id="static"><canvas id="snow"></canvas><img class="bootLogo" src="${CFG.logo}" alt="FLOGGING MARS">
 <img class="bootRemy" src="${CFG.remy}" alt="Remy">
-<div id="verse"></div><div class="bootMeta">OS ${CFG.version} · ${CFG.model}</div><div class="bootHint">Tap to continue</div></div></div>
+<div id="verse"></div><div class="bootMeta">Model ${CFG.model} · OS ${CFG.version} · Build ${CFG.build}</div><div class="bootHint">Tap to continue</div></div></div>
 <div id="wheel"><button class="wb" id="wMenu">MENU</button>
 <button class="wb" id="wPrev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 5h2.4v14H6zM20 5.8v12.4c0 .8-.9 1.3-1.6.9L9.6 13a1.1 1.1 0 0 1 0-1.9l8.8-6.1c.7-.5 1.6 0 1.6.8z"/></svg></button>
 <button class="wb" id="wNext" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M15.6 5H18v14h-2.4zM4 5.8v12.4c0 .8.9 1.3 1.6.9l8.8-6.1a1.1 1.1 0 0 0 0-1.9L5.6 5C4.9 4.5 4 5 4 5.8z"/></svg></button>
@@ -917,8 +917,7 @@ function renderInner(){const v=$('#view');if(!v)return;
    catch(e){$('#lockState').textContent='Could not check sign-in — check connection and try again.'}};
    const bs=$('#bSignOut');if(bs)bs.onclick=signOut};
   return}
- if(screen==='about'){v.innerHTML=`<div class="screenFit aboutFit"><h3>About</h3><p class="aboutInfo"><b>FLOGGING MARS iPod</b> · Model ${CFG.model} Black Metallic LED<br>
-  OS ${CFG.version}<br>${CFG.demoUnlocked?'Demo device (clone of release)':'One device'} · ${identityLabel()}<br>
+ if(screen==='about'){v.innerHTML=`<div class="screenFit aboutFit"><h3>About</h3><p class="aboutInfo"><b>FLOGGING MARS iPod</b><br>Model ${CFG.model} · OS ${CFG.version} · Build ${CFG.build} · Black Metallic LED<br>${CFG.demoUnlocked?'Demo device (clone of release)':'One device'} · ${identityLabel()}<br>
   Songs: ${songs.length}${!unlocked?' demo':''}<br>
   Playlists: Newest 10 ${playlistSongs('newest-10').length} · AI ${playlistSongs('ai').length} · Christmas ${playlistSongs('christmas').length} · Not Christmas ${playlistSongs('not-christmas').length} · Mine ${myPlaylists().length}<br>Video display: always (no option)</p>
   <div class="legal"><h3>Read Me / Legal</h3>
