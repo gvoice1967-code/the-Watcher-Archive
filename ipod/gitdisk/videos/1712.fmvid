@@ -1,0 +1,19 @@
+{
+ "n": 1712,
+ "title": "Christmas (Remastered) v6.1",
+ "date": "2026-12-19",
+ "dur": 187,
+ "audio": "https://xtools.questloops.com/api/suno/audio/f341405d-e963-4ec2-b577-d9064fbc1896",
+ "cover": "https://cdn2.suno.ai/image_large_f341405d-e963-4ec2-b577-d9064fbc1896.jpeg",
+ "suno": "https://suno.com/song/f341405d-e963-4ec2-b577-d9064fbc1896",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Christmas (Remastered) v6.1"
+ }
+}

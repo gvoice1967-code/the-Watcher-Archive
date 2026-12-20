@@ -1,0 +1,19 @@
+{
+ "n": 1723,
+ "title": "The Most (Remastered) v6.1",
+ "date": "2026-12-19",
+ "dur": 197,
+ "audio": "https://xtools.questloops.com/api/suno/audio/cd99ab57-e0b7-4688-87a0-53c69e09ca5e",
+ "cover": "https://cdn2.suno.ai/image_large_cd99ab57-e0b7-4688-87a0-53c69e09ca5e.jpeg",
+ "suno": "https://suno.com/song/cd99ab57-e0b7-4688-87a0-53c69e09ca5e",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "The Most (Remastered) v6.1"
+ }
+}

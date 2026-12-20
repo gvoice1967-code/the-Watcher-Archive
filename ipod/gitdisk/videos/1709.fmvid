@@ -1,0 +1,19 @@
+{
+ "n": 1709,
+ "title": "RUDeOLPH (Cover) (Cover) v6.1",
+ "date": "2026-12-19",
+ "dur": 130,
+ "audio": "https://xtools.questloops.com/api/suno/audio/0949a4ec-a903-494b-b688-e993a4835e88",
+ "cover": "https://cdn2.suno.ai/image_large_0949a4ec-a903-494b-b688-e993a4835e88.jpeg",
+ "suno": "https://suno.com/song/0949a4ec-a903-494b-b688-e993a4835e88",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "RUDeOLPH (Cover) (Cover) v6.1"
+ }
+}

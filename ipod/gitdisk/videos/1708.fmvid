@@ -1,0 +1,19 @@
+{
+ "n": 1708,
+ "title": "(children\u2019s choir distant) (ha-ha-ha\u2026) v6.1",
+ "date": "2026-12-19",
+ "dur": 118,
+ "audio": "https://xtools.questloops.com/api/suno/audio/608e03bf-6790-46e4-9204-0ca78f28a0cd",
+ "cover": "https://cdn2.suno.ai/image_large_608e03bf-6790-46e4-9204-0ca78f28a0cd.jpeg",
+ "suno": "https://suno.com/song/608e03bf-6790-46e4-9204-0ca78f28a0cd",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "(children\u2019s choir distant) (ha-ha-ha\u2026) v6.1"
+ }
+}

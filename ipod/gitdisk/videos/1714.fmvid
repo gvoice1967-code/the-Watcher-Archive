@@ -1,0 +1,19 @@
+{
+ "n": 1714,
+ "title": "MangerZone v6.1",
+ "date": "2026-12-19",
+ "dur": 164,
+ "audio": "https://xtools.questloops.com/api/suno/audio/6fa86e69-cc1b-4797-ae27-eeb0c7595627",
+ "cover": "https://cdn2.suno.ai/image_large_6fa86e69-cc1b-4797-ae27-eeb0c7595627.jpeg",
+ "suno": "https://suno.com/song/6fa86e69-cc1b-4797-ae27-eeb0c7595627",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "MangerZone v6.1"
+ }
+}

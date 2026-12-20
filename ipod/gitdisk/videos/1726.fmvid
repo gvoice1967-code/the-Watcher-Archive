@@ -1,0 +1,19 @@
+{
+ "n": 1726,
+ "title": "The Most Wrecked v6.1",
+ "date": "2026-12-19",
+ "dur": 360,
+ "audio": "https://xtools.questloops.com/api/suno/audio/c72737fb-2b89-48da-9545-64bf3b8aea8b",
+ "cover": "https://cdn2.suno.ai/image_large_c72737fb-2b89-48da-9545-64bf3b8aea8b.jpeg",
+ "suno": "https://suno.com/song/c72737fb-2b89-48da-9545-64bf3b8aea8b",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "The Most Wrecked v6.1"
+ }
+}
