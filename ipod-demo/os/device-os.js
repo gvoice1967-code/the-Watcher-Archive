@@ -355,7 +355,7 @@ var SYSTEM=EDITION==='studio'?'studio':EDITION==='album'?'album':'ipod';
 var KEY='house-counts-'+EDITION;
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
 function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
-var state=load(); state.loved=state.loved||{}; state.sick=state.sick||{};
+var state=load(); state.loved=state.loved||{}; state.sick=state.sick||{}; state.silence=state.silence||{};
 state.localPlays=state.localPlays||{}; state.outbox=state.outbox||[];
 var dnt=navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true;
 function consented(){return state.consent==='in'&&!dnt&&!!ENDPOINT}
@@ -407,6 +407,14 @@ window.HouseCounts={
   sick:function(song){return toggle('sick','sick_add','sick_remove',song)},
   isLoved:function(song){return !!state.loved[song]},
   isSick:function(song){return !!state.sick[song]},
+  /* Seven-second silence mark (Ralph 2026-12-20): idempotent sick
+     flag plus where it went silent; never toggles a flag off. */
+  markSilence:function(song,atSec){var fresh=!state.sick[song];
+    state.sick[song]=1;
+    state.silence[song]={at:Math.round(atSec||0),when:Date.now()};
+    save(state); if(fresh)queue('sick_add',song);
+    queue('song_skipped',song); return fresh},
+  silenceMarks:function(){return state.silence},
   myLoved:function(){return Object.keys(state.loved).map(Number)},
   localPlays:function(song){return state.localPlays[song]||0},
   pending:function(){return state.outbox.length},
@@ -533,6 +541,41 @@ function pulseFrame(now){pulseRaf=0;if(!pulseWanted()){pulseLevel=0;document.bod
 function pulseSync(){if(pulseWanted()){if(!pulseRaf)pulseRaf=requestAnimationFrame(pulseFrame)}
  else{if(pulseRaf)cancelAnimationFrame(pulseRaf);pulseRaf=0;pulseLevel=0;document.body.style.setProperty('--pulse','0');pulseMode='rest'}}
 if(reducedMotion.addEventListener)reducedMotion.addEventListener('change',pulseSync);
+/* Seven-second silence rule (Ralph 2026-12-20): a song that goes
+   silent for a run of 7 seconds while actually playing is marked
+   with the sick flag for Ralph to check and the iPod moves to the
+   next song. Foreground graph deck only (the background deck has no
+   analyser); buffering stalls do not count because currentTime must
+   keep advancing; five silent skips in a row trips a circuit breaker
+   so a broken analyser cannot skip the whole queue. */
+const SILENCE_MS=7000,SILENCE_RMS=0.0012,SILENCE_BASS=0.01;
+let silenceSt={since:null,atTime:0,song:null},silenceStreak=0,silenceTd=null,silenceFd=null;
+function silenceVerdict(st,s){
+ if(!s.ok||s.rms>SILENCE_RMS||s.bass>SILENCE_BASS){st.since=null;st.song=null;return false}
+ if(st.song!==s.song||st.since==null){st.since=s.now;st.atTime=s.t;st.song=s.song;return false}
+ return s.now-st.since>=SILENCE_MS&&s.t-st.atTime>=5}
+function silenceCheck(){
+ const d=deck(),s=queue[qi];
+ const ok=!!(s&&playing&&route==='fg'&&analyser&&graphDone&&AC&&AC.state==='running'
+  &&!d.paused&&!d.seeking&&d.readyState>=3&&!document.hidden
+  &&!(isFinite(d.duration)&&d.duration>0&&d.duration-d.currentTime<2));
+ if(!ok){silenceVerdict(silenceSt,{ok:false});return}
+ if(!silenceTd||silenceTd.length!==analyser.fftSize)silenceTd=new Uint8Array(analyser.fftSize);
+ analyser.getByteTimeDomainData(silenceTd);let sum=0;
+ for(let i=0;i<silenceTd.length;i++){const v=(silenceTd[i]-128)/128;sum+=v*v}
+ const rms=Math.sqrt(sum/silenceTd.length);
+ if(!silenceFd||silenceFd.length!==analyser.frequencyBinCount)silenceFd=new Uint8Array(analyser.frequencyBinCount);
+ analyser.getByteFrequencyData(silenceFd);let bass=0;const bn=Math.max(1,Math.floor(silenceFd.length/8));
+ for(let i=0;i<bn;i++)bass+=silenceFd[i];bass=bass/bn/255;
+ if(rms>SILENCE_RMS||bass>SILENCE_BASS)silenceStreak=0;
+ if(!silenceVerdict(silenceSt,{ok:true,now:Date.now(),t:d.currentTime,rms,bass,song:s.n}))return;
+ silenceSt={since:null,atTime:0,song:null};silenceStreak++;
+ try{HouseCounts.markSilence(s.n,d.currentTime)}catch(e){}
+ if(silenceStreak>=5){playing=false;wantPlay=false;d.pause();
+  tip('Five silent songs in a row \u2014 marked \u{1F922}, stopped to check audio');render();return}
+ tip('Silent 7 seconds \u2014 marked \u{1F922}, next song');
+ next(false,screen!=='now')}
+setInterval(silenceCheck,500);
 /* data */
 /* rc22 (Ralph): GitHub is PRIMARY, the house Mac site is the MIRROR.
    Test sources in order with a 2.5s health-file timeout, use the first
@@ -1015,7 +1058,7 @@ function renderInner(){const v=$('#view');if(!v)return;
 `}</div>
   <div id="srcState" style="text-align:center;font-size:12px;opacity:.85">Source: ${SRC.name} (${SRC.role}) · GitHub primary, house mirror</div>
   <div class="btnRow"><button class="act" id="bSrc">Re-test source</button></div>
-  <div class="countsBox"><p><b>Plays, hearts \u2764 and flags \u{1F922}</b><br>${HouseCounts.notice}<br>Now: <b>${HouseCounts.consent()}</b></p><div class="btnRow"><button class="act" id="bCountIn">Count me in</button><button class="act" id="bCountDevice">Device only</button></div><p><b>Install as an app</b> (works the same after you register/sign in): iPhone/iPad Safari \u2014 Share, then Add to Home Screen. Android Chrome \u2014 menu \u22ee, then Install app / Add to Home screen. Computer Chrome/Edge \u2014 install icon in the address bar.</p></div><div class="btnRow"><button class="act" id="bSupport">Support Me</button>
+  <div class="countsBox"><p><b>Plays, hearts \u2764 and flags \u{1F922}</b><br>${HouseCounts.notice}<br>Now: <b>${HouseCounts.consent()}</b><br>If a song goes silent for 7 seconds while playing, it is marked \u{1F922} for Ralph to check and the iPod moves to the next song.</p><div class="btnRow"><button class="act" id="bCountIn">Count me in</button><button class="act" id="bCountDevice">Device only</button></div><p><b>Install as an app</b> (works the same after you register/sign in): iPhone/iPad Safari \u2014 Share, then Add to Home Screen. Android Chrome \u2014 menu \u22ee, then Install app / Add to Home screen. Computer Chrome/Edge \u2014 install icon in the address bar.</p></div><div class="btnRow"><button class="act" id="bSupport">Support Me</button>
   <button class="act" id="bAbout">About / Read Me</button></div></div>`;
   $('#sEq').onchange=e=>{eqOn=e.target.checked;store.set('eq',eqOn);
    unlockAudio();applyEq();tip('EQ '+(eqOn?(eqLive?'on — live':'on — starts on Play'):'off'))};
