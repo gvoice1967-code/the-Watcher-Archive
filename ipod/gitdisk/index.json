@@ -2,8 +2,8 @@
  "name": "FLOGGING MARS gitdisk",
  "model": "FM-POD-1",
  "os": "3.0.0-rc36",
- "updated": "2026-12-19T23:49:53.219793+00:00",
- "count": 690,
+ "updated": "2026-12-20T00:57:53.256781+00:00",
+ "count": 691,
  "videos": {
   "folder": "gitdisk/videos",
   "count": 690,
@@ -26,6 +26,30 @@
   "note": "Default playlists; Newest 10 is dynamic in the OS from the latest index (creation date desc, number desc, first 10), file regenerated each build as its snapshot."
  },
  "songs": [
+  {
+   "n": 1702,
+   "title": "Lovewill (Remastered) v6.1",
+   "exactTitle": "Lovewill (Remastered) v6.1",
+   "group": "lovewill-remastered-v61--2026-12-19",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-19",
+   "dateUnknown": false,
+   "dur": 218,
+   "cover": "https://cdn2.suno.ai/image_large_7218ac48-42b1-4c58-a3b0-e642d8fd11b7.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/7218ac48-42b1-4c58-a3b0-e642d8fd11b7",
+   "suno": "https://suno.com/song/7218ac48-42b1-4c58-a3b0-e642d8fd11b7",
+   "christmas": false,
+   "video": {
+    "file": "videos/1702.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
   {
    "n": 1701,
    "title": "Good King Wenceslas",

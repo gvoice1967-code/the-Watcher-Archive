@@ -1,5 +1,29 @@
 [
  {
+  "n": 1702,
+  "title": "Lovewill (Remastered) v6.1",
+  "exactTitle": "Lovewill (Remastered) v6.1",
+  "group": "lovewill-remastered-v61--2026-12-19",
+  "take": 2,
+  "takes": 2,
+  "variant": [],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 218,
+  "cover": "https://cdn2.suno.ai/image_large_7218ac48-42b1-4c58-a3b0-e642d8fd11b7.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/7218ac48-42b1-4c58-a3b0-e642d8fd11b7",
+  "suno": "https://suno.com/song/7218ac48-42b1-4c58-a3b0-e642d8fd11b7",
+  "christmas": false,
+  "video": {
+   "file": "videos/1702.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
   "n": 1701,
   "title": "Good King Wenceslas",
   "exactTitle": "Good King Wenceslas",
@@ -220,30 +244,6 @@
   "christmas": true,
   "video": {
    "file": "videos/1693.fmvid",
-   "kind": "generated",
-   "access": "admin",
-   "w": 640,
-   "h": 360,
-   "style": "cover-pan-logo-title"
-  }
- },
- {
-  "n": 1692,
-  "title": "Good King Wenceslas",
-  "exactTitle": "Good King Wenceslas",
-  "group": "good-king-wenceslas--2026-12-19",
-  "take": 3,
-  "takes": 6,
-  "variant": [],
-  "date": "2026-12-19",
-  "dateUnknown": false,
-  "dur": 183,
-  "cover": "https://cdn2.suno.ai/image_large_f2c7e737-baed-4ee1-a095-104ea90e2899.jpeg",
-  "url": "https://xtools.questloops.com/api/suno/audio/f2c7e737-baed-4ee1-a095-104ea90e2899",
-  "suno": "https://suno.com/song/f2c7e737-baed-4ee1-a095-104ea90e2899",
-  "christmas": true,
-  "video": {
-   "file": "videos/1692.fmvid",
    "kind": "generated",
    "access": "admin",
    "w": 640,
