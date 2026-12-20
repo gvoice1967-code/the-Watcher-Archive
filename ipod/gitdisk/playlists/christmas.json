@@ -324,6 +324,54 @@
   }
  },
  {
+  "n": 1634,
+  "title": "themostremasteredx2",
+  "exactTitle": "themostremasteredx2",
+  "group": "themostremasteredx2--2026-12-19",
+  "take": 1,
+  "takes": 1,
+  "variant": [],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 334,
+  "cover": "https://cdn2.suno.ai/image_large_299e6f59-3e89-43c6-a2ef-2b67e96c4e3e.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/299e6f59-3e89-43c6-a2ef-2b67e96c4e3e",
+  "suno": "https://suno.com/song/299e6f59-3e89-43c6-a2ef-2b67e96c4e3e",
+  "christmas": true,
+  "video": {
+   "file": "videos/1634.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
+  "n": 1670,
+  "title": "THE cradle WILL rock",
+  "exactTitle": "THE cradle WILL rock",
+  "group": "the-cradle-will-rock--2026-12-19",
+  "take": 1,
+  "takes": 1,
+  "variant": [],
+  "date": "2026-12-19",
+  "dateUnknown": false,
+  "dur": 309,
+  "cover": "https://cdn2.suno.ai/image_large_71d1dc3a-ac07-496c-90e1-1a713e999615.jpeg",
+  "url": "https://xtools.questloops.com/api/suno/audio/71d1dc3a-ac07-496c-90e1-1a713e999615",
+  "suno": "https://suno.com/song/71d1dc3a-ac07-496c-90e1-1a713e999615",
+  "christmas": true,
+  "video": {
+   "file": "videos/1670.fmvid",
+   "kind": "generated",
+   "access": "admin",
+   "w": 640,
+   "h": 360,
+   "style": "cover-pan-logo-title"
+  }
+ },
+ {
   "n": 1679,
   "title": "Carol Yell",
   "exactTitle": "Carol Yell",

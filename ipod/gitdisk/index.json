@@ -2,7 +2,7 @@
  "name": "FLOGGING MARS gitdisk",
  "model": "FM-POD-1",
  "os": "3.0.0-rc36",
- "updated": "2026-12-20T00:57:53.256781+00:00",
+ "updated": "2026-12-20T01:37:03.446568+00:00",
  "count": 691,
  "videos": {
   "folder": "gitdisk/videos",
@@ -19,8 +19,8 @@
    "not-christmas"
   ],
   "counts": {
-   "christmas": 206,
-   "not-christmas": 484,
+   "christmas": 208,
+   "not-christmas": 483,
    "newest-10": 10
   },
   "note": "Default playlists; Newest 10 is dynamic in the OS from the latest index (creation date desc, number desc, first 10), file regenerated each build as its snapshot."
@@ -484,7 +484,7 @@
    "cover": "https://cdn2.suno.ai/image_large_299e6f59-3e89-43c6-a2ef-2b67e96c4e3e.jpeg",
    "url": "https://xtools.questloops.com/api/suno/audio/299e6f59-3e89-43c6-a2ef-2b67e96c4e3e",
    "suno": "https://suno.com/song/299e6f59-3e89-43c6-a2ef-2b67e96c4e3e",
-   "christmas": false,
+   "christmas": true,
    "video": {
     "file": "videos/1634.fmvid",
     "kind": "generated",
@@ -1348,7 +1348,7 @@
    "cover": "https://cdn2.suno.ai/image_large_71d1dc3a-ac07-496c-90e1-1a713e999615.jpeg",
    "url": "https://xtools.questloops.com/api/suno/audio/71d1dc3a-ac07-496c-90e1-1a713e999615",
    "suno": "https://suno.com/song/71d1dc3a-ac07-496c-90e1-1a713e999615",
-   "christmas": false,
+   "christmas": true,
    "video": {
     "file": "videos/1670.fmvid",
     "kind": "generated",
