@@ -1,0 +1,19 @@
+{
+ "n": 1860,
+ "title": "Grace Came Running",
+ "date": "2026-12-20",
+ "dur": 292,
+ "audio": "https://xtools.questloops.com/api/suno/audio/113b734b-e68c-49b7-902e-40d2cd796886",
+ "cover": "https://cdn2.suno.ai/image_large_113b734b-e68c-49b7-902e-40d2cd796886.jpeg",
+ "suno": "https://suno.com/song/113b734b-e68c-49b7-902e-40d2cd796886",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Grace Came Running"
+ }
+}

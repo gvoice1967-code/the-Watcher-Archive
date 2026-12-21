@@ -3,9 +3,33 @@
  "id": "christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-20T12:41:14.175962+00:00",
- "count": 304,
+ "updated": "2026-12-21T04:26:54.424083+00:00",
+ "count": 308,
  "songs": [
+  {
+   "n": 1874,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 290
+  },
+  {
+   "n": 1873,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1852,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 300
+  },
+  {
+   "n": 1851,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 304
+  },
   {
    "n": 1834,
    "title": "Room at Her Table",

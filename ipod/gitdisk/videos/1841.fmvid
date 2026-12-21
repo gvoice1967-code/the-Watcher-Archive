@@ -1,0 +1,19 @@
+{
+ "n": 1841,
+ "title": "Say It Plain",
+ "date": "2026-12-20",
+ "dur": 155,
+ "audio": "https://xtools.questloops.com/api/suno/audio/9bdb8488-abf9-4f77-977c-105be5b12cf5",
+ "cover": "https://cdn2.suno.ai/image_large_9bdb8488-abf9-4f77-977c-105be5b12cf5.jpeg",
+ "suno": "https://suno.com/song/9bdb8488-abf9-4f77-977c-105be5b12cf5",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Say It Plain"
+ }
+}

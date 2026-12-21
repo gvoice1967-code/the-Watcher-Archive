@@ -1,0 +1,19 @@
+{
+ "n": 1844,
+ "title": "Close Enough to Hear You Breathe",
+ "date": "2026-12-20",
+ "dur": 220,
+ "audio": "https://xtools.questloops.com/api/suno/audio/e20f808d-0ab9-4c9d-b7ab-a435be13cc1c",
+ "cover": "https://cdn2.suno.ai/image_large_e20f808d-0ab9-4c9d-b7ab-a435be13cc1c.jpeg",
+ "suno": "https://suno.com/song/e20f808d-0ab9-4c9d-b7ab-a435be13cc1c",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Close Enough to Hear You Breathe"
+ }
+}

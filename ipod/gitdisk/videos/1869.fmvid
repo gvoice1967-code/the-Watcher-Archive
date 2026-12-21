@@ -1,0 +1,19 @@
+{
+ "n": 1869,
+ "title": "Hush and Wait",
+ "date": "2026-12-20",
+ "dur": 275,
+ "audio": "https://xtools.questloops.com/api/suno/audio/c14011b3-bfa5-4088-9e3a-c06a31b7e851",
+ "cover": "https://cdn2.suno.ai/image_large_c14011b3-bfa5-4088-9e3a-c06a31b7e851.jpeg",
+ "suno": "https://suno.com/song/c14011b3-bfa5-4088-9e3a-c06a31b7e851",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Hush and Wait"
+ }
+}

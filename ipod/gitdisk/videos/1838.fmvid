@@ -1,0 +1,19 @@
+{
+ "n": 1838,
+ "title": "Gravel and Glory",
+ "date": "2026-12-20",
+ "dur": 208,
+ "audio": "https://xtools.questloops.com/api/suno/audio/2e56a8bb-6d1c-4b4e-82d1-b1fbdc1f0a5e",
+ "cover": "https://cdn2.suno.ai/image_large_2e56a8bb-6d1c-4b4e-82d1-b1fbdc1f0a5e.jpeg",
+ "suno": "https://suno.com/song/2e56a8bb-6d1c-4b4e-82d1-b1fbdc1f0a5e",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Gravel and Glory"
+ }
+}

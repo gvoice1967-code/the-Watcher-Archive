@@ -4,10 +4,142 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-20T22:08:26.140741+00:00",
- "count": 204,
+ "updated": "2026-12-21T04:28:10.142017+00:00",
+ "count": 226,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1878,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 233
+  },
+  {
+   "n": 1877,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 247
+  },
+  {
+   "n": 1876,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 255
+  },
+  {
+   "n": 1875,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 252
+  },
+  {
+   "n": 1874,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 290
+  },
+  {
+   "n": 1873,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1870,
+   "title": "Hush and Wait",
+   "date": "2026-12-20",
+   "dur": 270
+  },
+  {
+   "n": 1869,
+   "title": "Hush and Wait",
+   "date": "2026-12-20",
+   "dur": 275
+  },
+  {
+   "n": 1868,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 209
+  },
+  {
+   "n": 1867,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 202
+  },
+  {
+   "n": 1866,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 303
+  },
+  {
+   "n": 1865,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 306
+  },
+  {
+   "n": 1858,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1857,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1856,
+   "title": "The Hen Who Counted Stars (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 138
+  },
+  {
+   "n": 1855,
+   "title": "The Hen Who Counted Stars (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1852,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 300
+  },
+  {
+   "n": 1851,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 304
+  },
+  {
+   "n": 1846,
+   "title": "The Night Shift Choir",
+   "date": "2026-12-20",
+   "dur": 152
+  },
+  {
+   "n": 1845,
+   "title": "The Night Shift Choir",
+   "date": "2026-12-20",
+   "dur": 162
+  },
+  {
+   "n": 1838,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1837,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 189
+  },
   {
    "n": 1834,
    "title": "Room at Her Table",

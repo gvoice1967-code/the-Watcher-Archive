@@ -1,0 +1,19 @@
+{
+ "n": 1851,
+ "title": "Room at Her Table (Strict Source)",
+ "date": "2026-12-20",
+ "dur": 304,
+ "audio": "https://xtools.questloops.com/api/suno/audio/55580f4a-c263-4122-895e-a45c3a082ed7",
+ "cover": "https://cdn2.suno.ai/image_large_55580f4a-c263-4122-895e-a45c3a082ed7.jpeg",
+ "suno": "https://suno.com/song/55580f4a-c263-4122-895e-a45c3a082ed7",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Room at Her Table (Strict Source)"
+ }
+}

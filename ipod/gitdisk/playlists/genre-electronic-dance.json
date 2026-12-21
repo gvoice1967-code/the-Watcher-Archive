@@ -4,10 +4,70 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-20T22:08:26.140741+00:00",
- "count": 118,
+ "updated": "2026-12-21T04:28:10.142017+00:00",
+ "count": 128,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1874,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 290
+  },
+  {
+   "n": 1873,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1860,
+   "title": "Grace Came Running",
+   "date": "2026-12-20",
+   "dur": 292
+  },
+  {
+   "n": 1859,
+   "title": "Grace Came Running",
+   "date": "2026-12-20",
+   "dur": 312
+  },
+  {
+   "n": 1858,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1857,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1840,
+   "title": "Deuce Takes the Harmony",
+   "date": "2026-12-20",
+   "dur": 161
+  },
+  {
+   "n": 1839,
+   "title": "Deuce Takes the Harmony",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1838,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1837,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 189
+  },
   {
    "n": 1832,
    "title": "Northern Lights Over Home",

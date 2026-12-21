@@ -1,0 +1,19 @@
+{
+ "n": 1864,
+ "title": "Cats Chickens and One Grey Rabbit",
+ "date": "2026-12-20",
+ "dur": 267,
+ "audio": "https://xtools.questloops.com/api/suno/audio/83e464dd-734d-4cee-be53-0a9e0ddd15d5",
+ "cover": "https://cdn2.suno.ai/image_large_83e464dd-734d-4cee-be53-0a9e0ddd15d5.jpeg",
+ "suno": "https://suno.com/song/83e464dd-734d-4cee-be53-0a9e0ddd15d5",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Cats Chickens and One Grey Rabbit"
+ }
+}

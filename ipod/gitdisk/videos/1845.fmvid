@@ -1,0 +1,19 @@
+{
+ "n": 1845,
+ "title": "The Night Shift Choir",
+ "date": "2026-12-20",
+ "dur": 162,
+ "audio": "https://xtools.questloops.com/api/suno/audio/e47208fd-3a13-4428-a8cc-caf2fbbac826",
+ "cover": "https://cdn2.suno.ai/image_large_e47208fd-3a13-4428-a8cc-caf2fbbac826.jpeg",
+ "suno": "https://suno.com/song/e47208fd-3a13-4428-a8cc-caf2fbbac826",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "The Night Shift Choir"
+ }
+}

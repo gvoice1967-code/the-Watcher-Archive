@@ -4,10 +4,34 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-20T22:08:26.140741+00:00",
- "count": 257,
+ "updated": "2026-12-21T04:28:10.142017+00:00",
+ "count": 261,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1872,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-20",
+   "dur": 188
+  },
+  {
+   "n": 1871,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-20",
+   "dur": 185
+  },
+  {
+   "n": 1866,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 303
+  },
+  {
+   "n": 1865,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 306
+  },
   {
    "n": 1816,
    "title": "Bring the Bell Vamp v6.1 Strict Source",

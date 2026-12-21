@@ -1,0 +1,19 @@
+{
+ "n": 1872,
+ "title": "One Side Ice One Side Fire",
+ "date": "2026-12-20",
+ "dur": 188,
+ "audio": "https://xtools.questloops.com/api/suno/audio/6c4aa9f1-fcf7-4976-ae2f-bb72145dba96",
+ "cover": "https://cdn2.suno.ai/image_large_6c4aa9f1-fcf7-4976-ae2f-bb72145dba96.jpeg",
+ "suno": "https://suno.com/song/6c4aa9f1-fcf7-4976-ae2f-bb72145dba96",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "One Side Ice One Side Fire"
+ }
+}

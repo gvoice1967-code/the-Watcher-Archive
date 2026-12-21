@@ -1,0 +1,19 @@
+{
+ "n": 1865,
+ "title": "Skipper Stitchin",
+ "date": "2026-12-20",
+ "dur": 306,
+ "audio": "https://xtools.questloops.com/api/suno/audio/93479641-0d3d-454f-bfa3-d4d1962418f4",
+ "cover": "https://cdn2.suno.ai/image_large_93479641-0d3d-454f-bfa3-d4d1962418f4.jpeg",
+ "suno": "https://suno.com/song/93479641-0d3d-454f-bfa3-d4d1962418f4",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Skipper Stitchin"
+ }
+}

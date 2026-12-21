@@ -4,10 +4,106 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-20T22:08:26.140741+00:00",
- "count": 222,
+ "updated": "2026-12-21T04:28:10.142017+00:00",
+ "count": 238,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1870,
+   "title": "Hush and Wait",
+   "date": "2026-12-20",
+   "dur": 270
+  },
+  {
+   "n": 1869,
+   "title": "Hush and Wait",
+   "date": "2026-12-20",
+   "dur": 275
+  },
+  {
+   "n": 1866,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 303
+  },
+  {
+   "n": 1865,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 306
+  },
+  {
+   "n": 1858,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1857,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1856,
+   "title": "The Hen Who Counted Stars (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 138
+  },
+  {
+   "n": 1855,
+   "title": "The Hen Who Counted Stars (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1854,
+   "title": "Orbit of Mercy (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1853,
+   "title": "Orbit of Mercy (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 230
+  },
+  {
+   "n": 1848,
+   "title": "When the Algorithm Sleeps",
+   "date": "2026-12-20",
+   "dur": 175
+  },
+  {
+   "n": 1847,
+   "title": "When the Algorithm Sleeps",
+   "date": "2026-12-20",
+   "dur": 196
+  },
+  {
+   "n": 1840,
+   "title": "Deuce Takes the Harmony",
+   "date": "2026-12-20",
+   "dur": 161
+  },
+  {
+   "n": 1839,
+   "title": "Deuce Takes the Harmony",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1838,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1837,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 189
+  },
   {
    "n": 1832,
    "title": "Northern Lights Over Home",

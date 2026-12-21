@@ -4,10 +4,46 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-20T22:08:26.140741+00:00",
- "count": 78,
+ "updated": "2026-12-21T04:28:10.142017+00:00",
+ "count": 84,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1874,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 290
+  },
+  {
+   "n": 1873,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1852,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 300
+  },
+  {
+   "n": 1851,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 304
+  },
+  {
+   "n": 1850,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 246
+  },
+  {
+   "n": 1849,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 207
+  },
   {
    "n": 1836,
    "title": "Mentor's Hand",

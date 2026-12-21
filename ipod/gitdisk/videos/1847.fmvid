@@ -1,0 +1,19 @@
+{
+ "n": 1847,
+ "title": "When the Algorithm Sleeps",
+ "date": "2026-12-20",
+ "dur": 196,
+ "audio": "https://xtools.questloops.com/api/suno/audio/6ea9a464-eea6-4012-8112-91facb79428d",
+ "cover": "https://cdn2.suno.ai/image_large_6ea9a464-eea6-4012-8112-91facb79428d.jpeg",
+ "suno": "https://suno.com/song/6ea9a464-eea6-4012-8112-91facb79428d",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "When the Algorithm Sleeps"
+ }
+}

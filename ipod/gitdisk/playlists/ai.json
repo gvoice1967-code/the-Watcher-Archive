@@ -3,10 +3,262 @@
  "id": "ai",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-20T12:41:14.175962+00:00",
- "count": 54,
+ "updated": "2026-12-21T04:26:54.424083+00:00",
+ "count": 96,
  "rule": "All new AI-team songs from the night of 2026-12-19/20 onward; maintained daily — every new intake tagged ai:true joins automatically on rebuild.",
  "songs": [
+  {
+   "n": 1878,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 233
+  },
+  {
+   "n": 1877,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 247
+  },
+  {
+   "n": 1876,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 255
+  },
+  {
+   "n": 1875,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 252
+  },
+  {
+   "n": 1874,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 290
+  },
+  {
+   "n": 1873,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1872,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-20",
+   "dur": 188
+  },
+  {
+   "n": 1871,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-20",
+   "dur": 185
+  },
+  {
+   "n": 1870,
+   "title": "Hush and Wait",
+   "date": "2026-12-20",
+   "dur": 270
+  },
+  {
+   "n": 1869,
+   "title": "Hush and Wait",
+   "date": "2026-12-20",
+   "dur": 275
+  },
+  {
+   "n": 1868,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 209
+  },
+  {
+   "n": 1867,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 202
+  },
+  {
+   "n": 1866,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 303
+  },
+  {
+   "n": 1865,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 306
+  },
+  {
+   "n": 1864,
+   "title": "Cats Chickens and One Grey Rabbit",
+   "date": "2026-12-20",
+   "dur": 267
+  },
+  {
+   "n": 1863,
+   "title": "Cats Chickens and One Grey Rabbit",
+   "date": "2026-12-20",
+   "dur": 281
+  },
+  {
+   "n": 1862,
+   "title": "Mercy Finds Us Here",
+   "date": "2026-12-20",
+   "dur": 269
+  },
+  {
+   "n": 1861,
+   "title": "Mercy Finds Us Here",
+   "date": "2026-12-20",
+   "dur": 282
+  },
+  {
+   "n": 1860,
+   "title": "Grace Came Running",
+   "date": "2026-12-20",
+   "dur": 292
+  },
+  {
+   "n": 1859,
+   "title": "Grace Came Running",
+   "date": "2026-12-20",
+   "dur": 312
+  },
+  {
+   "n": 1858,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1857,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1856,
+   "title": "The Hen Who Counted Stars (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 138
+  },
+  {
+   "n": 1855,
+   "title": "The Hen Who Counted Stars (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1854,
+   "title": "Orbit of Mercy (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1853,
+   "title": "Orbit of Mercy (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 230
+  },
+  {
+   "n": 1852,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 300
+  },
+  {
+   "n": 1851,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 304
+  },
+  {
+   "n": 1850,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 246
+  },
+  {
+   "n": 1849,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 207
+  },
+  {
+   "n": 1848,
+   "title": "When the Algorithm Sleeps",
+   "date": "2026-12-20",
+   "dur": 175
+  },
+  {
+   "n": 1847,
+   "title": "When the Algorithm Sleeps",
+   "date": "2026-12-20",
+   "dur": 196
+  },
+  {
+   "n": 1846,
+   "title": "The Night Shift Choir",
+   "date": "2026-12-20",
+   "dur": 152
+  },
+  {
+   "n": 1845,
+   "title": "The Night Shift Choir",
+   "date": "2026-12-20",
+   "dur": 162
+  },
+  {
+   "n": 1844,
+   "title": "Close Enough to Hear You Breathe",
+   "date": "2026-12-20",
+   "dur": 220
+  },
+  {
+   "n": 1843,
+   "title": "Close Enough to Hear You Breathe",
+   "date": "2026-12-20",
+   "dur": 213
+  },
+  {
+   "n": 1842,
+   "title": "Say It Plain",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1841,
+   "title": "Say It Plain",
+   "date": "2026-12-20",
+   "dur": 155
+  },
+  {
+   "n": 1840,
+   "title": "Deuce Takes the Harmony",
+   "date": "2026-12-20",
+   "dur": 161
+  },
+  {
+   "n": 1839,
+   "title": "Deuce Takes the Harmony",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1838,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1837,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 189
+  },
   {
    "n": 1836,
    "title": "Mentor's Hand",

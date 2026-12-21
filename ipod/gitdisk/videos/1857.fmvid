@@ -1,0 +1,19 @@
+{
+ "n": 1857,
+ "title": "Northern Lights Over Home (Strict Source)",
+ "date": "2026-12-20",
+ "dur": 198,
+ "audio": "https://xtools.questloops.com/api/suno/audio/29860fa0-1f5f-47fe-9dad-5d3c46d314a0",
+ "cover": "https://cdn2.suno.ai/image_large_29860fa0-1f5f-47fe-9dad-5d3c46d314a0.jpeg",
+ "suno": "https://suno.com/song/29860fa0-1f5f-47fe-9dad-5d3c46d314a0",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Northern Lights Over Home (Strict Source)"
+ }
+}

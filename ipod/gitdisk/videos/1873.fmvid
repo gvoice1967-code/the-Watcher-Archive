@@ -1,0 +1,19 @@
+{
+ "n": 1873,
+ "title": "Leon Brought Christmas Home",
+ "date": "2026-12-20",
+ "dur": 280,
+ "audio": "https://xtools.questloops.com/api/suno/audio/4c45a97f-2f53-4224-8e3e-582346cfe24b",
+ "cover": "https://cdn2.suno.ai/image_large_4c45a97f-2f53-4224-8e3e-582346cfe24b.jpeg",
+ "suno": "https://suno.com/song/4c45a97f-2f53-4224-8e3e-582346cfe24b",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Leon Brought Christmas Home"
+ }
+}

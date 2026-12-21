@@ -1,0 +1,19 @@
+{
+ "n": 1839,
+ "title": "Deuce Takes the Harmony",
+ "date": "2026-12-20",
+ "dur": 158,
+ "audio": "https://xtools.questloops.com/api/suno/audio/79f0a002-40cf-410b-96fe-9f3f20c554bf",
+ "cover": "https://cdn2.suno.ai/image_large_79f0a002-40cf-410b-96fe-9f3f20c554bf.jpeg",
+ "suno": "https://suno.com/song/79f0a002-40cf-410b-96fe-9f3f20c554bf",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Deuce Takes the Harmony"
+ }
+}
