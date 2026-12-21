@@ -1,0 +1,19 @@
+{
+ "n": 1924,
+ "title": "When the Room Gets Quiet (Strict Source)",
+ "date": "2026-12-21",
+ "dur": 257,
+ "audio": "https://xtools.questloops.com/api/suno/audio/4bac8738-4aaa-4891-9b42-96e935ab3e45",
+ "cover": "https://cdn1.suno.ai/image_large_4bac8738-4aaa-4891-9b42-96e935ab3e45.jpeg",
+ "suno": "https://suno.com/song/4bac8738-4aaa-4891-9b42-96e935ab3e45",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "When the Room Gets Quiet (Strict Source)"
+ }
+}

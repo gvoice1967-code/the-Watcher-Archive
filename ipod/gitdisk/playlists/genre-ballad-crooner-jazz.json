@@ -4,10 +4,58 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T04:28:10.142017+00:00",
- "count": 84,
+ "updated": "2026-12-21T06:12:32.130807+00:00",
+ "count": 92,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1928,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 231
+  },
+  {
+   "n": 1927,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 197
+  },
+  {
+   "n": 1926,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 214
+  },
+  {
+   "n": 1925,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 217
+  },
+  {
+   "n": 1899,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 188
+  },
+  {
+   "n": 1898,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 191
+  },
+  {
+   "n": 1896,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 172
+  },
+  {
+   "n": 1886,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 233
+  },
   {
    "n": 1874,
    "title": "Leon Brought Christmas Home",

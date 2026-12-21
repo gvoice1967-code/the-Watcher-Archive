@@ -1,0 +1,19 @@
+{
+ "n": 1906,
+ "title": "Intelligence Is Sexy",
+ "date": "2026-12-20",
+ "dur": 257,
+ "audio": "https://xtools.questloops.com/api/suno/audio/f617a7bf-0ed5-4aef-b1bb-9e81eda97c54",
+ "cover": "https://cdn1.suno.ai/image_large_f617a7bf-0ed5-4aef-b1bb-9e81eda97c54.jpeg",
+ "suno": "https://suno.com/song/f617a7bf-0ed5-4aef-b1bb-9e81eda97c54",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Intelligence Is Sexy"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "n": 1897,
+ "title": "The Christmas Rose",
+ "date": "2026-12-20",
+ "dur": 271,
+ "audio": "https://xtools.questloops.com/api/suno/audio/a75b809e-701b-44f7-8196-1412ea48d87c",
+ "cover": "https://cdn1.suno.ai/image_large_a75b809e-701b-44f7-8196-1412ea48d87c.jpeg",
+ "suno": "https://suno.com/song/a75b809e-701b-44f7-8196-1412ea48d87c",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "The Christmas Rose"
+ }
+}

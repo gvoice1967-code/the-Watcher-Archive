@@ -1,0 +1,19 @@
+{
+ "n": 1894,
+ "title": "Merry Christmas, Family Mine",
+ "date": "2026-12-20",
+ "dur": 175,
+ "audio": "https://xtools.questloops.com/api/suno/audio/2ba3bc2a-b067-4ed0-9d74-527b2c259e97",
+ "cover": "https://cdn1.suno.ai/image_large_2ba3bc2a-b067-4ed0-9d74-527b2c259e97.jpeg",
+ "suno": "https://suno.com/song/2ba3bc2a-b067-4ed0-9d74-527b2c259e97",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Merry Christmas, Family Mine"
+ }
+}

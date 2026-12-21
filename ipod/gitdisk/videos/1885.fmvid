@@ -1,0 +1,19 @@
+{
+ "n": 1885,
+ "title": "Turn the Spirit Back On",
+ "date": "2026-12-20",
+ "dur": 201,
+ "audio": "https://xtools.questloops.com/api/suno/audio/cc7e8e97-d100-4901-99a7-adf6bb9a1c5c",
+ "cover": "https://cdn1.suno.ai/image_large_cc7e8e97-d100-4901-99a7-adf6bb9a1c5c.jpeg",
+ "suno": "https://suno.com/song/cc7e8e97-d100-4901-99a7-adf6bb9a1c5c",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Turn the Spirit Back On"
+ }
+}

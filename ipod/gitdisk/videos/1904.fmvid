@@ -1,0 +1,19 @@
+{
+ "n": 1904,
+ "title": "Warm and Tender",
+ "date": "2026-12-20",
+ "dur": 84,
+ "audio": "https://xtools.questloops.com/api/suno/audio/2ffa3d6f-b42a-49e8-b098-beafb6441b40",
+ "cover": "https://cdn1.suno.ai/image_large_2ffa3d6f-b42a-49e8-b098-beafb6441b40.jpeg",
+ "suno": "https://suno.com/song/2ffa3d6f-b42a-49e8-b098-beafb6441b40",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Warm and Tender"
+ }
+}

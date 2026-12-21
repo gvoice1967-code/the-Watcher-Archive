@@ -1,0 +1,19 @@
+{
+ "n": 1920,
+ "title": "Orbit of Mercy (Strict Source Redo)",
+ "date": "2026-12-20",
+ "dur": 227,
+ "audio": "https://xtools.questloops.com/api/suno/audio/e783641a-db85-4380-9af4-29a67c6bd8c2",
+ "cover": "https://cdn2.suno.ai/image_large_e783641a-db85-4380-9af4-29a67c6bd8c2.jpeg",
+ "suno": "https://suno.com/song/e783641a-db85-4380-9af4-29a67c6bd8c2",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Orbit of Mercy (Strict Source Redo)"
+ }
+}

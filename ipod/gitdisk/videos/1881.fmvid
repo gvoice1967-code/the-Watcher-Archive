@@ -1,0 +1,19 @@
+{
+ "n": 1881,
+ "title": "2025-08-24_01:31:52",
+ "date": "2026-12-20",
+ "dur": 17,
+ "audio": "https://xtools.questloops.com/api/suno/audio/c3f777ba-7217-4528-9a89-e01028b8a67f",
+ "cover": "https://cdn1.suno.ai/image_large_c3f777ba-7217-4528-9a89-e01028b8a67f.jpeg",
+ "suno": "https://suno.com/song/c3f777ba-7217-4528-9a89-e01028b8a67f",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "2025-08-24_01:31:52"
+ }
+}

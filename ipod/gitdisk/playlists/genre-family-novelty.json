@@ -4,10 +4,244 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T04:28:10.142017+00:00",
- "count": 162,
+ "updated": "2026-12-21T06:12:32.130807+00:00",
+ "count": 201,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1928,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 231
+  },
+  {
+   "n": 1927,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 197
+  },
+  {
+   "n": 1926,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 214
+  },
+  {
+   "n": 1925,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 217
+  },
+  {
+   "n": 1914,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 220
+  },
+  {
+   "n": 1913,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 203
+  },
+  {
+   "n": 1912,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 215
+  },
+  {
+   "n": 1911,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 222
+  },
+  {
+   "n": 1910,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 222
+  },
+  {
+   "n": 1909,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 210
+  },
+  {
+   "n": 1908,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 227
+  },
+  {
+   "n": 1907,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 211
+  },
+  {
+   "n": 1906,
+   "title": "Intelligence Is Sexy",
+   "date": "2026-12-20",
+   "dur": 257
+  },
+  {
+   "n": 1905,
+   "title": "Intelligence Is Sexy",
+   "date": "2026-12-20",
+   "dur": 256
+  },
+  {
+   "n": 1904,
+   "title": "Warm and Tender",
+   "date": "2026-12-20",
+   "dur": 84
+  },
+  {
+   "n": 1903,
+   "title": "Warm and Tender",
+   "date": "2026-12-20",
+   "dur": 94
+  },
+  {
+   "n": 1902,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 257
+  },
+  {
+   "n": 1901,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 250
+  },
+  {
+   "n": 1899,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 188
+  },
+  {
+   "n": 1898,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 191
+  },
+  {
+   "n": 1897,
+   "title": "The Christmas Rose",
+   "date": "2026-12-20",
+   "dur": 271
+  },
+  {
+   "n": 1896,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 172
+  },
+  {
+   "n": 1895,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 171
+  },
+  {
+   "n": 1894,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 175
+  },
+  {
+   "n": 1893,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 168
+  },
+  {
+   "n": 1892,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 161
+  },
+  {
+   "n": 1891,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 135
+  },
+  {
+   "n": 1890,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 148
+  },
+  {
+   "n": 1889,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 150
+  },
+  {
+   "n": 1888,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 118
+  },
+  {
+   "n": 1887,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1886,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 233
+  },
+  {
+   "n": 1885,
+   "title": "Turn the Spirit Back On",
+   "date": "2026-12-20",
+   "dur": 201
+  },
+  {
+   "n": 1884,
+   "title": "Turn the Spirit Back On",
+   "date": "2026-12-20",
+   "dur": 214
+  },
+  {
+   "n": 1883,
+   "title": "Turn the Spirit Back On",
+   "date": "2026-12-20",
+   "dur": 216
+  },
+  {
+   "n": 1882,
+   "title": "Turn the Spirit Back On",
+   "date": "2026-12-20",
+   "dur": 235
+  },
+  {
+   "n": 1881,
+   "title": "2025-08-24_01:31:52",
+   "date": "2026-12-20",
+   "dur": 17
+  },
+  {
+   "n": 1880,
+   "title": "catofficesun-every-farm-animal-439933",
+   "date": "2026-12-20",
+   "dur": 120
+  },
+  {
+   "n": 1879,
+   "title": "yayzoojoi",
+   "date": "2026-12-20",
+   "dur": 174
+  },
   {
    "n": 1878,
    "title": "Intelligence Is Sexy 🥰",

@@ -1,0 +1,19 @@
+{
+ "n": 1880,
+ "title": "catofficesun-every-farm-animal-439933",
+ "date": "2026-12-20",
+ "dur": 120,
+ "audio": "https://xtools.questloops.com/api/suno/audio/4a6fed65-e0e6-4a5b-b3e2-21844b0824e5",
+ "cover": "https://cdn1.suno.ai/image_large_4a6fed65-e0e6-4a5b-b3e2-21844b0824e5.jpeg",
+ "suno": "https://suno.com/song/4a6fed65-e0e6-4a5b-b3e2-21844b0824e5",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "catofficesun-every-farm-animal-439933"
+ }
+}

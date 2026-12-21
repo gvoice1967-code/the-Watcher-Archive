@@ -1,0 +1,19 @@
+{
+ "n": 1908,
+ "title": "Rise and Rejoice",
+ "date": "2026-12-20",
+ "dur": 227,
+ "audio": "https://xtools.questloops.com/api/suno/audio/fcdf4888-e215-449e-93af-24206710e2ad",
+ "cover": "https://cdn1.suno.ai/image_large_fcdf4888-e215-449e-93af-24206710e2ad.jpeg",
+ "suno": "https://suno.com/song/fcdf4888-e215-449e-93af-24206710e2ad",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Rise and Rejoice"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "n": 1879,
+ "title": "yayzoojoi",
+ "date": "2026-12-20",
+ "dur": 174,
+ "audio": "https://xtools.questloops.com/api/suno/audio/27534e8f-a9c5-4497-ad32-7f2429a03a78",
+ "cover": "https://cdn1.suno.ai/image_large_27534e8f-a9c5-4497-ad32-7f2429a03a78.jpeg",
+ "suno": "https://suno.com/song/27534e8f-a9c5-4497-ad32-7f2429a03a78",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "yayzoojoi"
+ }
+}
