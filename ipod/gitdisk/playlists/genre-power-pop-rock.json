@@ -4,10 +4,22 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T06:12:32.130807+00:00",
- "count": 290,
+ "updated": "2026-12-21T14:48:23.042165+00:00",
+ "count": 292,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1930,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 232
+  },
+  {
+   "n": 1929,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 206
+  },
   {
    "n": 1928,
    "title": "Merry Christmas, Family Mine",

@@ -3,10 +3,22 @@
  "id": "ai",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-21T06:12:32.130807+00:00",
- "count": 146,
+ "updated": "2026-12-21T14:48:23.042165+00:00",
+ "count": 148,
  "rule": "All new AI-team songs from the night of 2026-12-19/20 onward; maintained daily — every new intake tagged ai:true joins automatically on rebuild.",
  "songs": [
+  {
+   "n": 1930,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 232
+  },
+  {
+   "n": 1929,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 206
+  },
   {
    "n": 1928,
    "title": "Merry Christmas, Family Mine",

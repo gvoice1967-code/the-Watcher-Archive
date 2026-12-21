@@ -3,9 +3,21 @@
  "id": "newest-10",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-21T06:12:32.130807+00:00",
+ "updated": "2026-12-21T14:48:23.042165+00:00",
  "count": 10,
  "songs": [
+  {
+   "n": 1930,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 232
+  },
+  {
+   "n": 1929,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 206
+  },
   {
    "n": 1928,
    "title": "Merry Christmas, Family Mine",
@@ -53,18 +65,6 @@
    "title": "Orbit of Mercy",
    "date": "2026-12-20",
    "dur": 252
-  },
-  {
-   "n": 1920,
-   "title": "Orbit of Mercy (Strict Source Redo)",
-   "date": "2026-12-20",
-   "dur": 227
-  },
-  {
-   "n": 1919,
-   "title": "Orbit of Mercy (Strict Source Redo)",
-   "date": "2026-12-20",
-   "dur": 228
   }
  ]
 }
