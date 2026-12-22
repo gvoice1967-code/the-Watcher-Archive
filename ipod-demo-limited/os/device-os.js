@@ -17,7 +17,8 @@ function identityLabel(){return identity==='supporter'?'Supporter unlocked':
    rc38 start at menu (Ralph 2026-12-21): iPods should start at menu. Startup always
    lands on Menu (fresh or restored); the saved screen no longer reopens. Saved
    queue/track/time still restore paused underneath, Now Playing is the first
-   menu row and the MENU button toggles Menu/Now Playing. */
+   menu row; MENU short press goes back to the previous display and
+   a long press always takes you to the main menu (2026-12-22). */
 let saveT=0,restored=false;
 function saveState(force){try{if(!queue.length)return;const now=Date.now();if(!force&&now-saveT<5000)return;saveT=now;
  const d=(typeof deck==='function')?deck():null;
@@ -877,7 +878,7 @@ function rows(items,plain=false,WIN=11){listItems=items;
  if(items.length>WIN)start=Math.max(0,Math.min(sel-Math.floor(WIN/2),items.length-WIN));
  return items.slice(start,start+WIN).map((it,j)=>{const i=start+j;return `
  <div class="row ${i===sel?'sel':''}" data-i="${i}"><span>${esc(it.label)}</span>${plain?'<span class="chev">›</span>':`<small>${esc(it.sub||'')}</small>`}</div>`}).join('')}
-function bindRows(fn){document.querySelectorAll('.row').forEach(r=>r.onclick=()=>{if(listDragMoved)return;sel=+r.dataset.i;fn(listItems[sel])});
+function bindRows(fn){document.querySelectorAll('.row').forEach(r=>r.onclick=()=>{if(listDragMoved)return;sel=+r.dataset.i;if(navShown&&navShown.screen===screen)navShown.sel=sel;fn(listItems[sel])});
  const lw=document.querySelector('.listWin');
  if(lw&&DESKTOP()){const selRow=lw.querySelector('.row.sel');
   if(selRow)selRow.scrollIntoView({block:'nearest'});
@@ -890,6 +891,35 @@ function bindRows(fn){document.querySelectorAll('.row').forEach(r=>r.onclick=()=
   const endDrag=()=>{dragY=null;setTimeout(()=>listDragMoved=false,60)};
   lw.addEventListener('pointerup',endDrag);lw.addEventListener('pointercancel',endDrag)}}
 const LIST_SCREENS=['menu','all','newest10','ai','xmas','notxmas','videos','playlists','genres','moods','defaultPlaylist','playlist','plAdd','plEdit','plPick'];
+/* rc38 MENU back/long-press (Ralph 2026-12-22): once started, a short
+   MENU press goes back to the previous display; a long press always
+   takes you to the main menu. Boot still starts at Menu. History is
+   tracked in render(): every screen change pushes the display being
+   left (with its selection and playlist context), back-navigation
+   itself pushes nothing, and a long press clears the stack. */
+let navStack=[],navShown=null,navSuppress=false;
+function navSnap(){return{screen:screen,sel:sel,curPlId:curPlId,
+ curDefaultId:curDefaultId,curDefaultCat:curDefaultCat,
+ plPickSong:plPickSong,plNameMode:plNameMode,plFilter:plFilter}}
+function navTrack(){if(navShown===null){navShown=navSnap();return}
+ if(screen===navShown.screen){navSuppress=false;navShown=navSnap();return}
+ if(!navSuppress){navStack.push(navShown);
+  if(navStack.length>50)navStack.shift()}
+ navSuppress=false;navShown=navSnap()}
+function navGo(snap){navSuppress=true;screen=snap.screen;sel=snap.sel||0;
+ curPlId=snap.curPlId;curDefaultId=snap.curDefaultId;
+ curDefaultCat=snap.curDefaultCat||'genre';plPickSong=snap.plPickSong;
+ plNameMode=snap.plNameMode||'create';plFilter=snap.plFilter||'';render()}
+function menuBack(){ /* short press: previous display */
+ while(navStack.length){const prev=navStack.pop();
+  if(prev.screen===screen)continue;
+  if(['playlist','plAdd','plEdit'].includes(prev.screen)&&!plById(prev.curPlId))continue;
+  if(prev.screen==='plName'&&prev.plNameMode==='rename'&&!plById(prev.curPlId))continue;
+  navGo(prev);tip(screen==='menu'?'Menu':screen==='now'?'Now Playing':'Back');return}
+ if(screen==='menu'){screen='now';sel=0;render();tip('Now Playing')}
+ else{screen='menu';sel=0;render();tip('Menu')}}
+function menuMain(){ /* long press: always main menu */
+ navStack=[];navSuppress=true;screen='menu';sel=0;render();tip('Menu')}
 let renderQueued=false;
 function scheduleRender(){if(renderQueued)return;renderQueued=true;
  requestAnimationFrame(()=>{renderQueued=false;render()})} /* rc36: coalesce wheel-step renders to one per frame */
@@ -897,7 +927,7 @@ function render(){const v=$('#view');if(!v)return;
  /* No LCD scrolling anywhere: non-list screens fit the display exactly
     (content sized to the LCD); list screens scroll via the wheel-driven
     selection window in rows(). */
- v.className=screen==='now'?'nowView':'';renderInner()}
+ navTrack();v.className=screen==='now'?'nowView':'';renderInner()}
 function renderInner(){const v=$('#view');if(!v)return;
  if(screen==='now'){const s=queue[qi]||songs[0]||{title:'No songs'};
   const showVid=true; /* rc24 (Ralph): video is the Now Playing display itself, both twins; no Video/Music option. Public locked limits unchanged (demos only until unlock; canvas renders from cover art, gitdisk video recipes stay admin). */
@@ -1287,7 +1317,21 @@ function drawViz(){const c=$('#viz');if(!c)return;const x=c.getContext('2d');let
   if(document.hidden||now-last<33)return;last=now; /* rc36 ~30fps */
   drawVizStyle(x,c.width,c.height,vizVals(64),Date.now()/1000)})()}
 /* wheel */
-$('#wMenu').onclick=()=>{screen=screen==='menu'?'now':'menu';sel=0;render();tip(screen==='menu'?'Menu':'Now Playing')};
+(()=>{const b=$('#wMenu');let timer=null,longDone=false,downAt=0,handled=false;
+ b.title='Back (long press: main menu)';
+ b.setAttribute('aria-label','Menu: short press back, long press main menu');
+ const cancel=()=>{if(timer){clearTimeout(timer);timer=null}};
+ b.addEventListener('pointerdown',()=>{longDone=false;handled=false;
+  downAt=Date.now();cancel();
+  timer=setTimeout(()=>{timer=null;if(wheelMoved)return;
+   longDone=true;handled=true;menuMain()},550)});
+ b.addEventListener('pointerup',()=>{cancel();
+  if(longDone||wheelMoved)return;
+  if(Date.now()-downAt<550){handled=true;menuBack()}});
+ b.addEventListener('pointercancel',cancel);
+ b.addEventListener('pointerleave',cancel);
+ b.onclick=e=>{if(handled){handled=false;e.preventDefault();return}
+  menuBack()}})();
 $('#wPrev').onclick=prevTrack;
 $('#wNext').onclick=()=>next(false,screen!=='now');
 $('#wPlay').onclick=toggle;
