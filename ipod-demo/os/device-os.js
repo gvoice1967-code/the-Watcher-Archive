@@ -13,7 +13,11 @@ const store={get(k,d){try{for(const e of [CFG.edition,'public']){const v=localSt
 let identity=CFG.demoUnlocked?'demo-unlocked':'locked'; /* demo clone: no identity gate, all songs */
 function identityLabel(){return identity==='supporter'?'Supporter unlocked':
  identity==='demo-unlocked'?'Demo — all songs unlocked':'Locked — demos only'}
-/* rc37 save state: queue/track/time/screen/history survive pause, app quit, reload. No autoplay on restore. */
+/* rc37 save state: queue/track/time/history survive pause, app quit, reload. No autoplay on restore.
+   rc38 start at menu (Ralph 2026-12-21): iPods should start at menu. Startup always
+   lands on Menu (fresh or restored); the saved screen no longer reopens. Saved
+   queue/track/time still restore paused underneath, Now Playing is the first
+   menu row and the MENU button toggles Menu/Now Playing. */
 let saveT=0,restored=false;
 function saveState(force){try{if(!queue.length)return;const now=Date.now();if(!force&&now-saveT<5000)return;saveT=now;
  const d=(typeof deck==='function')?deck():null;
@@ -25,7 +29,7 @@ function restoreState(){if(restored||!songs.length)return false;const st=store.g
  if(!q.length)return false;queue=q;qi=Math.max(0,Math.min(q.length-1,st.qi|0));
  if(typeof st.shuffle==='boolean')shuffle=st.shuffle;if(st.loop)loop=st.loop;
  if(Array.isArray(st.hist)&&typeof hist!=='undefined')hist=st.hist.filter(x=>x>=0&&x<q.length);
- curPlId=st.curPlId||null;if(typeof st.activePl==='string'&&st.activePl)activePl=st.activePl;screen=['now','menu','all','xmas','notxmas','newest10','playlists','genres','moods','settings','about'].includes(st.screen)?st.screen:'now';
+ curPlId=st.curPlId||null;if(typeof st.activePl==='string'&&st.activePl)activePl=st.activePl;screen='menu';sel=0; /* start at menu: saved screen ignored on startup */
  restored=true;const s=queue[qi];
  /* preload paused at saved time, never autoplay */
  (async()=>{try{const url=s.demo?await demoUrl(s):s.url;if(!url||playing||wantPlay)return;
@@ -37,7 +41,7 @@ window.addEventListener('beforeunload',()=>saveState(true));
 document.addEventListener('freeze',()=>saveState(true));
 let listDragMoved=false;
 let songs=[],queue=[],qi=0,playing=false,shuffle=store.get('shuffle',false),loop=store.get('loop','off'),
- screen='now',sel=0,listItems=[],unlocked=(identity!=='locked'),eqOn=store.get('eq',true),vizOn=store.get('viz',true),
+ screen='menu',sel=0,listItems=[],unlocked=(identity!=='locked'),eqOn=store.get('eq',true),vizOn=store.get('viz',true),
  bgAudio=store.get('bg',true),tooltips=store.get('tips',true),pulseGlow=store.get('pulseGlow',true),loadTimer=null,retries=0,wantPlay=false,
  playlists=null,vizStyle=store.get('vizStyle',0),unlockDraft=null,
  curPlId=null,plNameMode='create',plPickSong=null,plFilter='',playlistManifest=null,curDefaultId=null,curDefaultCat='genre',
@@ -204,7 +208,7 @@ input[type=range]{accent-color:#d92323}
 .tgls button.on{background:linear-gradient(#c81e1e,#8f1414);color:#fff;border-color:rgba(255,107,107,.45);box-shadow:0 0 14px rgba(255,45,45,.35)}
 /* Liked boot display restored (Ralph 2026-12-17): prominent animated TV
    static over the dark LCD, FLOGGING MARS logo, swaying Remy and the verse
-   over it; the static thins/clears before the boot screen fades to Now Playing. */
+   over it; the static thins/clears before the boot screen fades to the Menu. */
 /* Boot fits the LCD at any height (Ralph 2026-12-17: same size/placement
    issue as buttons): flex column, logo/Remy shrink (object-fit contain,
    min-height 0) before verse/meta/hint ever cut off; nothing scrolls. */
