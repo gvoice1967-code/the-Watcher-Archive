@@ -4,10 +4,22 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T00:38:18.775895+00:00",
- "count": 276,
+ "updated": "2026-12-22T14:04:33.081906+00:00",
+ "count": 278,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1960,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 324
+  },
+  {
+   "n": 1959,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 280
+  },
   {
    "n": 1942,
    "title": "Bless Your Soul",

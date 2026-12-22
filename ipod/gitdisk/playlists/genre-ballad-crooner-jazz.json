@@ -4,10 +4,16 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T06:12:32.130807+00:00",
- "count": 92,
+ "updated": "2026-12-22T14:04:33.081906+00:00",
+ "count": 93,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1957,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 300
+  },
   {
    "n": 1928,
    "title": "Merry Christmas, Family Mine",
@@ -526,13 +532,13 @@
   },
   {
    "n": 910,
-   "title": "Харанхуйн Хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 302
   },
   {
    "n": 909,
-   "title": "Харанхуйн Хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 260
   },
