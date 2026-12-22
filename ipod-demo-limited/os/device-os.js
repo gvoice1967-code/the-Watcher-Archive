@@ -408,27 +408,46 @@ var SYSTEM=EDITION==='studio'?'studio':EDITION==='album'?'album':'ipod';
 var KEY='house-counts-'+EDITION;
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
 function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
-var state=load(); state.loved=state.loved||{}; state.sick=state.sick||{}; state.silence=state.silence||{};
+var state=load(); state.loved=state.loved||{}; state.sick=state.sick||{};
+/* Love/Nope Cloudflare sync (Ralph 2026-12-22): remember which local
+   reactions Cloudflare already has, so a press sends exactly the
+   change and older local-only presses reconcile once, never twice.
+   Devices that had already counted in are assumed synced. */
+if(!state.syncedLoved)state.syncedLoved=state.consent==='in'?Object.assign({},state.loved):{};
+if(!state.syncedSick)state.syncedSick=state.consent==='in'?Object.assign({},state.sick):{}; state.silence=state.silence||{};
 state.localPlays=state.localPlays||{}; state.outbox=state.outbox||[];
 var dnt=navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true;
 function consented(){return state.consent==='in'&&!dnt&&!!ENDPOINT}
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,12)}
+var REACTIONS={love_add:1,love_remove:1,sick_add:1,sick_remove:1};
+var lastReaction='local';
 function queue(type,song,extra){
-  if(!consented())return;
+  /* Explicit Love/Nope press updates Cloudflare either way, on or
+     off, even when play counting is device-only; DNT/GPC still blocks. */
+  var reaction=!!REACTIONS[type];
+  if(dnt||!ENDPOINT||(!reaction&&!consented())){if(reaction)lastReaction=dnt?'privacy':'local';return false}
   var ev={id:uid(),type:type}; if(song)ev.song=song;
   if(extra)for(var k in extra)ev[k]=extra[k];
   state.outbox.push(ev); if(state.outbox.length>200)state.outbox=state.outbox.slice(-200);
-  save(state); flush();
+  save(state); if(reaction)lastReaction=navigator.onLine===false?'queued':'sent';
+  flush(); return true;
 }
 var flushing=false;
 function flush(){
-  if(flushing||!consented()||!state.outbox.length||navigator.onLine===false)return;
-  flushing=true; var batch=state.outbox.slice(0,20),sentOk=false;
+  if(flushing||dnt||!ENDPOINT||!state.outbox.length||navigator.onLine===false)return;
+  var batch=consented()?state.outbox.slice(0,20)
+    :state.outbox.filter(function(e){return REACTIONS[e.type]}).slice(0,20);
+  if(!batch.length)return;
+  flushing=true; var sentOk=false;
   fetch(ENDPOINT+'/api/events',{method:'POST',headers:{'Content-Type':'application/json'},
     body:JSON.stringify({edition:EDITION,system:SYSTEM,events:batch}),keepalive:true})
-  .then(function(r){if(r.ok){sentOk=true;state.outbox=state.outbox.slice(batch.length);save(state);}})
+  .then(function(r){if(r.ok){sentOk=true;
+    var sent={};batch.forEach(function(e){sent[e.id]=1});
+    state.outbox=state.outbox.filter(function(e){return !sent[e.id]});save(state);}})
   .catch(function(){/* stays in outbox; playback untouched */})
-  .finally(function(){flushing=false; if(state.outbox.length)setTimeout(flush,sentOk?50:3000);});
+  .finally(function(){flushing=false;
+    if(state.outbox.some(function(e){return consented()||REACTIONS[e.type]}))
+      setTimeout(flush,sentOk?50:3000);});
 }
 window.addEventListener('online',flush);
 document.addEventListener('visibilitychange',function(){if(document.hidden)flush();});
@@ -448,15 +467,33 @@ function heard(sec){if(!cur)return;sec=sec||0;
     window.dispatchEvent(new CustomEvent('house-play-counted',{detail:{song:cur.song}}))}catch(e){}
     queue('qualified_play',cur.song);}
   if(!cur.completed&&cur.dur&&cur.heard>=cur.dur*0.9){cur.completed=true;queue('song_completed',cur.song);}}
+function reactionSync(){
+  /* Send every local love/nope Cloudflare does not have yet, and
+     every removal it still counts; synced maps make this once-only. */
+  [['loved','syncedLoved','love_add','love_remove'],
+   ['sick','syncedSick','sick_add','sick_remove']].forEach(function(cfg){
+    var map=state[cfg[0]],synced=state[cfg[1]],songs={};
+    Object.keys(map).forEach(function(s){songs[s]=1});
+    Object.keys(synced).forEach(function(s){songs[s]=1});
+    Object.keys(songs).forEach(function(s){
+      var want=!!map[s],have=!!synced[s]; if(want===have)return;
+      if(queue(want?cfg[2]:cfg[3],Number(s))){
+        if(want)synced[s]=1;else delete synced[s];}});
+  });
+  save(state);
+}
 function toggle(mapName,typeOn,typeOff,song){
   var map=state[mapName]; var on=!map[song];
   if(on)map[song]=1;else delete map[song]; save(state);
-  queue(on?typeOn:typeOff,song); return on;
+  reactionSync(); return on;
 }
 window.HouseCounts={
-  setConsent:function(v){state.consent=v==='in'?'in':'device';if(v!=='in')state.outbox=[];save(state);flush();},
+  setConsent:function(v){state.consent=v==='in'?'in':'device';
+    if(v!=='in')state.outbox=state.outbox.filter(function(e){return REACTIONS[e.type]});
+    save(state);flush();},
+  reactionStatus:function(){return lastReaction},
   consent:function(){return dnt?'device-only (browser privacy signal)':(state.consent||'not asked')},
-  notice:'Plays and loves update anonymous totals. City/state only in aggregate, no account, no GPS, no listening profile. We ain\'t Flock.',
+  notice:'Pressing Love or Nope updates the anonymous house total on Cloudflare either way, on or off. Play counting is your choice below. City/state only in aggregate, no account, no GPS, no listening profile. We ain\'t Flock.',
   start:start,heard:heard,
   love:function(song){return toggle('loved','love_add','love_remove',song)},
   sick:function(song){return toggle('sick','sick_add','sick_remove',song)},
@@ -467,7 +504,7 @@ window.HouseCounts={
   markSilence:function(song,atSec){var fresh=!state.sick[song];
     state.sick[song]=1;
     state.silence[song]={at:Math.round(atSec||0),when:Date.now()};
-    save(state); if(fresh)queue('sick_add',song);
+    save(state); if(fresh&&queue('sick_add',song)){state.syncedSick[song]=1;save(state)}
     queue('song_skipped',song); return fresh},
   silenceMarks:function(){return state.silence},
   myLoved:function(){return Object.keys(state.loved).map(Number)},
@@ -489,7 +526,10 @@ window.HouseCounts={
     var here=c.local+' here';
     if(c.plays==null)return c.local+(c.local===1?' play':' plays')+' here';
     return c.plays+(c.plays===1?' play':' plays')+(c.local?' \u00b7 '+here:'')},
-  bumpCount:function(song,kind,delta){if(state.consent!=='in'||!this._counts)return;
+  bumpCount:function(song,kind,delta){
+    if((kind==='plays'&&state.consent!=='in')||!this._counts)return;
+    this._countsAt=Date.now(); /* hold summary refresh so it cannot
+      overwrite the just-pressed love/nope before Cloudflare lands */
     var m=this._counts[kind];if(!m)return;m[song]=Math.max(0,(m[song]||0)+delta)},
   refreshCounts:function(done){var self=this;
     if(!ENDPOINT||Date.now()-this._countsAt<60000)return;
@@ -1003,7 +1043,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   const showVid=true; /* rc24 (Ralph): video is the Now Playing display itself, both twins; no Video/Music option. Public locked limits unchanged (demos only until unlock; canvas renders from cover art, gitdisk video recipes stay admin). */
   const hc=HouseCounts.countsFor(s.n);
   v.innerHTML=`<div class="nowWrap"><div class="artWrap">${showVid?'<canvas id="vid" width="640" height="360"></canvas>':(s.cover?`<img id="cover" src="${s.cover}" alt="">`:'<div id="coverPh">FLOGGING<br>MARS</div>')}</div><div id="plBar" title="Active playlist">\u266A ${esc(activePl)} <span class="plPos">${qi+1} of ${queue.length}</span></div><div id="title">${esc(s.title)}</div>
-  <div class="fmReact left"><button id="bLove" aria-label="Love this song" class="${HouseCounts.isLoved(s.n)?'on':''}">${HouseCounts.isLoved(s.n)?'\u2764 Loved':'\u2764 Love'} ${hc.loves}</button></div><div class="fmReact right"><button id="bSick" aria-label="Report a problem with this song" class="${HouseCounts.isSick(s.n)?'sickOn':''}">\u{1F922} ${hc.sick}</button></div><div id="sub">${esc(s.date||'')} ${s.demo?'· Demo · ':''}<span id="playCount" title="Qualified plays: community total when known, plus plays on this iPod">\u25b6 ${HouseCounts.playLabel(s.n)}</span> · Vol ${Math.round(vol*100)}%</div>
+  <div class="fmReact left"><button id="bLove" aria-label="Love this song" class="${HouseCounts.isLoved(s.n)?'on':''}">${HouseCounts.isLoved(s.n)?'\u2764 Loved':'\u2764 Love'} ${hc.loves}</button></div><div class="fmReact right"><button id="bSick" aria-label="Nope, report a problem with this song" class="${HouseCounts.isSick(s.n)?'sickOn':''}">\u{1F922} Nope ${hc.sick}</button></div><div id="sub">${esc(s.date||'')} ${s.demo?'· Demo · ':''}<span id="playCount" title="Qualified plays: community total when known, plus plays on this iPod">\u25b6 ${HouseCounts.playLabel(s.n)}</span> · Vol ${Math.round(vol*100)}%</div>
   ${vizOn?'<canvas id="viz" width="640" height="144" title="Tap to change visualizer style"></canvas>':''}
   <div id="prog"><div id="fill" style="width:${au.duration?Math.min(100,au.currentTime/au.duration*100):0}%"></div></div><div id="times"><span id="tcur">${fmt(au.currentTime||0)}</span><span id="trem">-${fmt(Math.max(0,(au.duration||s.dur||0)-(au.currentTime||0)))}</span></div>
   <div class="tgls"><button id="bSh" class="${shuffle?'on':''}">Shuffle</button>
@@ -1014,8 +1054,8 @@ function renderInner(){const v=$('#view');if(!v)return;
   $('#bSh').onclick=()=>{shuffle=!shuffle;store.set('shuffle',shuffle);tip('Shuffle '+(shuffle?'on':'off'));render()};
   $('#bLoop').onclick=()=>{loop=loop==='off'?'song':loop==='song'?'playlist':'off';store.set('loop',loop);tip('Loop '+loop);render()};
   $('#bPlay').onclick=toggle;
-   const bl=$('#bLove');if(bl)bl.onclick=()=>{const on=HouseCounts.love(s.n);HouseCounts.bumpCount(s.n,'loves',on?1:-1);tip(on?'Loved \u2764':'Love removed');render()};
-   const bk=$('#bSick');if(bk)bk.onclick=()=>{const on=HouseCounts.sick(s.n);HouseCounts.bumpCount(s.n,'sick',on?1:-1);tip(on?'Flagged for Ralph to check \u{1F922}':'Flag removed');render()};
+   const bl=$('#bLove');if(bl)bl.onclick=()=>{const on=HouseCounts.love(s.n);HouseCounts.bumpCount(s.n,'loves',on?1:-1);const st=HouseCounts.reactionStatus();tip((on?'Loved \u2764':'Love removed')+(st==='sent'?' \u2014 house total updated':st==='queued'?' \u2014 queued to update':' \u2014 this device only'));render()};
+   const bk=$('#bSick');if(bk)bk.onclick=()=>{const on=HouseCounts.sick(s.n);HouseCounts.bumpCount(s.n,'sick',on?1:-1);const st=HouseCounts.reactionStatus();tip((on?'Nope flagged for Ralph \u{1F922}':'Nope removed')+(st==='sent'?' \u2014 house total updated':st==='queued'?' \u2014 queued to update':' \u2014 this device only'));render()};
   const cycleViz=()=>{vizStyle=(vizStyle+1)%4;store.set('vizStyle',vizStyle);tip('Visualizer: '+VIZ_STYLES[vizStyle]);render()};
   const bvs=$('#bVizStyle');if(bvs)bvs.onclick=cycleViz;
   const vz=$('#viz');if(vz)vz.onclick=cycleViz;
@@ -1258,7 +1298,7 @@ function renderInner(){const v=$('#view');if(!v)return;
    if(el)el.textContent='Source: '+SRC.name+' ('+SRC.role+') · GitHub primary, house mirror';
    tip('Source: '+SRC.name);load()};
   $('#bCountIn').onclick=()=>{HouseCounts.setConsent('in');tip('Counting on \u2014 thank you');render()};
-   $('#bCountDevice').onclick=()=>{HouseCounts.setConsent('device');tip('Device only \u2014 nothing sent');render()};
+   $('#bCountDevice').onclick=()=>{HouseCounts.setConsent('device');tip('Device only \u2014 plays stay here, Love/Nope still updates');render()};
    $('#bSupport').onclick=()=>window.open('https://www.paypal.com/paypalme/RalphKoschnitzke','_blank');
   $('#bAbout').onclick=()=>{screen='about';render()};
   const bu=$('#bUnlock');if(bu){const saveDraft=()=>unlockDraft={em:$('#em').value,key:$('#key').value};
@@ -1275,7 +1315,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   Playlists: Newest 10 ${playlistSongs('newest-10').length} · AI ${playlistSongs('ai').length} · Christmas ${playlistSongs('christmas').length} · Not Christmas ${playlistSongs('not-christmas').length} · Genres ${defaultPlaylists('genre').length} · Moods ${defaultPlaylists('mood').length} · Mine ${myPlaylists().length}<br>Video display: always (no option)</p>
   <div class="legal"><h3>Read Me / Legal</h3>
   <p>Not-for-profit fan production and public demonstration. All rights reserved in the music; Ralph's own music is reserved to Ralph Koschnitzke / FLOGGING MARS. No reproduction rights are granted. Made with AI assistance. Trademarks belong to their owners. Provided as-is, without warranty.</p>
-  <p>Settings, email and key are stored only on this device (local storage / cookies). Only if you choose Count me in, anonymous play, heart and flag totals are sent to the house counter; city/state aggregate only, no account, no GPS, no listening profile. Device only sends nothing. Donation unlock is checked against the access list; keep your key private.</p></div>
+  <p>Settings, email and key are stored only on this device (local storage / cookies). Pressing Love or Nope sends that anonymous reaction to the house counter on Cloudflare either way, on or off. Anonymous play totals are sent only if you choose Count me in; city/state aggregate only, no account, no GPS, no listening profile. Donation unlock is checked against the access list; keep your key private.</p></div>
   <button class="act" onclick="void(0)" id="bBack" style="margin-top:auto">Back</button></div>`;
   $('#bBack').onclick=()=>{screen='menu';render()};return}}
 const vidImg={};
