@@ -1,6 +1,6 @@
 {
  "name": "FLOGGING MARS default playlists",
- "updated": "2026-12-22T20:37:59.644681+00:00",
+ "updated": "2026-12-22T21:22:47.732243+00:00",
  "playlists": [
   {
    "id": "newest-10",
@@ -49,6 +49,46 @@
    "category": "genre",
    "count": 27,
    "file": "playlists/world.json"
+  },
+  {
+   "id": "one-version-1",
+   "name": "One Version — Set 1",
+   "default": true,
+   "category": "default",
+   "count": 431,
+   "file": "playlists/one-version-1.json"
+  },
+  {
+   "id": "one-version-2",
+   "name": "One Version — Set 2",
+   "default": true,
+   "category": "default",
+   "count": 199,
+   "file": "playlists/one-version-2.json"
+  },
+  {
+   "id": "one-version-3",
+   "name": "One Version — Set 3",
+   "default": true,
+   "category": "default",
+   "count": 93,
+   "file": "playlists/one-version-3.json"
+  },
+  {
+   "id": "one-version-4",
+   "name": "One Version — Set 4",
+   "default": true,
+   "category": "default",
+   "count": 70,
+   "file": "playlists/one-version-4.json"
+  },
+  {
+   "id": "one-version-5",
+   "name": "One Version — Set 5",
+   "default": true,
+   "category": "default",
+   "count": 36,
+   "file": "playlists/one-version-5.json"
   },
   {
    "id": "genre-praise-worship",

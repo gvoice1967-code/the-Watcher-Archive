@@ -1,0 +1,228 @@
+{
+ "name": "One Version — Set 5",
+ "id": "one-version-5",
+ "default": true,
+ "category": "default",
+ "sort": "creation-date-desc",
+ "updated": "2026-12-22T21:22:47.732243+00:00",
+ "count": 36,
+ "rule": "Ralph 2026-12-22: one version of each song per playlist, up to five variation sets. Family = same group prefix or normalized title core; newest take in Set 1, second newest in Set 2, through fifth newest in Set 5. Older takes remain in the full catalog only.",
+ "songs": [
+  {
+   "n": 1994,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 296
+  },
+  {
+   "n": 1976,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 360
+  },
+  {
+   "n": 1964,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 254
+  },
+  {
+   "n": 1952,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 260
+  },
+  {
+   "n": 1946,
+   "title": "Dew Yew Heeer What I Heeer",
+   "date": "2026-12-21",
+   "dur": 284
+  },
+  {
+   "n": 1899,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 188
+  },
+  {
+   "n": 1887,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1878,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 233
+  },
+  {
+   "n": 1868,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 209
+  },
+  {
+   "n": 1858,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1854,
+   "title": "Orbit of Mercy (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1770,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1762,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 148
+  },
+  {
+   "n": 1748,
+   "title": "I'm Too Much",
+   "date": "2026-12-19",
+   "dur": 165
+  },
+  {
+   "n": 1740,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 238
+  },
+  {
+   "n": 1697,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 189
+  },
+  {
+   "n": 1565,
+   "title": "Gesù Bambino",
+   "date": "2026-12-17",
+   "dur": 237
+  },
+  {
+   "n": 1543,
+   "title": "FORGIVEN",
+   "date": "2026-12-16",
+   "dur": 351
+  },
+  {
+   "n": 1523,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 323
+  },
+  {
+   "n": 1505,
+   "title": "Up on the Roof",
+   "date": "2026-12-16",
+   "dur": 307
+  },
+  {
+   "n": 1295,
+   "title": "Central Avenue",
+   "date": "2026-12-06",
+   "dur": 145
+  },
+  {
+   "n": 1266,
+   "title": "Run, Run, Rudolph",
+   "date": "2026-12-03",
+   "dur": 242
+  },
+  {
+   "n": 1220,
+   "title": "Love and Joy Come to You",
+   "date": "2026-12-02",
+   "dur": 157
+  },
+  {
+   "n": 1188,
+   "title": "Christmas Lights",
+   "date": "2026-11-29",
+   "dur": 238
+  },
+  {
+   "n": 1124,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 207
+  },
+  {
+   "n": 1087,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 277
+  },
+  {
+   "n": 187,
+   "title": "Barefoot Heart",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 239,
+   "title": "The Most",
+   "date": "2026-01-25",
+   "dur": null
+  },
+  {
+   "n": 981,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 218
+  },
+  {
+   "n": 975,
+   "title": "Don't Look Back (Remastered)",
+   "date": "",
+   "dur": 268
+  },
+  {
+   "n": 960,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 225
+  },
+  {
+   "n": 943,
+   "title": "Back to the Cross",
+   "date": "",
+   "dur": 263
+  },
+  {
+   "n": 933,
+   "title": "Watch Your Words",
+   "date": "",
+   "dur": 208
+  },
+  {
+   "n": 930,
+   "title": "Watch Your Mouth",
+   "date": "",
+   "dur": 179
+  },
+  {
+   "n": 924,
+   "title": "Rosie",
+   "date": "",
+   "dur": 237
+  },
+  {
+   "n": 679,
+   "title": "Nativity (Kenya) NE",
+   "date": "",
+   "dur": 250
+  }
+ ]
+}
