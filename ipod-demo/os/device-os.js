@@ -765,8 +765,9 @@ function toggle(){const d=deck();if(route==='fg')unlockAudio();if(!d.src){playAt
    same normalized title core, title-core containment (mashups), or
    title-token Jaccard >= 0.5 with 2+ shared content words. Candidate
    similar to any of the last 10 plays is excluded (10 intervening
-   plays before a similar song returns); tiny all-variant queues relax
-   the window one play at a time instead of stalling. */
+   plays before a similar song returns). Pick is maximin: highest
+   plays-since-similar score wins, so small all-variant queues get
+   the widest spacing their families allow instead of stalling. */
 var recentPlays=[];
 function notePlay(s){if(!s||s.n==null)return;
  if(recentPlays[recentPlays.length-1]!==s.n)recentPlays.push(s.n);
@@ -778,31 +779,40 @@ function titleCore(t){return String(t||'').toLowerCase()
  .replace(/\b(remastered|remaster|cover|mashup|version|strict source)\b/g,' ')
  .replace(/[^a-z0-9\u00c0-\u024f\u0400-\u04ff]+/g,' ')
  .replace(/\s+/g,' ').trim()}
-function lyricKeys(s){const k=new Set();if(!s)return k;
- const g=String(s.group||'').split('--')[0].trim();if(g)k.add('g:'+g);
- [s.exactTitle,s.title].forEach(t=>{const c=titleCore(t);if(c)k.add('t:'+c)});
- return k}
-function titleTokens(s){const stop=new Set(['the','a','an','and','of','to','in','on','is','it','i','my','me','you','yew','for','with','at','by']);
- return new Set(titleCore(s&&(s.exactTitle||s.title)).split(' ')
-  .filter(w=>w.length>1&&!stop.has(w)))}
+function simData(s){if(s._sim)return s._sim;
+ const keys=new Set();const g=String(s.group||'').split('--')[0].trim();
+ if(g)keys.add('g:'+g);
+ [s.exactTitle,s.title].forEach(t=>{const c=titleCore(t);if(c)keys.add('t:'+c)});
+ const core=titleCore(s.exactTitle||s.title);
+ const stop=new Set(['the','a','an','and','of','to','in','on','is','it','i','my','me','you','yew','for','with','at','by']);
+ const tokens=new Set(core.split(' ').filter(w=>w.length>1&&!stop.has(w)));
+ return s._sim={keys:keys,core:core,tokens:tokens}}
 function songsSimilar(a,b){if(!a||!b)return false;if(a.n!=null&&a.n===b.n)return true;
- const ka=lyricKeys(a);for(const k of lyricKeys(b))if(ka.has(k))return true;
- const ca=titleCore(a.exactTitle||a.title),cb=titleCore(b.exactTitle||b.title);
- if(ca.length>=8&&cb.length>=8&&(ca.includes(cb)||cb.includes(ca)))return true;
- const ta=titleTokens(a),tb=titleTokens(b);if(!ta.size||!tb.size)return false;
- let shared=0;ta.forEach(w=>{if(tb.has(w))shared++});
- return shared>=2&&shared/(ta.size+tb.size-shared)>=0.5}
+ const da=simData(a),db=simData(b);
+ for(const k of db.keys)if(da.keys.has(k))return true;
+ if(da.core.length>=8&&db.core.length>=8&&(da.core.includes(db.core)||db.core.includes(da.core)))return true;
+ if(!da.tokens.size||!db.tokens.size)return false;
+ let shared=0;da.tokens.forEach(w=>{if(db.tokens.has(w))shared++});
+ return shared>=2&&shared/(da.tokens.size+db.tokens.size-shared)>=0.5}
 function pickShuffleIndex(){if(queue.length<2)return qi;
  const byN={};songs.forEach(s=>byN[s.n]=s);queue.forEach(s=>{if(s&&s.n!=null&&!byN[s.n])byN[s.n]=s});
- let recent=recentPlays.slice(-10).map(n=>byN[n]).filter(Boolean);
- if(queue[qi]&&!recent.some(s=>s.n===queue[qi].n))recent.push(queue[qi]);
- for(let gap=10;gap>=0;gap--){
-  const blocked=recent.slice(-gap);
-  const cand=[];
-  for(let i=0;i<queue.length;i++){if(i===qi)continue;
-   if(!blocked.some(r=>songsSimilar(queue[i],r)))cand.push(i)}
-  if(cand.length)return cand[Math.floor(Math.random()*cand.length)]}
- return (qi+1)%queue.length}
+ let recent=recentPlays.slice(-30).map(n=>byN[n]).filter(Boolean);
+ if(queue[qi]&&(!recent.length||recent[recent.length-1].n!==queue[qi].n))recent.push(queue[qi]);
+ /* Fast path: random among candidates not similar to any of the last
+    10 plays. Only when a small all-variant queue leaves none, fall
+    back to maximin (highest plays-since-similar score, random ties),
+    the widest spacing its families allow instead of stalling. */
+ const last10=recent.slice(-10),cand=[];
+ for(let i=0;i<queue.length;i++){if(i===qi)continue;
+  if(!last10.some(r=>songsSimilar(queue[i],r)))cand.push(i)}
+ if(cand.length)return cand[Math.floor(Math.random()*cand.length)];
+ let best=-1,top=[];
+ for(let i=0;i<queue.length;i++){if(i===qi)continue;
+  let score=31;
+  for(let d=1;d<=recent.length;d++){
+   if(songsSimilar(queue[i],recent[recent.length-d])){score=d;break}}
+  if(score>best){best=score;top=[i]}else if(score===best)top.push(i)}
+ return top[Math.floor(Math.random()*top.length)]}
 function next(auto=false,stay=false){if(loop==='song'&&auto){const d=deck();d.currentTime=0;try{const s=queue[qi];if(s)HouseCounts.start(s.n,s.dur||d.duration||0)}catch(e){}playing=true;d.play().catch(()=>{playing=false;syncPlayBtn()});syncPlayBtn();return}
  let n;if(shuffle&&queue.length>1){n=pickShuffleIndex();hist.push(qi);if(hist.length>200)hist.shift()}
  else n=qi+1;
