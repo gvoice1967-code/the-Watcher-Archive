@@ -1,6 +1,6 @@
 {
  "name": "FLOGGING MARS default playlists",
- "updated": "2026-12-22T19:00:31.152089+00:00",
+ "updated": "2026-12-22T20:37:59.644681+00:00",
  "playlists": [
   {
    "id": "newest-10",
@@ -14,7 +14,7 @@
    "id": "basement",
    "name": "Basement Studios",
    "default": true,
-   "count": 38,
+   "count": 40,
    "file": "playlists/basement.json",
    "category": "default"
   },
@@ -22,7 +22,7 @@
    "id": "ai",
    "name": "AI",
    "default": true,
-   "count": 206,
+   "count": 208,
    "file": "playlists/ai.json",
    "category": "default"
   },
@@ -38,7 +38,7 @@
    "id": "not-christmas",
    "name": "Not Christmas",
    "default": true,
-   "count": 604,
+   "count": 606,
    "file": "playlists/not-christmas.json",
    "category": "default"
   },
@@ -55,7 +55,7 @@
    "name": "Praise & Worship",
    "default": true,
    "category": "genre",
-   "count": 385,
+   "count": 387,
    "file": "playlists/genre-praise-worship.json"
   },
   {
@@ -87,7 +87,7 @@
    "name": "Soul, Blues & Funk",
    "default": true,
    "category": "genre",
-   "count": 246,
+   "count": 248,
    "file": "playlists/genre-soul-blues-funk.json"
   },
   {
@@ -119,7 +119,7 @@
    "name": "Ballads, Crooner & Jazz",
    "default": true,
    "category": "genre",
-   "count": 93,
+   "count": 95,
    "file": "playlists/genre-ballad-crooner-jazz.json"
   },
   {
@@ -151,7 +151,7 @@
    "name": "Peaceful & Tender",
    "default": true,
    "category": "mood",
-   "count": 315,
+   "count": 317,
    "file": "playlists/mood-peaceful-tender.json"
   },
   {
@@ -159,7 +159,7 @@
    "name": "Hope & Mercy",
    "default": true,
    "category": "mood",
-   "count": 306,
+   "count": 308,
    "file": "playlists/mood-hope-mercy.json"
   },
   {
@@ -167,7 +167,7 @@
    "name": "Faith & Surrender",
    "default": true,
    "category": "mood",
-   "count": 548,
+   "count": 550,
    "file": "playlists/mood-faith-surrender.json"
   },
   {
@@ -183,7 +183,7 @@
    "name": "Reflection & Healing",
    "default": true,
    "category": "mood",
-   "count": 267,
+   "count": 269,
    "file": "playlists/mood-reflection-healing.json"
   },
   {
