@@ -4,8 +4,8 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T06:12:32.130807+00:00",
- "count": 201,
+ "updated": "2026-12-22T17:54:14.905202+00:00",
+ "count": 195,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
   {
@@ -33,52 +33,16 @@
    "dur": 217
   },
   {
-   "n": 1914,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 220
+   "n": 1924,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-21",
+   "dur": 257
   },
   {
-   "n": 1913,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 203
-  },
-  {
-   "n": 1912,
-   "title": "Rise Up and Rejoice",
-   "date": "2026-12-20",
-   "dur": 215
-  },
-  {
-   "n": 1911,
-   "title": "Rise Up and Rejoice",
-   "date": "2026-12-20",
-   "dur": 222
-  },
-  {
-   "n": 1910,
-   "title": "Rise Up and Rejoice",
-   "date": "2026-12-20",
-   "dur": 222
-  },
-  {
-   "n": 1909,
-   "title": "Rise Up and Rejoice",
-   "date": "2026-12-20",
-   "dur": 210
-  },
-  {
-   "n": 1908,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 227
-  },
-  {
-   "n": 1907,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 211
+   "n": 1923,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-21",
+   "dur": 254
   },
   {
    "n": 1906,
@@ -103,18 +67,6 @@
    "title": "Warm and Tender",
    "date": "2026-12-20",
    "dur": 94
-  },
-  {
-   "n": 1902,
-   "title": "Intelligence Is Sexy 🥰",
-   "date": "2026-12-20",
-   "dur": 257
-  },
-  {
-   "n": 1901,
-   "title": "Intelligence Is Sexy 🥰",
-   "date": "2026-12-20",
-   "dur": 250
   },
   {
    "n": 1899,
@@ -153,18 +105,6 @@
    "dur": 175
   },
   {
-   "n": 1893,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 168
-  },
-  {
-   "n": 1892,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 161
-  },
-  {
    "n": 1891,
    "title": "Little Blackbird",
    "date": "2026-12-20",
@@ -193,12 +133,6 @@
    "title": "Little Blackbird",
    "date": "2026-12-20",
    "dur": 137
-  },
-  {
-   "n": 1886,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 233
   },
   {
    "n": 1885,
@@ -244,25 +178,25 @@
   },
   {
    "n": 1878,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 233
   },
   {
    "n": 1877,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 247
   },
   {
    "n": 1876,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 255
   },
   {
    "n": 1875,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 252
   },
@@ -531,6 +465,12 @@
    "dur": 252
   },
   {
+   "n": 1649,
+   "title": "Yahweh Will Manifest Himself (Mashup)",
+   "date": "2026-12-19",
+   "dur": 262
+  },
+  {
    "n": 1603,
    "title": "10 Dance Redo",
    "date": "2026-12-18",
@@ -561,6 +501,24 @@
    "dur": 165
   },
   {
+   "n": 1281,
+   "title": "A Whiter Shade of When a Man",
+   "date": "2026-12-04",
+   "dur": 175
+  },
+  {
+   "n": 1280,
+   "title": "A Whiter Shade of When a Man",
+   "date": "2026-12-04",
+   "dur": 164
+  },
+  {
+   "n": 1279,
+   "title": "A Whiter Shade of When a Man",
+   "date": "2026-12-04",
+   "dur": 191
+  },
+  {
    "n": 1278,
    "title": "A Whiter Shade of When a Man",
    "date": "2026-12-04",
@@ -577,6 +535,12 @@
    "title": "Santa's Got a Boogie Woogie",
    "date": "2026-12-03",
    "dur": 292
+  },
+  {
+   "n": 1219,
+   "title": "Santa Claus",
+   "date": "2026-12-02",
+   "dur": 223
   },
   {
    "n": 1211,
@@ -856,7 +820,7 @@
   },
   {
    "n": 82,
-   "title": "When September Ends …",
+   "title": "When September Ends \u2026",
    "date": "2026-10-02",
    "dur": null
   },
@@ -1108,7 +1072,7 @@
   },
   {
    "n": 1044,
-   "title": "One Life Event…",
+   "title": "One Life Event\u2026",
    "date": "2025-09-30",
    "dur": 132
   },

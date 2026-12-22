@@ -3,11 +3,11 @@
  "model": "FM-POD-1",
  "os": "3.0.0-rc38",
  "build": "rc38-20261219-clean-resume",
- "updated": "2026-12-22T17:50:44.226655+00:00",
- "count": 940,
+ "updated": "2026-12-22T17:54:12.631677+00:00",
+ "count": 976,
  "videos": {
   "folder": "gitdisk/videos",
-  "count": 940,
+  "count": 976,
   "access": "admin",
   "kind": "generated",
   "note": "One video per MP3; rc27 one device, playback screen is the video, no visualizer inside it, only one main visualizer; pulse glow to music. Recipes admin access; public canvas renders from cover art, locked demos only until unlock."
@@ -43,34 +43,258 @@
   ],
   "counts": {
    "newest-10": 10,
-   "ai": 170,
-   "christmas": 346,
-   "not-christmas": 594,
-   "genre-praise-worship": 314,
-   "genre-power-pop-rock": 302,
-   "genre-plunderfunk-collage": 278,
-   "genre-folk-americana-country": 149,
-   "genre-soul-blues-funk": 248,
-   "genre-metal-industrial": 151,
-   "genre-hiphop-spoken": 177,
-   "genre-electronic-dance": 151,
+   "basement": 38,
+   "ai": 206,
+   "christmas": 372,
+   "not-christmas": 604,
+   "genre-praise-worship": 385,
+   "genre-power-pop-rock": 294,
+   "genre-plunderfunk-collage": 272,
+   "genre-folk-americana-country": 150,
+   "genre-soul-blues-funk": 246,
+   "genre-metal-industrial": 146,
+   "genre-hiphop-spoken": 168,
+   "genre-electronic-dance": 133,
    "genre-ballad-crooner-jazz": 93,
-   "genre-family-novelty": 201,
-   "genre-more-house-songs": 140,
-   "mood-joyful-celebration": 262,
-   "mood-peaceful-tender": 297,
-   "mood-hope-mercy": 303,
-   "mood-faith-surrender": 511,
-   "mood-strength-victory": 365,
-   "mood-reflection-healing": 252,
-   "mood-fun-playful": 261,
-   "mood-wonder-night-sky": 247,
-   "mood-everyday-listening": 178,
-   "basement": 2
+   "genre-family-novelty": 195,
+   "genre-more-house-songs": 134,
+   "mood-joyful-celebration": 237,
+   "mood-peaceful-tender": 315,
+   "mood-hope-mercy": 306,
+   "mood-faith-surrender": 548,
+   "mood-strength-victory": 381,
+   "mood-reflection-healing": 267,
+   "mood-fun-playful": 260,
+   "mood-wonder-night-sky": 271,
+   "mood-everyday-listening": 125
   },
   "note": "Default playlists: Newest 10 dynamic in OS; AI, Christmas, Not Christmas; genre and mood lists selectable under Playlists > Genres / Moods, loaded on demand."
  },
  "songs": [
+  {
+   "n": 1998,
+   "title": "Still Being Written",
+   "exactTitle": "Still Being Written",
+   "group": "still-being-written--2026-12-22-blessings",
+   "take": 6,
+   "takes": 6,
+   "variant": [
+    "blessings-afrobeat-highlife",
+    "basement-studios"
+   ],
+   "date": "2026-12-22",
+   "dateUnknown": false,
+   "dur": 313,
+   "cover": "https://cdn2.suno.ai/image_large_dbe2b802-0c58-4ce3-bd19-93c1dd7869a3.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/dbe2b802-0c58-4ce3-bd19-93c1dd7869a3",
+   "suno": "https://suno.com/song/dbe2b802-0c58-4ce3-bd19-93c1dd7869a3",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1998.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1997,
+   "title": "Still Being Written",
+   "exactTitle": "Still Being Written",
+   "group": "still-being-written--2026-12-22-blessings",
+   "take": 5,
+   "takes": 6,
+   "variant": [
+    "blessings-afrobeat-highlife",
+    "basement-studios"
+   ],
+   "date": "2026-12-22",
+   "dateUnknown": false,
+   "dur": 264,
+   "cover": "https://cdn2.suno.ai/image_large_65e5d981-8207-4220-9c28-5795dedf1f70.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/65e5d981-8207-4220-9c28-5795dedf1f70",
+   "suno": "https://suno.com/song/65e5d981-8207-4220-9c28-5795dedf1f70",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1997.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1996,
+   "title": "Still Being Written",
+   "exactTitle": "Still Being Written",
+   "group": "still-being-written--2026-12-22-blessings",
+   "take": 4,
+   "takes": 6,
+   "variant": [
+    "blessings-pop-plunder-hammond-prog-canon",
+    "basement-studios"
+   ],
+   "date": "2026-12-22",
+   "dateUnknown": false,
+   "dur": 354,
+   "cover": "https://cdn2.suno.ai/image_large_c23f6d2d-ab8a-4218-99ab-306b1925cb17.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/c23f6d2d-ab8a-4218-99ab-306b1925cb17",
+   "suno": "https://suno.com/song/c23f6d2d-ab8a-4218-99ab-306b1925cb17",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1996.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1995,
+   "title": "Still Being Written",
+   "exactTitle": "Still Being Written",
+   "group": "still-being-written--2026-12-22-blessings",
+   "take": 3,
+   "takes": 6,
+   "variant": [
+    "blessings-pop-plunder-power-pop-rock",
+    "basement-studios"
+   ],
+   "date": "2026-12-22",
+   "dateUnknown": false,
+   "dur": 232,
+   "cover": "https://cdn2.suno.ai/image_large_c9ec6913-7c85-4362-b988-ecc761944ca0.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/c9ec6913-7c85-4362-b988-ecc761944ca0",
+   "suno": "https://suno.com/song/c9ec6913-7c85-4362-b988-ecc761944ca0",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1995.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1994,
+   "title": "Still Being Written",
+   "exactTitle": "Still Being Written",
+   "group": "still-being-written--2026-12-22-blessings",
+   "take": 2,
+   "takes": 6,
+   "variant": [
+    "blessings-southern-gospel-tulsa-soul",
+    "basement-studios"
+   ],
+   "date": "2026-12-22",
+   "dateUnknown": false,
+   "dur": 296,
+   "cover": "https://cdn2.suno.ai/image_large_a43d9f72-cd03-4159-84dc-3bf9f3ce8493.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/a43d9f72-cd03-4159-84dc-3bf9f3ce8493",
+   "suno": "https://suno.com/song/a43d9f72-cd03-4159-84dc-3bf9f3ce8493",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1994.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1993,
+   "title": "Still Being Written",
+   "exactTitle": "Still Being Written",
+   "group": "still-being-written--2026-12-22-blessings",
+   "take": 1,
+   "takes": 6,
+   "variant": [
+    "blessings-rat-pack-lounge-croon",
+    "basement-studios"
+   ],
+   "date": "2026-12-22",
+   "dateUnknown": false,
+   "dur": 291,
+   "cover": "https://cdn2.suno.ai/image_large_0203fc42-2df3-4bbf-ae5f-6ddf84ec5424.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/0203fc42-2df3-4bbf-ae5f-6ddf84ec5424",
+   "suno": "https://suno.com/song/0203fc42-2df3-4bbf-ae5f-6ddf84ec5424",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1993.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1992,
+   "title": "Too Busy to Be Too Busy",
+   "exactTitle": "Too Busy to Be Too Busy",
+   "group": "too-busy-to-be-too-busy--2026-12-22-blessings",
+   "take": 2,
+   "takes": 2,
+   "variant": [
+    "blessings",
+    "basement-studios"
+   ],
+   "date": "2026-12-22",
+   "dateUnknown": false,
+   "dur": 189,
+   "cover": "https://cdn2.suno.ai/image_large_4bb766a7-27e6-44d1-9cf9-19afbe77ad9f.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/4bb766a7-27e6-44d1-9cf9-19afbe77ad9f",
+   "suno": "https://suno.com/song/4bb766a7-27e6-44d1-9cf9-19afbe77ad9f",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1992.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1991,
+   "title": "Too Busy to Be Too Busy",
+   "exactTitle": "Too Busy to Be Too Busy",
+   "group": "too-busy-to-be-too-busy--2026-12-22-blessings",
+   "take": 1,
+   "takes": 2,
+   "variant": [
+    "blessings",
+    "basement-studios"
+   ],
+   "date": "2026-12-22",
+   "dateUnknown": false,
+   "dur": 212,
+   "cover": "https://cdn2.suno.ai/image_large_4e392baa-a876-4a80-b0ab-636420565a95.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/4e392baa-a876-4a80-b0ab-636420565a95",
+   "suno": "https://suno.com/song/4e392baa-a876-4a80-b0ab-636420565a95",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1991.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
   {
    "n": 1962,
    "title": "Created by God",
@@ -118,6 +342,790 @@
    "ai": true,
    "video": {
     "file": "videos/1961.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1990,
+   "title": "Still Being Written",
+   "exactTitle": "Still Being Written",
+   "group": "still-being-written--2026-12-21-wild-max-blessings",
+   "take": 2,
+   "takes": 2,
+   "variant": [
+    "wild-max-blessings",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 316,
+   "cover": "https://cdn2.suno.ai/image_large_7f63e071-4981-4270-8def-74fcba3574ea.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/7f63e071-4981-4270-8def-74fcba3574ea",
+   "suno": "https://suno.com/song/7f63e071-4981-4270-8def-74fcba3574ea",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1990.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1989,
+   "title": "Still Being Written",
+   "exactTitle": "Still Being Written",
+   "group": "still-being-written--2026-12-21-wild-max-blessings",
+   "take": 1,
+   "takes": 2,
+   "variant": [
+    "wild-max-blessings",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 303,
+   "cover": "https://cdn2.suno.ai/image_large_ff8681c1-2838-4dd4-a92e-34bdcaabfb78.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/ff8681c1-2838-4dd4-a92e-34bdcaabfb78",
+   "suno": "https://suno.com/song/ff8681c1-2838-4dd4-a92e-34bdcaabfb78",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/1989.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1988,
+   "title": "Dew Yew Heeer What I Heeer",
+   "exactTitle": "Dew Yew Heeer What I Heeer",
+   "group": "dew-yew-heeer-what-i-heeer--2026-12-21",
+   "take": 2,
+   "takes": 2,
+   "variant": [
+    "v6-pro",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 300,
+   "cover": "https://cdn2.suno.ai/image_large_602f8c19-9289-4d9a-8e50-ddbb3ef6ec9a.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/602f8c19-9289-4d9a-8e50-ddbb3ef6ec9a",
+   "suno": "https://suno.com/song/602f8c19-9289-4d9a-8e50-ddbb3ef6ec9a",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1988.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1987,
+   "title": "Dew Yew Heeer What I Heeer",
+   "exactTitle": "Dew Yew Heeer What I Heeer",
+   "group": "dew-yew-heeer-what-i-heeer--2026-12-21",
+   "take": 1,
+   "takes": 2,
+   "variant": [
+    "v6-pro",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 300,
+   "cover": "https://cdn2.suno.ai/image_large_6919c8bb-9b9c-4c6f-8093-20909b772a12.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/6919c8bb-9b9c-4c6f-8093-20909b772a12",
+   "suno": "https://suno.com/song/6919c8bb-9b9c-4c6f-8093-20909b772a12",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1987.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1986,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "exactTitle": "Christmas Is Coming and the World Is Going Flat",
+   "group": "christmas-is-coming-world-going-flat--2026-12-21",
+   "take": 4,
+   "takes": 4,
+   "variant": [
+    "wild-max-punk",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 240,
+   "cover": "https://cdn2.suno.ai/image_large_0a326739-b5fd-4a35-b1a1-e12d4f649e1e.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/0a326739-b5fd-4a35-b1a1-e12d4f649e1e",
+   "suno": "https://suno.com/song/0a326739-b5fd-4a35-b1a1-e12d4f649e1e",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1986.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1985,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "exactTitle": "Christmas Is Coming and the World Is Going Flat",
+   "group": "christmas-is-coming-world-going-flat--2026-12-21",
+   "take": 3,
+   "takes": 4,
+   "variant": [
+    "wild-max-punk",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 241,
+   "cover": "https://cdn2.suno.ai/image_large_eb0777eb-5cc1-4f25-bdbb-a5680ec4733e.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/eb0777eb-5cc1-4f25-bdbb-a5680ec4733e",
+   "suno": "https://suno.com/song/eb0777eb-5cc1-4f25-bdbb-a5680ec4733e",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1985.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1984,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "exactTitle": "Christmas Is Coming and the World Is Going Flat",
+   "group": "christmas-is-coming-world-going-flat--2026-12-21",
+   "take": 2,
+   "takes": 4,
+   "variant": [
+    "punk",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 245,
+   "cover": "https://cdn2.suno.ai/image_large_3619c87d-346a-41b8-9d78-1ab334d67a5f.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/3619c87d-346a-41b8-9d78-1ab334d67a5f",
+   "suno": "https://suno.com/song/3619c87d-346a-41b8-9d78-1ab334d67a5f",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1984.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1983,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "exactTitle": "Christmas Is Coming and the World Is Going Flat",
+   "group": "christmas-is-coming-world-going-flat--2026-12-21",
+   "take": 1,
+   "takes": 4,
+   "variant": [
+    "punk",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 240,
+   "cover": "https://cdn2.suno.ai/image_large_6d4bd524-4aab-4bf9-87f8-b1d3f7d026d1.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/6d4bd524-4aab-4bf9-87f8-b1d3f7d026d1",
+   "suno": "https://suno.com/song/6d4bd524-4aab-4bf9-87f8-b1d3f7d026d1",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1983.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1982,
+   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "exactTitle": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "group": "nodzeja-sa-urodzela--2026-12-21",
+   "take": 2,
+   "takes": 2,
+   "variant": [
+    "kashubian",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 256,
+   "cover": "https://cdn2.suno.ai/image_large_11d46698-a9a8-483e-8bb1-9ef8389f265c.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/11d46698-a9a8-483e-8bb1-9ef8389f265c",
+   "suno": "https://suno.com/song/11d46698-a9a8-483e-8bb1-9ef8389f265c",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1982.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1981,
+   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "exactTitle": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "group": "nodzeja-sa-urodzela--2026-12-21",
+   "take": 1,
+   "takes": 2,
+   "variant": [
+    "kashubian",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 262,
+   "cover": "https://cdn2.suno.ai/image_large_f8565a40-59ae-4382-9ebd-47422c1b9e27.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/f8565a40-59ae-4382-9ebd-47422c1b9e27",
+   "suno": "https://suno.com/song/f8565a40-59ae-4382-9ebd-47422c1b9e27",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1981.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1980,
+   "title": "Hoffnung ist geboren",
+   "exactTitle": "Hoffnung ist geboren",
+   "group": "hoffnung-ist-geboren--2026-12-21",
+   "take": 8,
+   "takes": 8,
+   "variant": [
+    "village-choir",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 308,
+   "cover": "https://cdn2.suno.ai/image_large_3e8323ab-9c3f-43cd-a219-d6e14d7e2e71.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/3e8323ab-9c3f-43cd-a219-d6e14d7e2e71",
+   "suno": "https://suno.com/song/3e8323ab-9c3f-43cd-a219-d6e14d7e2e71",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1980.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1979,
+   "title": "Hoffnung ist geboren",
+   "exactTitle": "Hoffnung ist geboren",
+   "group": "hoffnung-ist-geboren--2026-12-21",
+   "take": 7,
+   "takes": 8,
+   "variant": [
+    "village-choir",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 287,
+   "cover": "https://cdn2.suno.ai/image_large_ccbcc36f-8ef4-4215-b2a3-96bf31c2f001.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/ccbcc36f-8ef4-4215-b2a3-96bf31c2f001",
+   "suno": "https://suno.com/song/ccbcc36f-8ef4-4215-b2a3-96bf31c2f001",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1979.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1978,
+   "title": "Hoffnung ist geboren",
+   "exactTitle": "Hoffnung ist geboren",
+   "group": "hoffnung-ist-geboren--2026-12-21",
+   "take": 6,
+   "takes": 8,
+   "variant": [
+    "chamber-zither",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 299,
+   "cover": "https://cdn2.suno.ai/image_large_961649f8-7b6b-445e-a132-fb612aa7dad1.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/961649f8-7b6b-445e-a132-fb612aa7dad1",
+   "suno": "https://suno.com/song/961649f8-7b6b-445e-a132-fb612aa7dad1",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1978.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1977,
+   "title": "Hoffnung ist geboren",
+   "exactTitle": "Hoffnung ist geboren",
+   "group": "hoffnung-ist-geboren--2026-12-21",
+   "take": 5,
+   "takes": 8,
+   "variant": [
+    "chamber-zither",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 333,
+   "cover": "https://cdn2.suno.ai/image_large_1d2533a3-5962-4f86-ad5b-036d18e1ab13.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/1d2533a3-5962-4f86-ad5b-036d18e1ab13",
+   "suno": "https://suno.com/song/1d2533a3-5962-4f86-ad5b-036d18e1ab13",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1977.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1976,
+   "title": "Hoffnung ist geboren",
+   "exactTitle": "Hoffnung ist geboren",
+   "group": "hoffnung-ist-geboren--2026-12-21",
+   "take": 4,
+   "takes": 8,
+   "variant": [
+    "alpine-brass",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 360,
+   "cover": "https://cdn2.suno.ai/image_large_679a7d16-90a3-4b80-8753-d710c69924c5.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/679a7d16-90a3-4b80-8753-d710c69924c5",
+   "suno": "https://suno.com/song/679a7d16-90a3-4b80-8753-d710c69924c5",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1976.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1975,
+   "title": "Hoffnung ist geboren",
+   "exactTitle": "Hoffnung ist geboren",
+   "group": "hoffnung-ist-geboren--2026-12-21",
+   "take": 3,
+   "takes": 8,
+   "variant": [
+    "alpine-brass",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 266,
+   "cover": "https://cdn2.suno.ai/image_large_c3a55651-cbee-4896-abdc-46acaf2d4a40.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/c3a55651-cbee-4896-abdc-46acaf2d4a40",
+   "suno": "https://suno.com/song/c3a55651-cbee-4896-abdc-46acaf2d4a40",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1975.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1974,
+   "title": "Hoffnung ist geboren",
+   "exactTitle": "Hoffnung ist geboren",
+   "group": "hoffnung-ist-geboren--2026-12-21",
+   "take": 2,
+   "takes": 8,
+   "variant": [
+    "original-landler",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 307,
+   "cover": "https://cdn2.suno.ai/image_large_310c7004-6fd8-4fb7-a2ad-794ec292a0c1.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/310c7004-6fd8-4fb7-a2ad-794ec292a0c1",
+   "suno": "https://suno.com/song/310c7004-6fd8-4fb7-a2ad-794ec292a0c1",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1974.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1973,
+   "title": "Hoffnung ist geboren",
+   "exactTitle": "Hoffnung ist geboren",
+   "group": "hoffnung-ist-geboren--2026-12-21",
+   "take": 1,
+   "takes": 8,
+   "variant": [
+    "original-landler",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 334,
+   "cover": "https://cdn2.suno.ai/image_large_3fff45d2-babf-4e24-a816-2e6723a7cd4b.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/3fff45d2-babf-4e24-a816-2e6723a7cd4b",
+   "suno": "https://suno.com/song/3fff45d2-babf-4e24-a816-2e6723a7cd4b",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1973.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1972,
+   "title": "The Night Love Learned Our Names",
+   "exactTitle": "The Night Love Learned Our Names",
+   "group": "the-night-love-learned-our-names--2026-12-21",
+   "take": 4,
+   "takes": 4,
+   "variant": [
+    "megamix",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 267,
+   "cover": "https://cdn2.suno.ai/image_large_103b9d9f-8952-46b9-a144-693f02a610c1.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/103b9d9f-8952-46b9-a144-693f02a610c1",
+   "suno": "https://suno.com/song/103b9d9f-8952-46b9-a144-693f02a610c1",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1972.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1971,
+   "title": "The Night Love Learned Our Names",
+   "exactTitle": "The Night Love Learned Our Names",
+   "group": "the-night-love-learned-our-names--2026-12-21",
+   "take": 3,
+   "takes": 4,
+   "variant": [
+    "megamix",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 287,
+   "cover": "https://cdn2.suno.ai/image_large_87899c34-00a7-465f-a5e0-e97bbc371a0f.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/87899c34-00a7-465f-a5e0-e97bbc371a0f",
+   "suno": "https://suno.com/song/87899c34-00a7-465f-a5e0-e97bbc371a0f",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1971.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1970,
+   "title": "The Night Love Learned Our Names",
+   "exactTitle": "The Night Love Learned Our Names",
+   "group": "the-night-love-learned-our-names--2026-12-21",
+   "take": 2,
+   "takes": 4,
+   "variant": [
+    "megamix",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 242,
+   "cover": "https://cdn2.suno.ai/image_large_1677e61d-65f0-408f-9034-580e43a6316c.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/1677e61d-65f0-408f-9034-580e43a6316c",
+   "suno": "https://suno.com/song/1677e61d-65f0-408f-9034-580e43a6316c",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1970.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1969,
+   "title": "The Night Love Learned Our Names",
+   "exactTitle": "The Night Love Learned Our Names",
+   "group": "the-night-love-learned-our-names--2026-12-21",
+   "take": 1,
+   "takes": 4,
+   "variant": [
+    "megamix",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 246,
+   "cover": "https://cdn2.suno.ai/image_large_1391689c-d11c-4e5c-9cfc-f1850e258d17.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/1391689c-d11c-4e5c-9cfc-f1850e258d17",
+   "suno": "https://suno.com/song/1391689c-d11c-4e5c-9cfc-f1850e258d17",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1969.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1968,
+   "title": "Mercy Came Down Singing",
+   "exactTitle": "Mercy Came Down Singing",
+   "group": "mercy-came-down-singing--2026-12-21",
+   "take": 6,
+   "takes": 6,
+   "variant": [
+    "nordic-ambient-choral",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 352,
+   "cover": "https://cdn2.suno.ai/image_large_d47072aa-e140-467d-8351-26e72cf95877.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/d47072aa-e140-467d-8351-26e72cf95877",
+   "suno": "https://suno.com/song/d47072aa-e140-467d-8351-26e72cf95877",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1968.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1967,
+   "title": "Mercy Came Down Singing",
+   "exactTitle": "Mercy Came Down Singing",
+   "group": "mercy-came-down-singing--2026-12-21",
+   "take": 5,
+   "takes": 6,
+   "variant": [
+    "nordic-ambient-choral",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 318,
+   "cover": "https://cdn2.suno.ai/image_large_c182d578-921b-4ff6-b768-994050321bf5.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/c182d578-921b-4ff6-b768-994050321bf5",
+   "suno": "https://suno.com/song/c182d578-921b-4ff6-b768-994050321bf5",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1967.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1966,
+   "title": "Mercy Came Down Singing",
+   "exactTitle": "Mercy Came Down Singing",
+   "group": "mercy-came-down-singing--2026-12-21",
+   "take": 4,
+   "takes": 6,
+   "variant": [
+    "new-orleans-second-line",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 294,
+   "cover": "https://cdn2.suno.ai/image_large_ab7b0767-3f6b-44a2-8262-4e8cc93e533a.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/ab7b0767-3f6b-44a2-8262-4e8cc93e533a",
+   "suno": "https://suno.com/song/ab7b0767-3f6b-44a2-8262-4e8cc93e533a",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1966.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1965,
+   "title": "Mercy Came Down Singing",
+   "exactTitle": "Mercy Came Down Singing",
+   "group": "mercy-came-down-singing--2026-12-21",
+   "take": 3,
+   "takes": 6,
+   "variant": [
+    "new-orleans-second-line",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 278,
+   "cover": "https://cdn2.suno.ai/image_large_29057df5-b544-4d02-84c9-04fca41610b3.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/29057df5-b544-4d02-84c9-04fca41610b3",
+   "suno": "https://suno.com/song/29057df5-b544-4d02-84c9-04fca41610b3",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1965.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1964,
+   "title": "Mercy Came Down Singing",
+   "exactTitle": "Mercy Came Down Singing",
+   "group": "mercy-came-down-singing--2026-12-21",
+   "take": 2,
+   "takes": 6,
+   "variant": [
+    "celtic-folk-procession",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 254,
+   "cover": "https://cdn2.suno.ai/image_large_be4c04f4-ff6d-4429-9c30-ae2cbb899933.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/be4c04f4-ff6d-4429-9c30-ae2cbb899933",
+   "suno": "https://suno.com/song/be4c04f4-ff6d-4429-9c30-ae2cbb899933",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1964.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 1963,
+   "title": "Mercy Came Down Singing",
+   "exactTitle": "Mercy Came Down Singing",
+   "group": "mercy-came-down-singing--2026-12-21",
+   "take": 1,
+   "takes": 6,
+   "variant": [
+    "celtic-folk-procession",
+    "basement-studios"
+   ],
+   "date": "2026-12-21",
+   "dateUnknown": false,
+   "dur": 280,
+   "cover": "https://cdn2.suno.ai/image_large_24e9857d-1f86-4bef-962d-50c6990ff10c.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/24e9857d-1f86-4bef-962d-50c6990ff10c",
+   "suno": "https://suno.com/song/24e9857d-1f86-4bef-962d-50c6990ff10c",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/1963.fmvid",
     "kind": "generated",
     "access": "admin",
     "w": 640,

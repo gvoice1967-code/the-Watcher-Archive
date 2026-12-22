@@ -4,10 +4,58 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T17:50:44.226655+00:00",
- "count": 511,
+ "updated": "2026-12-22T17:54:14.905202+00:00",
+ "count": 548,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1998,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 313
+  },
+  {
+   "n": 1997,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 264
+  },
+  {
+   "n": 1996,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 354
+  },
+  {
+   "n": 1995,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 232
+  },
+  {
+   "n": 1994,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 296
+  },
+  {
+   "n": 1993,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 291
+  },
+  {
+   "n": 1992,
+   "title": "Too Busy to Be Too Busy",
+   "date": "2026-12-22",
+   "dur": 189
+  },
+  {
+   "n": 1991,
+   "title": "Too Busy to Be Too Busy",
+   "date": "2026-12-22",
+   "dur": 212
+  },
   {
    "n": 1962,
    "title": "Created by God",
@@ -19,6 +67,174 @@
    "title": "Created by God",
    "date": "2026-12-22",
    "dur": 289
+  },
+  {
+   "n": 1990,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 316
+  },
+  {
+   "n": 1989,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 303
+  },
+  {
+   "n": 1988,
+   "title": "Dew Yew Heeer What I Heeer",
+   "date": "2026-12-21",
+   "dur": 300
+  },
+  {
+   "n": 1987,
+   "title": "Dew Yew Heeer What I Heeer",
+   "date": "2026-12-21",
+   "dur": 300
+  },
+  {
+   "n": 1986,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "date": "2026-12-21",
+   "dur": 240
+  },
+  {
+   "n": 1985,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "date": "2026-12-21",
+   "dur": 241
+  },
+  {
+   "n": 1984,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "date": "2026-12-21",
+   "dur": 245
+  },
+  {
+   "n": 1983,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "date": "2026-12-21",
+   "dur": 240
+  },
+  {
+   "n": 1982,
+   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "date": "2026-12-21",
+   "dur": 256
+  },
+  {
+   "n": 1981,
+   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "date": "2026-12-21",
+   "dur": 262
+  },
+  {
+   "n": 1980,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 308
+  },
+  {
+   "n": 1979,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 287
+  },
+  {
+   "n": 1978,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 299
+  },
+  {
+   "n": 1977,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 333
+  },
+  {
+   "n": 1976,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 360
+  },
+  {
+   "n": 1975,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 266
+  },
+  {
+   "n": 1974,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 307
+  },
+  {
+   "n": 1973,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 334
+  },
+  {
+   "n": 1972,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 267
+  },
+  {
+   "n": 1971,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 287
+  },
+  {
+   "n": 1970,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 242
+  },
+  {
+   "n": 1969,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 246
+  },
+  {
+   "n": 1968,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 352
+  },
+  {
+   "n": 1967,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 318
+  },
+  {
+   "n": 1966,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 294
+  },
+  {
+   "n": 1965,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 278
+  },
+  {
+   "n": 1964,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 254
+  },
+  {
+   "n": 1963,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 280
   },
   {
    "n": 1960,
@@ -93,28 +309,16 @@
    "dur": 242
   },
   {
-   "n": 1942,
-   "title": "Bless Your Soul",
+   "n": 1944,
+   "title": "Christmas Mercy",
    "date": "2026-12-21",
-   "dur": 256
+   "dur": 240
   },
   {
-   "n": 1941,
-   "title": "Bless Your Soul",
+   "n": 1943,
+   "title": "Christmas Mercy",
    "date": "2026-12-21",
-   "dur": 234
-  },
-  {
-   "n": 1930,
-   "title": "One Side Ice One Side Fire",
-   "date": "2026-12-21",
-   "dur": 232
-  },
-  {
-   "n": 1929,
-   "title": "One Side Ice One Side Fire",
-   "date": "2026-12-21",
-   "dur": 206
+   "dur": 238
   },
   {
    "n": 1928,
@@ -177,30 +381,6 @@
    "dur": 228
   },
   {
-   "n": 1918,
-   "title": "Northern Lights Over Home (Strict Source)",
-   "date": "2026-12-20",
-   "dur": 195
-  },
-  {
-   "n": 1917,
-   "title": "Northern Lights Over Home (Strict Source)",
-   "date": "2026-12-20",
-   "dur": 198
-  },
-  {
-   "n": 1916,
-   "title": "Northern Lights Over Home (Strict Source)",
-   "date": "2026-12-20",
-   "dur": 210
-  },
-  {
-   "n": 1915,
-   "title": "Northern Lights Over Home (Strict Source)",
-   "date": "2026-12-20",
-   "dur": 200
-  },
-  {
    "n": 1914,
    "title": "Rise and Rejoice",
    "date": "2026-12-20",
@@ -259,6 +439,18 @@
    "title": "Intelligence Is Sexy",
    "date": "2026-12-20",
    "dur": 256
+  },
+  {
+   "n": 1904,
+   "title": "Warm and Tender",
+   "date": "2026-12-20",
+   "dur": 84
+  },
+  {
+   "n": 1903,
+   "title": "Warm and Tender",
+   "date": "2026-12-20",
+   "dur": 94
   },
   {
    "n": 1902,
@@ -1467,6 +1659,12 @@
    "dur": 193
   },
   {
+   "n": 1643,
+   "title": "With the Holy Ghost (Mashup)",
+   "date": "2026-12-19",
+   "dur": 177
+  },
+  {
    "n": 1642,
    "title": "Thank You Lord (Reimagined Cover) x Over the Rainbow (Mashup)",
    "date": "2026-12-19",
@@ -1477,6 +1675,12 @@
    "title": "I Turn to Jesus",
    "date": "2026-12-19",
    "dur": 280
+  },
+  {
+   "n": 1629,
+   "title": "Glory to God in the Highest",
+   "date": "2026-12-19",
+   "dur": 318
   },
   {
    "n": 1628,
@@ -3055,6 +3259,24 @@
    "title": "So This Is Christmas",
    "date": "",
    "dur": 188
+  },
+  {
+   "n": 901,
+   "title": "So This Is Christmas",
+   "date": "",
+   "dur": 479
+  },
+  {
+   "n": 900,
+   "title": "Merry Christmas",
+   "date": "",
+   "dur": 480
+  },
+  {
+   "n": 899,
+   "title": "Merry Christmas",
+   "date": "",
+   "dur": 225
   },
   {
    "n": 681,

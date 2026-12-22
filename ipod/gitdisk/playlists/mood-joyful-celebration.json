@@ -4,16 +4,10 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T14:04:33.081906+00:00",
- "count": 262,
+ "updated": "2026-12-22T17:54:14.905202+00:00",
+ "count": 237,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
-  {
-   "n": 1960,
-   "title": "Still Being Written",
-   "date": "2026-12-21",
-   "dur": 324
-  },
   {
    "n": 1959,
    "title": "Still Being Written",
@@ -25,12 +19,6 @@
    "title": "Still Being Written",
    "date": "2026-12-21",
    "dur": 293
-  },
-  {
-   "n": 1957,
-   "title": "Still Being Written",
-   "date": "2026-12-21",
-   "dur": 300
   },
   {
    "n": 1956,
@@ -103,42 +91,6 @@
    "title": "Dew Yew Heeer What I Heeer",
    "date": "2026-12-21",
    "dur": 295
-  },
-  {
-   "n": 1944,
-   "title": "Christmas Mercy",
-   "date": "2026-12-21",
-   "dur": 240
-  },
-  {
-   "n": 1943,
-   "title": "Christmas Mercy",
-   "date": "2026-12-21",
-   "dur": 238
-  },
-  {
-   "n": 1928,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-21",
-   "dur": 231
-  },
-  {
-   "n": 1927,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-21",
-   "dur": 197
-  },
-  {
-   "n": 1926,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-21",
-   "dur": 214
-  },
-  {
-   "n": 1925,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-21",
-   "dur": 217
   },
   {
    "n": 1914,
@@ -223,90 +175,6 @@
    "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 250
-  },
-  {
-   "n": 1900,
-   "title": "The Christmas Rose",
-   "date": "2026-12-20",
-   "dur": 277
-  },
-  {
-   "n": 1899,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 188
-  },
-  {
-   "n": 1898,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 191
-  },
-  {
-   "n": 1896,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 172
-  },
-  {
-   "n": 1895,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 171
-  },
-  {
-   "n": 1894,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 175
-  },
-  {
-   "n": 1893,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 168
-  },
-  {
-   "n": 1892,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 161
-  },
-  {
-   "n": 1891,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 135
-  },
-  {
-   "n": 1890,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 148
-  },
-  {
-   "n": 1889,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 150
-  },
-  {
-   "n": 1888,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 118
-  },
-  {
-   "n": 1887,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 137
-  },
-  {
-   "n": 1886,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 233
   },
   {
    "n": 1879,
@@ -631,12 +499,6 @@
    "title": "The Most (Remastered x2)",
    "date": "2026-12-19",
    "dur": 334
-  },
-  {
-   "n": 1629,
-   "title": "Glory to God in the Highest",
-   "date": "2026-12-19",
-   "dur": 318
   },
   {
    "n": 1577,
@@ -1567,18 +1429,6 @@
    "title": "Winter Song",
    "date": "",
    "dur": 238
-  },
-  {
-   "n": 900,
-   "title": "Merry Christmas",
-   "date": "",
-   "dur": 480
-  },
-  {
-   "n": 899,
-   "title": "Merry Christmas",
-   "date": "",
-   "dur": 225
   }
  ]
 }

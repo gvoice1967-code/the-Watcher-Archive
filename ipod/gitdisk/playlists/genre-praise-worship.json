@@ -4,10 +4,58 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T17:50:44.226655+00:00",
- "count": 314,
+ "updated": "2026-12-22T17:54:14.905202+00:00",
+ "count": 385,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1998,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 313
+  },
+  {
+   "n": 1997,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 264
+  },
+  {
+   "n": 1996,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 354
+  },
+  {
+   "n": 1995,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 232
+  },
+  {
+   "n": 1994,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 296
+  },
+  {
+   "n": 1993,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 291
+  },
+  {
+   "n": 1992,
+   "title": "Too Busy to Be Too Busy",
+   "date": "2026-12-22",
+   "dur": 189
+  },
+  {
+   "n": 1991,
+   "title": "Too Busy to Be Too Busy",
+   "date": "2026-12-22",
+   "dur": 212
+  },
   {
    "n": 1962,
    "title": "Created by God",
@@ -19,6 +67,174 @@
    "title": "Created by God",
    "date": "2026-12-22",
    "dur": 289
+  },
+  {
+   "n": 1990,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 316
+  },
+  {
+   "n": 1989,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 303
+  },
+  {
+   "n": 1988,
+   "title": "Dew Yew Heeer What I Heeer",
+   "date": "2026-12-21",
+   "dur": 300
+  },
+  {
+   "n": 1987,
+   "title": "Dew Yew Heeer What I Heeer",
+   "date": "2026-12-21",
+   "dur": 300
+  },
+  {
+   "n": 1986,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "date": "2026-12-21",
+   "dur": 240
+  },
+  {
+   "n": 1985,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "date": "2026-12-21",
+   "dur": 241
+  },
+  {
+   "n": 1984,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "date": "2026-12-21",
+   "dur": 245
+  },
+  {
+   "n": 1983,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "date": "2026-12-21",
+   "dur": 240
+  },
+  {
+   "n": 1982,
+   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "date": "2026-12-21",
+   "dur": 256
+  },
+  {
+   "n": 1981,
+   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "date": "2026-12-21",
+   "dur": 262
+  },
+  {
+   "n": 1980,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 308
+  },
+  {
+   "n": 1979,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 287
+  },
+  {
+   "n": 1978,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 299
+  },
+  {
+   "n": 1977,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 333
+  },
+  {
+   "n": 1976,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 360
+  },
+  {
+   "n": 1975,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 266
+  },
+  {
+   "n": 1974,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 307
+  },
+  {
+   "n": 1973,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 334
+  },
+  {
+   "n": 1972,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 267
+  },
+  {
+   "n": 1971,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 287
+  },
+  {
+   "n": 1970,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 242
+  },
+  {
+   "n": 1969,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 246
+  },
+  {
+   "n": 1968,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 352
+  },
+  {
+   "n": 1967,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 318
+  },
+  {
+   "n": 1966,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 294
+  },
+  {
+   "n": 1965,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 278
+  },
+  {
+   "n": 1964,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 254
+  },
+  {
+   "n": 1963,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 280
   },
   {
    "n": 1960,
@@ -45,6 +261,54 @@
    "dur": 300
   },
   {
+   "n": 1956,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 264
+  },
+  {
+   "n": 1955,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 254
+  },
+  {
+   "n": 1954,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 266
+  },
+  {
+   "n": 1953,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 275
+  },
+  {
+   "n": 1952,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 260
+  },
+  {
+   "n": 1951,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 258
+  },
+  {
+   "n": 1950,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 255
+  },
+  {
+   "n": 1949,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 242
+  },
+  {
    "n": 1944,
    "title": "Christmas Mercy",
    "date": "2026-12-21",
@@ -55,30 +319,6 @@
    "title": "Christmas Mercy",
    "date": "2026-12-21",
    "dur": 238
-  },
-  {
-   "n": 1942,
-   "title": "Bless Your Soul",
-   "date": "2026-12-21",
-   "dur": 256
-  },
-  {
-   "n": 1941,
-   "title": "Bless Your Soul",
-   "date": "2026-12-21",
-   "dur": 234
-  },
-  {
-   "n": 1930,
-   "title": "One Side Ice One Side Fire",
-   "date": "2026-12-21",
-   "dur": 232
-  },
-  {
-   "n": 1929,
-   "title": "One Side Ice One Side Fire",
-   "date": "2026-12-21",
-   "dur": 206
   },
   {
    "n": 1928,
@@ -103,6 +343,18 @@
    "title": "Merry Christmas, Family Mine",
    "date": "2026-12-21",
    "dur": 217
+  },
+  {
+   "n": 1924,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-21",
+   "dur": 257
+  },
+  {
+   "n": 1923,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-21",
+   "dur": 254
   },
   {
    "n": 1922,
@@ -241,6 +493,66 @@
    "title": "Merry Christmas, Family Mine",
    "date": "2026-12-20",
    "dur": 172
+  },
+  {
+   "n": 1895,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 171
+  },
+  {
+   "n": 1894,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 175
+  },
+  {
+   "n": 1893,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 168
+  },
+  {
+   "n": 1892,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 161
+  },
+  {
+   "n": 1891,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 135
+  },
+  {
+   "n": 1890,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 148
+  },
+  {
+   "n": 1889,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 150
+  },
+  {
+   "n": 1888,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 118
+  },
+  {
+   "n": 1887,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1886,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 233
   },
   {
    "n": 1885,
@@ -765,6 +1077,18 @@
    "dur": 158
   },
   {
+   "n": 1720,
+   "title": "Merry Christmas, Everybody (Cover) v6.1",
+   "date": "2026-12-19",
+   "dur": 126
+  },
+  {
+   "n": 1719,
+   "title": "Merry Christmas, Everybody (Cover) v6.1",
+   "date": "2026-12-19",
+   "dur": 119
+  },
+  {
    "n": 1712,
    "title": "Christmas (Remastered) v6.1",
    "date": "2026-12-19",
@@ -775,6 +1099,30 @@
    "title": "Christmas (Remastered) v6.1",
    "date": "2026-12-19",
    "dur": 187
+  },
+  {
+   "n": 1708,
+   "title": "Merry Christmas, Hot and Cold (Children's Choir) v6.1",
+   "date": "2026-12-19",
+   "dur": 118
+  },
+  {
+   "n": 1707,
+   "title": "Merry Christmas, Hot and Cold (Children's Choir) v6.1",
+   "date": "2026-12-19",
+   "dur": 110
+  },
+  {
+   "n": 1706,
+   "title": "Merry Christmas to the Hot and Cold v6.1",
+   "date": "2026-12-19",
+   "dur": 148
+  },
+  {
+   "n": 1705,
+   "title": "Merry Christmas to the Hot and Cold v6.1",
+   "date": "2026-12-19",
+   "dur": 112
   },
   {
    "n": 1685,
@@ -813,10 +1161,28 @@
    "dur": 240
   },
   {
+   "n": 1666,
+   "title": "Kingdom Thunder (Cover) (Remastered)",
+   "date": "2026-12-19",
+   "dur": 289
+  },
+  {
+   "n": 1664,
+   "title": "Kingdom of Dust (Cover)",
+   "date": "2026-12-19",
+   "dur": 225
+  },
+  {
    "n": 1663,
    "title": "Kingdom of Dust",
    "date": "2026-12-19",
    "dur": 229
+  },
+  {
+   "n": 1654,
+   "title": "Holy Spirit Special (Remastered)",
+   "date": "2026-12-19",
+   "dur": 312
   },
   {
    "n": 1650,
@@ -841,6 +1207,12 @@
    "title": "I Turn to Jesus",
    "date": "2026-12-19",
    "dur": 280
+  },
+  {
+   "n": 1629,
+   "title": "Glory to God in the Highest",
+   "date": "2026-12-19",
+   "dur": 318
   },
   {
    "n": 1627,
@@ -1209,6 +1581,24 @@
    "dur": 214
   },
   {
+   "n": 565,
+   "title": "We Need a Little Christmas",
+   "date": "2026-11-19",
+   "dur": 185
+  },
+  {
+   "n": 559,
+   "title": "We Need a Little Christmas",
+   "date": "2026-11-19",
+   "dur": 174
+  },
+  {
+   "n": 3,
+   "title": "We Need a Little Christmas",
+   "date": "2026-11-19",
+   "dur": 160
+  },
+  {
    "n": 620,
    "title": "Holy Spirit in the Manger",
    "date": "2026-11-18",
@@ -1231,6 +1621,12 @@
    "title": "Used Them All",
    "date": "2026-11-18",
    "dur": 317
+  },
+  {
+   "n": 558,
+   "title": "We Need a Little Christmas",
+   "date": "2026-11-18",
+   "dur": 164
   },
   {
    "n": 1056,
@@ -1891,6 +2287,36 @@
    "title": "Watch Your Words",
    "date": "",
    "dur": 203
+  },
+  {
+   "n": 903,
+   "title": "So This Is Christmas",
+   "date": "",
+   "dur": 188
+  },
+  {
+   "n": 902,
+   "title": "So This Is Christmas",
+   "date": "",
+   "dur": 188
+  },
+  {
+   "n": 901,
+   "title": "So This Is Christmas",
+   "date": "",
+   "dur": 479
+  },
+  {
+   "n": 900,
+   "title": "Merry Christmas",
+   "date": "",
+   "dur": 480
+  },
+  {
+   "n": 899,
+   "title": "Merry Christmas",
+   "date": "",
+   "dur": 225
   }
  ]
 }

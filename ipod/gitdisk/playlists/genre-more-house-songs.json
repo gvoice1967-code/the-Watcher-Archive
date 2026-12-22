@@ -4,22 +4,10 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T06:12:32.130807+00:00",
- "count": 140,
+ "updated": "2026-12-22T17:54:14.905202+00:00",
+ "count": 134,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
-  {
-   "n": 1924,
-   "title": "When the Room Gets Quiet (Strict Source)",
-   "date": "2026-12-21",
-   "dur": 257
-  },
-  {
-   "n": 1923,
-   "title": "When the Room Gets Quiet (Strict Source)",
-   "date": "2026-12-21",
-   "dur": 254
-  },
   {
    "n": 1702,
    "title": "Love Will Find a Way (Remastered) v6.1",
@@ -117,22 +105,10 @@
    "dur": 167
   },
   {
-   "n": 1666,
-   "title": "Kingdom Thunder (Cover) (Remastered)",
-   "date": "2026-12-19",
-   "dur": 289
-  },
-  {
    "n": 1665,
    "title": "Inspired by The Past Remastered",
    "date": "2026-12-19",
    "dur": 259
-  },
-  {
-   "n": 1664,
-   "title": "Kingdom of Dust (Cover)",
-   "date": "2026-12-19",
-   "dur": 225
   },
   {
    "n": 1662,
@@ -175,12 +151,6 @@
    "title": "Revival Fire",
    "date": "2026-12-19",
    "dur": 285
-  },
-  {
-   "n": 1654,
-   "title": "Holy Spirit Special (Remastered)",
-   "date": "2026-12-19",
-   "dur": 312
   },
   {
    "n": 1653,
@@ -688,7 +658,7 @@
   },
   {
    "n": 221,
-   "title": "No label… no system…",
+   "title": "No label\u2026 no system\u2026",
    "date": "2026-03-23",
    "dur": null
   },
@@ -841,12 +811,6 @@
    "title": "One More Step",
    "date": "",
    "dur": 249
-  },
-  {
-   "n": 902,
-   "title": "So This Is Christmas",
-   "date": "",
-   "dur": 188
   }
  ]
 }

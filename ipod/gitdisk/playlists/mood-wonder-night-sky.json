@@ -4,21 +4,39 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T00:38:18.775895+00:00",
- "count": 247,
+ "updated": "2026-12-22T17:54:14.905202+00:00",
+ "count": 271,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
   {
-   "n": 1942,
-   "title": "Bless Your Soul",
+   "n": 1972,
+   "title": "The Night Love Learned Our Names",
    "date": "2026-12-21",
-   "dur": 256
+   "dur": 267
   },
   {
-   "n": 1941,
-   "title": "Bless Your Soul",
+   "n": 1971,
+   "title": "The Night Love Learned Our Names",
    "date": "2026-12-21",
-   "dur": 234
+   "dur": 287
+  },
+  {
+   "n": 1970,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 242
+  },
+  {
+   "n": 1969,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 246
+  },
+  {
+   "n": 1957,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 300
   },
   {
    "n": 1918,
@@ -123,10 +141,82 @@
    "dur": 277
   },
   {
-   "n": 1897,
-   "title": "The Christmas Rose",
+   "n": 1899,
+   "title": "Merry Christmas, Family Mine",
    "date": "2026-12-20",
-   "dur": 271
+   "dur": 188
+  },
+  {
+   "n": 1898,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 191
+  },
+  {
+   "n": 1896,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 172
+  },
+  {
+   "n": 1895,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 171
+  },
+  {
+   "n": 1894,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 175
+  },
+  {
+   "n": 1893,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 168
+  },
+  {
+   "n": 1892,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 161
+  },
+  {
+   "n": 1891,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 135
+  },
+  {
+   "n": 1890,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 148
+  },
+  {
+   "n": 1889,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 150
+  },
+  {
+   "n": 1888,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 118
+  },
+  {
+   "n": 1887,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1886,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 233
   },
   {
    "n": 1879,
@@ -663,10 +753,28 @@
    "dur": 356
   },
   {
+   "n": 1675,
+   "title": "Anybody in Here Been Set Free Tonight?",
+   "date": "2026-12-19",
+   "dur": 228
+  },
+  {
    "n": 1672,
    "title": "We Heard Bowie in the Night Sky, Stardust",
    "date": "2026-12-19",
    "dur": 310
+  },
+  {
+   "n": 1666,
+   "title": "Kingdom Thunder (Cover) (Remastered)",
+   "date": "2026-12-19",
+   "dur": 289
+  },
+  {
+   "n": 1664,
+   "title": "Kingdom of Dust (Cover)",
+   "date": "2026-12-19",
+   "dur": 225
   },
   {
    "n": 1663,
@@ -685,6 +793,12 @@
    "title": "Shadows crawl where the light once stood",
    "date": "2026-12-19",
    "dur": 167
+  },
+  {
+   "n": 1629,
+   "title": "Glory to God in the Highest",
+   "date": "2026-12-19",
+   "dur": 318
   },
   {
    "n": 1617,
@@ -709,6 +823,18 @@
    "title": "The Night Heaven Came Down",
    "date": "2026-12-18",
    "dur": 354
+  },
+  {
+   "n": 1611,
+   "title": "Christmas Lights",
+   "date": "2026-12-18",
+   "dur": 253
+  },
+  {
+   "n": 1610,
+   "title": "Christmas Lights",
+   "date": "2026-12-18",
+   "dur": 253
   },
   {
    "n": 1606,
@@ -853,6 +979,24 @@
    "title": "State of Confusion",
    "date": "2026-11-29",
    "dur": 289
+  },
+  {
+   "n": 1190,
+   "title": "Christmas Lights",
+   "date": "2026-11-29",
+   "dur": 210
+  },
+  {
+   "n": 1189,
+   "title": "Christmas Lights",
+   "date": "2026-11-29",
+   "dur": 225
+  },
+  {
+   "n": 1188,
+   "title": "Christmas Lights",
+   "date": "2026-11-29",
+   "dur": 238
   },
   {
    "n": 1173,

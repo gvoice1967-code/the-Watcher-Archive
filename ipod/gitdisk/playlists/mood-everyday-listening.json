@@ -4,268 +4,10 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T06:12:32.130807+00:00",
- "count": 178,
+ "updated": "2026-12-22T17:54:14.905202+00:00",
+ "count": 125,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
-  {
-   "n": 1928,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-21",
-   "dur": 231
-  },
-  {
-   "n": 1927,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-21",
-   "dur": 197
-  },
-  {
-   "n": 1926,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-21",
-   "dur": 214
-  },
-  {
-   "n": 1925,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-21",
-   "dur": 217
-  },
-  {
-   "n": 1924,
-   "title": "When the Room Gets Quiet (Strict Source)",
-   "date": "2026-12-21",
-   "dur": 257
-  },
-  {
-   "n": 1923,
-   "title": "When the Room Gets Quiet (Strict Source)",
-   "date": "2026-12-21",
-   "dur": 254
-  },
-  {
-   "n": 1922,
-   "title": "Orbit of Mercy",
-   "date": "2026-12-20",
-   "dur": 232
-  },
-  {
-   "n": 1921,
-   "title": "Orbit of Mercy",
-   "date": "2026-12-20",
-   "dur": 252
-  },
-  {
-   "n": 1920,
-   "title": "Orbit of Mercy (Strict Source Redo)",
-   "date": "2026-12-20",
-   "dur": 227
-  },
-  {
-   "n": 1919,
-   "title": "Orbit of Mercy (Strict Source Redo)",
-   "date": "2026-12-20",
-   "dur": 228
-  },
-  {
-   "n": 1918,
-   "title": "Northern Lights Over Home (Strict Source)",
-   "date": "2026-12-20",
-   "dur": 195
-  },
-  {
-   "n": 1917,
-   "title": "Northern Lights Over Home (Strict Source)",
-   "date": "2026-12-20",
-   "dur": 198
-  },
-  {
-   "n": 1916,
-   "title": "Northern Lights Over Home (Strict Source)",
-   "date": "2026-12-20",
-   "dur": 210
-  },
-  {
-   "n": 1915,
-   "title": "Northern Lights Over Home (Strict Source)",
-   "date": "2026-12-20",
-   "dur": 200
-  },
-  {
-   "n": 1914,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 220
-  },
-  {
-   "n": 1913,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 203
-  },
-  {
-   "n": 1912,
-   "title": "Rise Up and Rejoice",
-   "date": "2026-12-20",
-   "dur": 215
-  },
-  {
-   "n": 1911,
-   "title": "Rise Up and Rejoice",
-   "date": "2026-12-20",
-   "dur": 222
-  },
-  {
-   "n": 1910,
-   "title": "Rise Up and Rejoice",
-   "date": "2026-12-20",
-   "dur": 222
-  },
-  {
-   "n": 1909,
-   "title": "Rise Up and Rejoice",
-   "date": "2026-12-20",
-   "dur": 210
-  },
-  {
-   "n": 1908,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 227
-  },
-  {
-   "n": 1907,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 211
-  },
-  {
-   "n": 1906,
-   "title": "Intelligence Is Sexy",
-   "date": "2026-12-20",
-   "dur": 257
-  },
-  {
-   "n": 1905,
-   "title": "Intelligence Is Sexy",
-   "date": "2026-12-20",
-   "dur": 256
-  },
-  {
-   "n": 1904,
-   "title": "Warm and Tender",
-   "date": "2026-12-20",
-   "dur": 84
-  },
-  {
-   "n": 1903,
-   "title": "Warm and Tender",
-   "date": "2026-12-20",
-   "dur": 94
-  },
-  {
-   "n": 1902,
-   "title": "Intelligence Is Sexy 🥰",
-   "date": "2026-12-20",
-   "dur": 257
-  },
-  {
-   "n": 1901,
-   "title": "Intelligence Is Sexy 🥰",
-   "date": "2026-12-20",
-   "dur": 250
-  },
-  {
-   "n": 1900,
-   "title": "The Christmas Rose",
-   "date": "2026-12-20",
-   "dur": 277
-  },
-  {
-   "n": 1899,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 188
-  },
-  {
-   "n": 1898,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 191
-  },
-  {
-   "n": 1897,
-   "title": "The Christmas Rose",
-   "date": "2026-12-20",
-   "dur": 271
-  },
-  {
-   "n": 1896,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 172
-  },
-  {
-   "n": 1895,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 171
-  },
-  {
-   "n": 1894,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 175
-  },
-  {
-   "n": 1893,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 168
-  },
-  {
-   "n": 1892,
-   "title": "Merry Christmas, Family Mine",
-   "date": "2026-12-20",
-   "dur": 161
-  },
-  {
-   "n": 1891,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 135
-  },
-  {
-   "n": 1890,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 148
-  },
-  {
-   "n": 1889,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 150
-  },
-  {
-   "n": 1888,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 118
-  },
-  {
-   "n": 1887,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 137
-  },
-  {
-   "n": 1886,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 233
-  },
   {
    "n": 1689,
    "title": "If I Could Grow Wings",
@@ -301,12 +43,6 @@
    "title": "What Can Wash Away My Sin (Cover)",
    "date": "2026-12-19",
    "dur": 340
-  },
-  {
-   "n": 1675,
-   "title": "Anybody in Here Been Set Free Tonight?",
-   "date": "2026-12-19",
-   "dur": 228
   },
   {
    "n": 1674,
@@ -345,22 +81,10 @@
    "dur": 167
   },
   {
-   "n": 1666,
-   "title": "Kingdom Thunder (Cover) (Remastered)",
-   "date": "2026-12-19",
-   "dur": 289
-  },
-  {
    "n": 1665,
    "title": "Inspired by The Past Remastered",
    "date": "2026-12-19",
    "dur": 259
-  },
-  {
-   "n": 1664,
-   "title": "Kingdom of Dust (Cover)",
-   "date": "2026-12-19",
-   "dur": 225
   },
   {
    "n": 1662,
@@ -405,12 +129,6 @@
    "dur": 222
   },
   {
-   "n": 1649,
-   "title": "Yahweh Will Manifest Himself (Mashup)",
-   "date": "2026-12-19",
-   "dur": 262
-  },
-  {
    "n": 1647,
    "title": "Run to the Word (Remastered) x The Most (Remastered x2) (Mashup)",
    "date": "2026-12-19",
@@ -421,12 +139,6 @@
    "title": "My Brain's a Blender",
    "date": "2026-12-19",
    "dur": 197
-  },
-  {
-   "n": 1643,
-   "title": "With the Holy Ghost (Mashup)",
-   "date": "2026-12-19",
-   "dur": 177
   },
   {
    "n": 1641,
@@ -573,18 +285,6 @@
    "dur": 302
   },
   {
-   "n": 1553,
-   "title": "Sleep With Both Eyes Open",
-   "date": "2026-12-16",
-   "dur": 303
-  },
-  {
-   "n": 1552,
-   "title": "Sleep With Both Eyes Open",
-   "date": "2026-12-16",
-   "dur": 265
-  },
-  {
    "n": 1551,
    "title": "Master Serve",
    "date": "2026-12-16",
@@ -655,18 +355,6 @@
    "title": "Nothing Else",
    "date": "2026-12-16",
    "dur": 260
-  },
-  {
-   "n": 1535,
-   "title": "Sleep With Both Eyes Open",
-   "date": "2026-12-16",
-   "dur": 330
-  },
-  {
-   "n": 1534,
-   "title": "Sleep With Both Eyes Open",
-   "date": "2026-12-16",
-   "dur": 317
   },
   {
    "n": 1533,
@@ -1060,21 +748,15 @@
   },
   {
    "n": 912,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 305
   },
   {
    "n": 911,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 317
-  },
-  {
-   "n": 901,
-   "title": "So This Is Christmas",
-   "date": "",
-   "dur": 479
   }
  ]
 }

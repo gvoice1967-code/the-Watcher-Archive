@@ -4,8 +4,8 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T14:04:33.081906+00:00",
- "count": 278,
+ "updated": "2026-12-22T17:54:14.905202+00:00",
+ "count": 272,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
   {
@@ -21,40 +21,64 @@
    "dur": 280
   },
   {
-   "n": 1942,
-   "title": "Bless Your Soul",
+   "n": 1956,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 256
+   "dur": 264
   },
   {
-   "n": 1941,
-   "title": "Bless Your Soul",
+   "n": 1955,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 234
+   "dur": 254
   },
   {
-   "n": 1928,
-   "title": "Merry Christmas, Family Mine",
+   "n": 1954,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 231
+   "dur": 266
   },
   {
-   "n": 1927,
-   "title": "Merry Christmas, Family Mine",
+   "n": 1953,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 197
+   "dur": 275
   },
   {
-   "n": 1926,
-   "title": "Merry Christmas, Family Mine",
+   "n": 1952,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 214
+   "dur": 260
   },
   {
-   "n": 1925,
-   "title": "Merry Christmas, Family Mine",
+   "n": 1951,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 217
+   "dur": 258
+  },
+  {
+   "n": 1950,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 255
+  },
+  {
+   "n": 1949,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 242
+  },
+  {
+   "n": 1930,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 232
+  },
+  {
+   "n": 1929,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 206
   },
   {
    "n": 1922,
@@ -141,42 +165,6 @@
    "dur": 210
   },
   {
-   "n": 1908,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 227
-  },
-  {
-   "n": 1907,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 211
-  },
-  {
-   "n": 1906,
-   "title": "Intelligence Is Sexy",
-   "date": "2026-12-20",
-   "dur": 257
-  },
-  {
-   "n": 1905,
-   "title": "Intelligence Is Sexy",
-   "date": "2026-12-20",
-   "dur": 256
-  },
-  {
-   "n": 1904,
-   "title": "Warm and Tender",
-   "date": "2026-12-20",
-   "dur": 84
-  },
-  {
-   "n": 1903,
-   "title": "Warm and Tender",
-   "date": "2026-12-20",
-   "dur": 94
-  },
-  {
    "n": 1900,
    "title": "The Christmas Rose",
    "date": "2026-12-20",
@@ -217,30 +205,6 @@
    "title": "Little Blackbird",
    "date": "2026-12-20",
    "dur": 233
-  },
-  {
-   "n": 1885,
-   "title": "Turn the Spirit Back On",
-   "date": "2026-12-20",
-   "dur": 201
-  },
-  {
-   "n": 1884,
-   "title": "Turn the Spirit Back On",
-   "date": "2026-12-20",
-   "dur": 214
-  },
-  {
-   "n": 1883,
-   "title": "Turn the Spirit Back On",
-   "date": "2026-12-20",
-   "dur": 216
-  },
-  {
-   "n": 1882,
-   "title": "Turn the Spirit Back On",
-   "date": "2026-12-20",
-   "dur": 235
   },
   {
    "n": 1880,

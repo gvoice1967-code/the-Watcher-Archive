@@ -4,10 +4,76 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T14:04:33.081906+00:00",
- "count": 297,
+ "updated": "2026-12-22T17:54:14.905202+00:00",
+ "count": 315,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1998,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 313
+  },
+  {
+   "n": 1997,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 264
+  },
+  {
+   "n": 1996,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 354
+  },
+  {
+   "n": 1995,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 232
+  },
+  {
+   "n": 1994,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 296
+  },
+  {
+   "n": 1993,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 291
+  },
+  {
+   "n": 1990,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 316
+  },
+  {
+   "n": 1989,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 303
+  },
+  {
+   "n": 1960,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 324
+  },
+  {
+   "n": 1959,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 280
+  },
+  {
+   "n": 1958,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 293
+  },
   {
    "n": 1957,
    "title": "Still Being Written",
@@ -15,28 +81,52 @@
    "dur": 300
   },
   {
-   "n": 1942,
-   "title": "Bless Your Soul",
+   "n": 1956,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 256
+   "dur": 264
   },
   {
-   "n": 1941,
-   "title": "Bless Your Soul",
+   "n": 1955,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 234
+   "dur": 254
   },
   {
-   "n": 1930,
-   "title": "One Side Ice One Side Fire",
+   "n": 1954,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 232
+   "dur": 266
   },
   {
-   "n": 1929,
-   "title": "One Side Ice One Side Fire",
+   "n": 1953,
+   "title": "Love Rolled In at Christmas",
    "date": "2026-12-21",
-   "dur": 206
+   "dur": 275
+  },
+  {
+   "n": 1952,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 260
+  },
+  {
+   "n": 1951,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 258
+  },
+  {
+   "n": 1950,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 255
+  },
+  {
+   "n": 1949,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 242
   },
   {
    "n": 1924,
@@ -183,12 +273,6 @@
    "dur": 250
   },
   {
-   "n": 1900,
-   "title": "The Christmas Rose",
-   "date": "2026-12-20",
-   "dur": 277
-  },
-  {
    "n": 1899,
    "title": "Merry Christmas, Family Mine",
    "date": "2026-12-20",
@@ -199,12 +283,6 @@
    "title": "Merry Christmas, Family Mine",
    "date": "2026-12-20",
    "dur": 191
-  },
-  {
-   "n": 1897,
-   "title": "The Christmas Rose",
-   "date": "2026-12-20",
-   "dur": 271
   },
   {
    "n": 1896,
@@ -295,6 +373,12 @@
    "title": "Turn the Spirit Back On",
    "date": "2026-12-20",
    "dur": 235
+  },
+  {
+   "n": 1879,
+   "title": "yayzoojoi",
+   "date": "2026-12-20",
+   "dur": 174
   },
   {
    "n": 1878,
@@ -1093,6 +1177,30 @@
    "title": "Put the Gavel Down",
    "date": "2026-12-17",
    "dur": 252
+  },
+  {
+   "n": 1553,
+   "title": "Sleep With Both Eyes Open",
+   "date": "2026-12-16",
+   "dur": 303
+  },
+  {
+   "n": 1552,
+   "title": "Sleep With Both Eyes Open",
+   "date": "2026-12-16",
+   "dur": 265
+  },
+  {
+   "n": 1535,
+   "title": "Sleep With Both Eyes Open",
+   "date": "2026-12-16",
+   "dur": 330
+  },
+  {
+   "n": 1534,
+   "title": "Sleep With Both Eyes Open",
+   "date": "2026-12-16",
+   "dur": 317
   },
   {
    "n": 1314,
