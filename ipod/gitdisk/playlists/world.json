@@ -1,0 +1,201 @@
+{
+ "name": "World",
+ "id": "world",
+ "default": true,
+ "category": "genre",
+ "sort": "creation-date-desc",
+ "updated": "2026-12-22T19:00:31.152089+00:00",
+ "count": 27,
+ "rule": "Ralph 2026-12-22: any iPod catalog song whose lyrics are in a foreign language (including mixed/bilingual lyrics) goes in the World playlist. Verified from stored lyrics, Suno MCP lyrics/style, and catalog records; foreign-styled English songs are excluded.",
+ "songs": [
+  {
+   "n": 1982,
+   "title": "Nôdzeja sã ùrodzëła",
+   "date": "2026-12-21",
+   "dur": 256,
+   "language": "Kashubian"
+  },
+  {
+   "n": 1981,
+   "title": "Nôdzeja sã ùrodzëła",
+   "date": "2026-12-21",
+   "dur": 262,
+   "language": "Kashubian"
+  },
+  {
+   "n": 1980,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 308,
+   "language": "German"
+  },
+  {
+   "n": 1979,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 287,
+   "language": "German"
+  },
+  {
+   "n": 1978,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 299,
+   "language": "German"
+  },
+  {
+   "n": 1977,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 333,
+   "language": "German"
+  },
+  {
+   "n": 1976,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 360,
+   "language": "German"
+  },
+  {
+   "n": 1975,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 266,
+   "language": "German"
+  },
+  {
+   "n": 1974,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 307,
+   "language": "German"
+  },
+  {
+   "n": 1973,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 334,
+   "language": "German"
+  },
+  {
+   "n": 1569,
+   "title": "Gesù Bambino",
+   "date": "2026-12-17",
+   "dur": 293,
+   "language": "Spanish (mixed)"
+  },
+  {
+   "n": 1568,
+   "title": "Gesù Bambino",
+   "date": "2026-12-17",
+   "dur": 296,
+   "language": "Spanish (mixed)"
+  },
+  {
+   "n": 1549,
+   "title": "Billy Who?",
+   "date": "2026-12-16",
+   "dur": 340,
+   "language": "Mongolian (mixed)"
+  },
+  {
+   "n": 1548,
+   "title": "Billy Who?",
+   "date": "2026-12-16",
+   "dur": 337,
+   "language": "Mongolian (mixed)"
+  },
+  {
+   "n": 1531,
+   "title": "Billy Who?",
+   "date": "2026-12-16",
+   "dur": 304,
+   "language": "Mongolian (mixed)"
+  },
+  {
+   "n": 1530,
+   "title": "Billy Who?",
+   "date": "2026-12-16",
+   "dur": 322,
+   "language": "Mongolian (mixed)"
+  },
+  {
+   "n": 162,
+   "title": "UntitledMay102026602PM",
+   "date": "2026-05-11",
+   "dur": null,
+   "language": "Pennsylvania Dutch"
+  },
+  {
+   "n": 196,
+   "title": "Imba Wimbo Kwa Bwana",
+   "date": "2026-04-27",
+   "dur": null,
+   "language": "Swahili"
+  },
+  {
+   "n": 232,
+   "title": "Yo, sanidad y resurrección connected tig",
+   "date": "2026-02-08",
+   "dur": null,
+   "language": "Spanish (mixed)"
+  },
+  {
+   "n": 231,
+   "title": "Yo, sanidad y resurrección connected tig",
+   "date": "2026-02-08",
+   "dur": null,
+   "language": "Spanish (mixed)"
+  },
+  {
+   "n": 230,
+   "title": "Yo, sanidad y resurrección connected tig",
+   "date": "2026-02-08",
+   "dur": null,
+   "language": "Spanish (mixed)"
+  },
+  {
+   "n": 1045,
+   "title": "intheBrain (0.82x) (Remastered)",
+   "date": "2026-01-15",
+   "dur": 245,
+   "language": "Spanish (mixed)"
+  },
+  {
+   "n": 1018,
+   "title": "Parmeshwar Sadi Panah",
+   "date": "",
+   "dur": 284,
+   "language": "Punjabi"
+  },
+  {
+   "n": 912,
+   "title": "Харанхуйн хаанчлал",
+   "date": "",
+   "dur": 305,
+   "language": "Mongolian (mixed)"
+  },
+  {
+   "n": 911,
+   "title": "Харанхуйн хаанчлал",
+   "date": "",
+   "dur": 317,
+   "language": "Mongolian (mixed)"
+  },
+  {
+   "n": 910,
+   "title": "Харанхуйн Хаанчлал",
+   "date": "",
+   "dur": 302,
+   "language": "Mongolian (mixed)"
+  },
+  {
+   "n": 909,
+   "title": "Харанхуйн Хаанчлал",
+   "date": "",
+   "dur": 260,
+   "language": "Mongolian (mixed)"
+  }
+ ]
+}
