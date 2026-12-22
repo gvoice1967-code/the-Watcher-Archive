@@ -1,0 +1,23 @@
+{
+ "name": "Basement Studios",
+ "id": "basement",
+ "default": true,
+ "sort": "creation-date-desc",
+ "updated": "2026-12-22T17:50:44.226655+00:00",
+ "count": 2,
+ "rule": "Basement Studios reserve-account generations Ralph directed to the iPod; 6.1 previews excluded.",
+ "songs": [
+  {
+   "n": 1962,
+   "title": "Created by God",
+   "date": "2026-12-22",
+   "dur": 239
+  },
+  {
+   "n": 1961,
+   "title": "Created by God",
+   "date": "2026-12-22",
+   "dur": 289
+  }
+ ]
+}

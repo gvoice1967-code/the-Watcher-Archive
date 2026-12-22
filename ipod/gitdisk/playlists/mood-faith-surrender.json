@@ -4,10 +4,22 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T14:04:33.081906+00:00",
- "count": 509,
+ "updated": "2026-12-22T17:50:44.226655+00:00",
+ "count": 511,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1962,
+   "title": "Created by God",
+   "date": "2026-12-22",
+   "dur": 239
+  },
+  {
+   "n": 1961,
+   "title": "Created by God",
+   "date": "2026-12-22",
+   "dur": 289
+  },
   {
    "n": 1960,
    "title": "Still Being Written",

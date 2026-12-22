@@ -3,10 +3,22 @@
  "id": "ai",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-22T14:03:58.702636+00:00",
- "count": 168,
+ "updated": "2026-12-22T17:50:44.226655+00:00",
+ "count": 170,
  "rule": "All new AI-team songs from the night of 2026-12-19/20 onward; maintained daily \u2014 every new intake tagged ai:true joins automatically on rebuild.",
  "songs": [
+  {
+   "n": 1962,
+   "title": "Created by God",
+   "date": "2026-12-22",
+   "dur": 239
+  },
+  {
+   "n": 1961,
+   "title": "Created by God",
+   "date": "2026-12-22",
+   "dur": 289
+  },
   {
    "n": 1960,
    "title": "Still Being Written",
