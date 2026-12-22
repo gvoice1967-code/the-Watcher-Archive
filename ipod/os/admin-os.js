@@ -23,13 +23,14 @@ let saveT=0,restored=false;
 function saveState(force){try{if(!queue.length)return;const now=Date.now();if(!force&&now-saveT<5000)return;saveT=now;
  const d=(typeof deck==='function')?deck():null;
  store.set('saveState',{v:1,queue:queue.map(s=>s.n),qi:qi,time:d&&isFinite(d.currentTime)?d.currentTime:0,
-  screen:screen,curPlId:curPlId,activePl:activePl,hist:(typeof hist!=='undefined'?hist.slice(-50):[]),shuffle:shuffle,loop:loop,at:now})}catch(e){}}
+  screen:screen,curPlId:curPlId,activePl:activePl,hist:(typeof hist!=='undefined'?hist.slice(-50):[]),recent:(typeof recentPlays!=='undefined'?recentPlays.slice(-30):[]),shuffle:shuffle,loop:loop,at:now})}catch(e){}}
 function restoreState(){if(restored||!songs.length)return false;const st=store.get('saveState',null);
  if(!st||!Array.isArray(st.queue)||!st.queue.length)return false;
  const byN={};songs.forEach(s=>byN[s.n]=s);const q=st.queue.map(n=>byN[n]).filter(Boolean);
  if(!q.length)return false;queue=q;qi=Math.max(0,Math.min(q.length-1,st.qi|0));
  if(typeof st.shuffle==='boolean')shuffle=st.shuffle;if(st.loop)loop=st.loop;
  if(Array.isArray(st.hist)&&typeof hist!=='undefined')hist=st.hist.filter(x=>x>=0&&x<q.length);
+ if(Array.isArray(st.recent))recentPlays=st.recent.filter(n=>byN[n]).slice(-30);
  curPlId=st.curPlId||null;if(typeof st.activePl==='string'&&st.activePl)activePl=st.activePl;screen='menu';sel=0; /* start at menu: saved screen ignored on startup */
  restored=true;const s=queue[qi];
  /* preload paused at saved time, never autoplay */
@@ -400,6 +401,8 @@ function heard(sec){if(!cur)return;sec=sec||0;
   var need=cur.dur&&cur.dur<60?cur.dur/2:30;
   if(!cur.counted&&cur.heard>=need){cur.counted=true;
     state.localPlays[cur.song]=(state.localPlays[cur.song]||0)+1;save(state);
+    try{if(window.HouseCounts)HouseCounts.bumpCount(cur.song,'plays',1);
+    window.dispatchEvent(new CustomEvent('house-play-counted',{detail:{song:cur.song}}))}catch(e){}
     queue('qualified_play',cur.song);}
   if(!cur.completed&&cur.dur&&cur.heard>=cur.dur*0.9){cur.completed=true;queue('song_completed',cur.song);}}
 function toggle(mapName,typeOn,typeOff,song){
@@ -431,18 +434,29 @@ window.HouseCounts={
      playback. */
   _counts:null,_countsAt:0,
   countsFor:function(song){var c=this._counts;
-    if(c)return{loves:c.loves[song]||0,sick:c.sick[song]||0,known:true};
-    return{loves:state.loved[song]?1:0,sick:state.sick[song]?1:0,known:false}},
+    if(c)return{loves:c.loves[song]||0,sick:c.sick[song]||0,known:true,
+      plays:(c.plays&&song in c.plays)?c.plays[song]:null,
+      local:state.localPlays[song]||0};
+    return{loves:state.loved[song]?1:0,sick:state.sick[song]?1:0,known:false,
+      plays:null,local:state.localPlays[song]||0}},
+  /* Play-count label for Now Playing (Ralph 2026-12-22): community
+     qualified plays when the summary knows this song, this device's
+     own count beside it; local-only wording when it does not. */
+  playLabel:function(song){var c=this.countsFor(song);
+    var here=c.local+' here';
+    if(c.plays==null)return c.local+(c.local===1?' play':' plays')+' here';
+    return c.plays+(c.plays===1?' play':' plays')+(c.local?' \u00b7 '+here:'')},
   bumpCount:function(song,kind,delta){if(state.consent!=='in'||!this._counts)return;
-    var m=this._counts[kind];m[song]=Math.max(0,(m[song]||0)+delta)},
+    var m=this._counts[kind];if(!m)return;m[song]=Math.max(0,(m[song]||0)+delta)},
   refreshCounts:function(done){var self=this;
     if(!ENDPOINT||Date.now()-this._countsAt<60000)return;
     this._countsAt=Date.now();
     this.summary().then(function(d){if(!d||!d.ok)return;
-      var loves={},sick={};
+      var loves={},sick={},plays={};
       (d.mostLoved||[]).forEach(function(x){loves[x.song]=x.loves});
       (d.needsAttention||[]).forEach(function(x){sick[x.song]=x.sick});
-      self._counts={loves:loves,sick:sick};if(done)done()})
+      (d.mostPlayed||[]).forEach(function(x){plays[x.song]=x.plays});
+      self._counts={loves:loves,sick:sick,plays:plays};if(done)done()})
     .catch(function(){})},
   localPlays:function(song){return state.localPlays[song]||0},
   pending:function(){return state.outbox.length},
@@ -461,6 +475,8 @@ flush();
    Now the graph connects inside the tap, BEFORE src is set, on every play;
    there is no permanent plain-deck kill (all song hosts serve CORS *), and
    EQ toggle/slider moves build/resume the graph and apply gains live. */
+window.addEventListener('house-play-counted',e=>{const el=$('#playCount');const s=queue[qi];
+ if(el&&s&&e.detail&&e.detail.song===s.n)el.textContent='\u25b6 '+HouseCounts.playLabel(s.n)});
 let AC=null,analyser=null,bands=[],graphDone=false,eqLive=false,playSeq=0,gainNode=null,vol=store.get('vol',1),hist=[],failStreak=0;
 if(!(vol>0&&vol<=1))vol=1; /* rc21: a stored 0 from wheel spins must not silently mute every future session */
 function applyVol(){if(gainNode&&AC)gainNode.gain.setTargetAtTime(vol,AC.currentTime,0.015);try{auBg.volume=vol}catch(e){}}
@@ -708,7 +724,7 @@ async function demoUrl(s){if(s._url)return s._url;
 function playVideoAt(i){playAt(i,true)} /* rc24: video is the display, no mode */
 function setErr(x){const e=$('#err');if(e)e.textContent=x}
 async function playAt(i,auto=false,stay=false){if(!(document.hidden&&bgAudio))unlockAudio();if(!queue.length)return;if(!stay)failStreak=0;
- qi=(i+queue.length)%queue.length;saveState(true);
+ qi=(i+queue.length)%queue.length;notePlay(queue[qi]);saveState(true);
  const s=queue[qi],seq=++playSeq;wantPlay=true;retries=0;if(!stay)screen='now';if(screen==='now')render();
  setErr('Loading…');
  const start=Date.now();if(!window._playLoad){window._playLoad=true;setLoading(true)}
@@ -743,8 +759,52 @@ function toggle(){const d=deck();if(route==='fg')unlockAudio();if(!d.src){playAt
  else{wantPlay=false;playSeq++;clearTimeout(loadTimer);d.pause();playing=false;saveState(true);if(pendingSourceLoad){pendingSourceLoad=false;load()}}
  if('mediaSession'in navigator)navigator.mediaSession.playbackState=playing?'playing':'paused';
  syncPlayBtn()}
+/* shuffle-spacing (Ralph 2026-12-22): shuffle never plays lyrically
+   similar songs or variants within 10 plays of each other. Similarity
+   from catalog fields (index carries no lyrics): same variant group,
+   same normalized title core, title-core containment (mashups), or
+   title-token Jaccard >= 0.5 with 2+ shared content words. Candidate
+   similar to any of the last 10 plays is excluded (10 intervening
+   plays before a similar song returns); tiny all-variant queues relax
+   the window one play at a time instead of stalling. */
+var recentPlays=[];
+function notePlay(s){if(!s||s.n==null)return;
+ if(recentPlays[recentPlays.length-1]!==s.n)recentPlays.push(s.n);
+ if(recentPlays.length>50)recentPlays.splice(0,recentPlays.length-50)}
+function titleCore(t){return String(t||'').toLowerCase()
+ .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+ .replace(/\([^)]*\)/g,' ').replace(/\[[^\]]*\]/g,' ')
+ .replace(/\bv6(\.1)?\b/g,' ').replace(/\btake\s*\d+\b/g,' ')
+ .replace(/\b(remastered|remaster|cover|mashup|version|strict source)\b/g,' ')
+ .replace(/[^a-z0-9\u00c0-\u024f\u0400-\u04ff]+/g,' ')
+ .replace(/\s+/g,' ').trim()}
+function lyricKeys(s){const k=new Set();if(!s)return k;
+ const g=String(s.group||'').split('--')[0].trim();if(g)k.add('g:'+g);
+ [s.exactTitle,s.title].forEach(t=>{const c=titleCore(t);if(c)k.add('t:'+c)});
+ return k}
+function titleTokens(s){const stop=new Set(['the','a','an','and','of','to','in','on','is','it','i','my','me','you','yew','for','with','at','by']);
+ return new Set(titleCore(s&&(s.exactTitle||s.title)).split(' ')
+  .filter(w=>w.length>1&&!stop.has(w)))}
+function songsSimilar(a,b){if(!a||!b)return false;if(a.n!=null&&a.n===b.n)return true;
+ const ka=lyricKeys(a);for(const k of lyricKeys(b))if(ka.has(k))return true;
+ const ca=titleCore(a.exactTitle||a.title),cb=titleCore(b.exactTitle||b.title);
+ if(ca.length>=8&&cb.length>=8&&(ca.includes(cb)||cb.includes(ca)))return true;
+ const ta=titleTokens(a),tb=titleTokens(b);if(!ta.size||!tb.size)return false;
+ let shared=0;ta.forEach(w=>{if(tb.has(w))shared++});
+ return shared>=2&&shared/(ta.size+tb.size-shared)>=0.5}
+function pickShuffleIndex(){if(queue.length<2)return qi;
+ const byN={};songs.forEach(s=>byN[s.n]=s);queue.forEach(s=>{if(s&&s.n!=null&&!byN[s.n])byN[s.n]=s});
+ let recent=recentPlays.slice(-10).map(n=>byN[n]).filter(Boolean);
+ if(queue[qi]&&!recent.some(s=>s.n===queue[qi].n))recent.push(queue[qi]);
+ for(let gap=10;gap>=0;gap--){
+  const blocked=recent.slice(-gap);
+  const cand=[];
+  for(let i=0;i<queue.length;i++){if(i===qi)continue;
+   if(!blocked.some(r=>songsSimilar(queue[i],r)))cand.push(i)}
+  if(cand.length)return cand[Math.floor(Math.random()*cand.length)]}
+ return (qi+1)%queue.length}
 function next(auto=false,stay=false){if(loop==='song'&&auto){const d=deck();d.currentTime=0;try{const s=queue[qi];if(s)HouseCounts.start(s.n,s.dur||d.duration||0)}catch(e){}playing=true;d.play().catch(()=>{playing=false;syncPlayBtn()});syncPlayBtn();return}
- let n;if(shuffle&&queue.length>1){do{n=Math.floor(Math.random()*queue.length)}while(n===qi);hist.push(qi);if(hist.length>200)hist.shift()}
+ let n;if(shuffle&&queue.length>1){n=pickShuffleIndex();hist.push(qi);if(hist.length>200)hist.shift()}
  else n=qi+1;
  if(n>=queue.length){if(loop==='playlist'||!auto)n=0;else{playing=false;wantPlay=false;if('mediaSession'in navigator)navigator.mediaSession.playbackState='paused';if(screen==='now')render();return}}
  playAt(n,true,stay||screen!=='now')}
@@ -890,7 +950,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   const showVid=true; /* rc24 (Ralph): video is the Now Playing display itself, both twins; no Video/Music option. Public locked limits unchanged (demos only until unlock; canvas renders from cover art, gitdisk video recipes stay admin). */
   const hc=HouseCounts.countsFor(s.n);
   v.innerHTML=`<div class="nowWrap"><div class="artWrap">${showVid?'<canvas id="vid" width="640" height="360"></canvas>':(s.cover?`<img id="cover" src="${s.cover}" alt="">`:'<div id="coverPh">FLOGGING<br>MARS</div>')}</div><div id="plBar" title="Active playlist">\u266A ${esc(activePl)} <span class="plPos">${qi+1} of ${queue.length}</span></div><div id="title">${esc(s.title)}</div>
-  <div class="fmReact left"><button id="bLove" aria-label="Love this song" class="${HouseCounts.isLoved(s.n)?'on':''}">${HouseCounts.isLoved(s.n)?'\u2764 Loved':'\u2764 Love'} ${hc.loves}</button></div><div class="fmReact right"><button id="bSick" aria-label="Report a problem with this song" class="${HouseCounts.isSick(s.n)?'sickOn':''}">\u{1F922} ${hc.sick}</button></div><div id="sub">${esc(s.date||'')} ${s.demo?'· Demo · ':''}Vol ${Math.round(vol*100)}%</div>
+  <div class="fmReact left"><button id="bLove" aria-label="Love this song" class="${HouseCounts.isLoved(s.n)?'on':''}">${HouseCounts.isLoved(s.n)?'\u2764 Loved':'\u2764 Love'} ${hc.loves}</button></div><div class="fmReact right"><button id="bSick" aria-label="Report a problem with this song" class="${HouseCounts.isSick(s.n)?'sickOn':''}">\u{1F922} ${hc.sick}</button></div><div id="sub">${esc(s.date||'')} ${s.demo?'· Demo · ':''}<span id="playCount" title="Qualified plays: community total when known, plus plays on this iPod">\u25b6 ${HouseCounts.playLabel(s.n)}</span> · Vol ${Math.round(vol*100)}%</div>
   ${vizOn?'<canvas id="viz" width="640" height="144" title="Tap to change visualizer style"></canvas>':''}
   <div id="prog"><div id="fill" style="width:${au.duration?Math.min(100,au.currentTime/au.duration*100):0}%"></div></div><div id="times"><span id="tcur">${fmt(au.currentTime||0)}</span><span id="trem">-${fmt(Math.max(0,(au.duration||s.dur||0)-(au.currentTime||0)))}</span></div>
   <div class="tgls"><button id="bSh" class="${shuffle?'on':''}">Shuffle</button>
