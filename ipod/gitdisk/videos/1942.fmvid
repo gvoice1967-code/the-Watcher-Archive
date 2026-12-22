@@ -1,0 +1,19 @@
+{
+ "n": 1942,
+ "title": "Bless Your Soul",
+ "date": "2026-12-21",
+ "dur": 256,
+ "audio": "https://xtools.questloops.com/api/suno/audio/8fddc7ae-14de-4923-aa9f-107e98203957",
+ "cover": "https://cdn2.suno.ai/image_large_8fddc7ae-14de-4923-aa9f-107e98203957.jpeg",
+ "suno": "https://suno.com/song/8fddc7ae-14de-4923-aa9f-107e98203957",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": "Bless Your Soul"
+ }
+}

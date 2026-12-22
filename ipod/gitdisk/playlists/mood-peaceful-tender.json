@@ -4,10 +4,22 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T14:48:23.042165+00:00",
- "count": 294,
+ "updated": "2026-12-22T00:38:18.775895+00:00",
+ "count": 296,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1942,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 256
+  },
+  {
+   "n": 1941,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 234
+  },
   {
    "n": 1930,
    "title": "One Side Ice One Side Fire",
@@ -154,13 +166,13 @@
   },
   {
    "n": 1902,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 257
   },
   {
    "n": 1901,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 250
   },
@@ -280,25 +292,25 @@
   },
   {
    "n": 1878,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 233
   },
   {
    "n": 1877,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 247
   },
   {
    "n": 1876,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 255
   },
   {
    "n": 1875,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 252
   },
@@ -1462,7 +1474,7 @@
   },
   {
    "n": 82,
-   "title": "When September Ends …",
+   "title": "When September Ends \u2026",
    "date": "2026-10-02",
    "dur": null
   },
@@ -1726,7 +1738,7 @@
   },
   {
    "n": 1044,
-   "title": "One Life Event…",
+   "title": "One Life Event\u2026",
    "date": "2025-09-30",
    "dur": 132
   },

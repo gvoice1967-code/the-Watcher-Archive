@@ -4,10 +4,22 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T06:12:32.130807+00:00",
- "count": 274,
+ "updated": "2026-12-22T00:38:18.775895+00:00",
+ "count": 276,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1942,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 256
+  },
+  {
+   "n": 1941,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 234
+  },
   {
    "n": 1928,
    "title": "Merry Christmas, Family Mine",
@@ -622,7 +634,7 @@
   },
   {
    "n": 1645,
-   "title": "(Scatter… scatter…) x Home in the… x rHowse (Mashup)",
+   "title": "(Scatter\u2026 scatter\u2026) x Home in the\u2026 x rHowse (Mashup)",
    "date": "2026-12-19",
    "dur": 156
   },
@@ -700,13 +712,13 @@
   },
   {
    "n": 1565,
-   "title": "Gesù Bambino",
+   "title": "Ges\u00f9 Bambino",
    "date": "2026-12-17",
    "dur": 237
   },
   {
    "n": 1564,
-   "title": "Gesù Bambino",
+   "title": "Ges\u00f9 Bambino",
    "date": "2026-12-17",
    "dur": 252
   },
@@ -1534,19 +1546,19 @@
   },
   {
    "n": 232,
-   "title": "Yo, sanidad y resurrección connected tig",
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
    "date": "2026-02-08",
    "dur": null
   },
   {
    "n": 231,
-   "title": "Yo, sanidad y resurrección connected tig",
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
    "date": "2026-02-08",
    "dur": null
   },
   {
    "n": 230,
-   "title": "Yo, sanidad y resurrección connected tig",
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
    "date": "2026-02-08",
    "dur": null
   },

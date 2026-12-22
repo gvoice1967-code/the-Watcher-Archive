@@ -4,10 +4,22 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-21T06:12:32.130807+00:00",
- "count": 145,
+ "updated": "2026-12-22T00:38:18.775895+00:00",
+ "count": 147,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 1942,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 256
+  },
+  {
+   "n": 1941,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 234
+  },
   {
    "n": 1928,
    "title": "Merry Christmas, Family Mine",
@@ -262,13 +274,13 @@
   },
   {
    "n": 1157,
-   "title": "HO HO HO—WRONG! (Cover)",
+   "title": "HO HO HO\u2014WRONG! (Cover)",
    "date": "2026-11-26",
    "dur": 252
   },
   {
    "n": 1156,
-   "title": "HO HO HO—WRONG! (Cover)",
+   "title": "HO HO HO\u2014WRONG! (Cover)",
    "date": "2026-11-26",
    "dur": 249
   },
@@ -604,7 +616,7 @@
   },
   {
    "n": 220,
-   "title": "No label… no system…",
+   "title": "No label\u2026 no system\u2026",
    "date": "2026-03-23",
    "dur": null
   },
@@ -850,13 +862,13 @@
   },
   {
    "n": 912,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 305
   },
   {
    "n": 911,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 317
   },

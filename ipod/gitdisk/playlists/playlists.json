@@ -1,6 +1,6 @@
 {
  "name": "FLOGGING MARS default playlists",
- "updated": "2026-12-21T14:48:23.042165+00:00",
+ "updated": "2026-12-22T00:38:18.775895+00:00",
  "playlists": [
   {
    "id": "newest-10",
@@ -14,7 +14,7 @@
    "id": "ai",
    "name": "AI",
    "default": true,
-   "count": 148,
+   "count": 150,
    "file": "playlists/ai.json",
    "category": "default"
   },
@@ -30,7 +30,7 @@
    "id": "not-christmas",
    "name": "Not Christmas",
    "default": true,
-   "count": 586,
+   "count": 588,
    "file": "playlists/not-christmas.json",
    "category": "default"
   },
@@ -39,7 +39,7 @@
    "name": "Praise & Worship",
    "default": true,
    "category": "genre",
-   "count": 304,
+   "count": 306,
    "file": "playlists/genre-praise-worship.json"
   },
   {
@@ -55,7 +55,7 @@
    "name": "Plunderfunk & Collage",
    "default": true,
    "category": "genre",
-   "count": 274,
+   "count": 276,
    "file": "playlists/genre-plunderfunk-collage.json"
   },
   {
@@ -71,7 +71,7 @@
    "name": "Soul, Blues & Funk",
    "default": true,
    "category": "genre",
-   "count": 245,
+   "count": 247,
    "file": "playlists/genre-soul-blues-funk.json"
   },
   {
@@ -79,7 +79,7 @@
    "name": "Metal & Industrial",
    "default": true,
    "category": "genre",
-   "count": 145,
+   "count": 147,
    "file": "playlists/genre-metal-industrial.json"
   },
   {
@@ -87,7 +87,7 @@
    "name": "Hip-Hop & Spoken",
    "default": true,
    "category": "genre",
-   "count": 175,
+   "count": 177,
    "file": "playlists/genre-hiphop-spoken.json"
   },
   {
@@ -95,7 +95,7 @@
    "name": "Electronic & Dance",
    "default": true,
    "category": "genre",
-   "count": 149,
+   "count": 151,
    "file": "playlists/genre-electronic-dance.json"
   },
   {
@@ -135,7 +135,7 @@
    "name": "Peaceful & Tender",
    "default": true,
    "category": "mood",
-   "count": 294,
+   "count": 296,
    "file": "playlists/mood-peaceful-tender.json"
   },
   {
@@ -143,7 +143,7 @@
    "name": "Hope & Mercy",
    "default": true,
    "category": "mood",
-   "count": 283,
+   "count": 285,
    "file": "playlists/mood-hope-mercy.json"
   },
   {
@@ -151,7 +151,7 @@
    "name": "Faith & Surrender",
    "default": true,
    "category": "mood",
-   "count": 495,
+   "count": 497,
    "file": "playlists/mood-faith-surrender.json"
   },
   {
@@ -167,7 +167,7 @@
    "name": "Reflection & Healing",
    "default": true,
    "category": "mood",
-   "count": 250,
+   "count": 252,
    "file": "playlists/mood-reflection-healing.json"
   },
   {
@@ -175,7 +175,7 @@
    "name": "Fun & Playful",
    "default": true,
    "category": "mood",
-   "count": 259,
+   "count": 261,
    "file": "playlists/mood-fun-playful.json"
   },
   {
@@ -183,7 +183,7 @@
    "name": "Wonder & Night Sky",
    "default": true,
    "category": "mood",
-   "count": 245,
+   "count": 247,
    "file": "playlists/mood-wonder-night-sky.json"
   },
   {

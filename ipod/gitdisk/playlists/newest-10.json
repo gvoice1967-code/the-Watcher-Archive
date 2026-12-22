@@ -3,9 +3,21 @@
  "id": "newest-10",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-21T14:48:23.042165+00:00",
+ "updated": "2026-12-22T00:38:18.775895+00:00",
  "count": 10,
  "songs": [
+  {
+   "n": 1942,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 256
+  },
+  {
+   "n": 1941,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 234
+  },
   {
    "n": 1930,
    "title": "One Side Ice One Side Fire",
@@ -53,18 +65,6 @@
    "title": "When the Room Gets Quiet (Strict Source)",
    "date": "2026-12-21",
    "dur": 254
-  },
-  {
-   "n": 1922,
-   "title": "Orbit of Mercy",
-   "date": "2026-12-20",
-   "dur": 232
-  },
-  {
-   "n": 1921,
-   "title": "Orbit of Mercy",
-   "date": "2026-12-20",
-   "dur": 252
   }
  ]
 }
