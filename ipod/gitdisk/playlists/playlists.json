@@ -1,6 +1,6 @@
 {
  "name": "FLOGGING MARS default playlists",
- "updated": "2026-12-23T04:19:54.450018+00:00",
+ "updated": "2026-12-23T04:27:35.387032+00:00",
  "playlists": [
   {
    "id": "newest-10",
@@ -14,7 +14,7 @@
    "id": "basement",
    "name": "Basement Studios",
    "default": true,
-   "count": 59,
+   "count": 60,
    "file": "playlists/basement.json",
    "category": "default"
   },
@@ -22,7 +22,7 @@
    "id": "ai",
    "name": "AI",
    "default": true,
-   "count": 227,
+   "count": 228,
    "file": "playlists/ai.json",
    "category": "default"
   },
@@ -38,7 +38,7 @@
    "id": "not-christmas",
    "name": "Not Christmas",
    "default": true,
-   "count": 625,
+   "count": 626,
    "file": "playlists/not-christmas.json",
    "category": "default"
   },
@@ -55,7 +55,7 @@
    "name": "One Version — Set 1",
    "default": true,
    "category": "default",
-   "count": 438,
+   "count": 439,
    "file": "playlists/one-version-1.json"
   },
   {
@@ -175,7 +175,7 @@
    "name": "More House Songs",
    "default": true,
    "category": "genre",
-   "count": 134,
+   "count": 135,
    "file": "playlists/genre-more-house-songs.json"
   },
   {
@@ -247,7 +247,7 @@
    "name": "Everyday Listening",
    "default": true,
    "category": "mood",
-   "count": 126,
+   "count": 127,
    "file": "playlists/mood-everyday-listening.json"
   }
  ]

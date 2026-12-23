@@ -3,11 +3,11 @@
  "model": "FM-POD-1",
  "os": "3.0.0-rc38",
  "build": "rc38-20261219-clean-resume",
- "updated": "2026-12-23T04:19:54.450018+00:00",
- "count": 997,
+ "updated": "2026-12-23T04:27:35.387032+00:00",
+ "count": 998,
  "videos": {
   "folder": "gitdisk/videos",
-  "count": 997,
+  "count": 998,
   "access": "admin",
   "kind": "generated",
   "note": "One video per MP3; rc27 one device, playback screen is the video, no visualizer inside it, only one main visualizer; pulse glow to music. Recipes admin access; public canvas renders from cover art, locked demos only until unlock."
@@ -83,6 +83,33 @@
   "note": "Default playlists: Newest 10 dynamic in OS; Basement Studios, AI, Christmas, Not Christmas; World (foreign-language lyrics), One Version Sets 1-5, plus genre and mood lists selectable under Playlists > Genres / Moods, loaded on demand."
  },
  "songs": [
+  {
+   "n": 2020,
+   "title": "无标题曲",
+   "exactTitle": "无标题曲",
+   "group": "untitled--2026-12-22",
+   "take": 1,
+   "takes": 1,
+   "variant": [
+    "basement-studios"
+   ],
+   "date": "2026-12-22",
+   "dateUnknown": false,
+   "dur": 199,
+   "cover": "https://cdn1.suno.ai/image_large_44d04a7f-1d3b-4919-8a9a-4b18031e0d2e.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/44d04a7f-1d3b-4919-8a9a-4b18031e0d2e",
+   "suno": "https://suno.com/song/44d04a7f-1d3b-4919-8a9a-4b18031e0d2e",
+   "christmas": false,
+   "ai": true,
+   "video": {
+    "file": "videos/2020.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
   {
    "n": 2019,
    "title": "Come Home Anyway",
