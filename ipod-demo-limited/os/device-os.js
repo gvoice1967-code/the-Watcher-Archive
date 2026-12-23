@@ -1608,3 +1608,165 @@ load();
   count.textContent='\u23f3 '+d+'d '+pad(Math.floor(s%86400/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60)+' left';};
  tick();setInterval(tick,1000);
 }catch(e){}})();
+
+/* ===== TV mode (Ralph 2026-12-22): Amazon Fire TV / Silk display =====
+   Additive only: ?tv=1 or Silk/Fire TV UA turns it on, ?tv=0 forces
+   off, everything else returns here and the phone/desktop design is
+   untouched. Widest layout, remote D-pad + visible scroll rail. */
+(function fmTvMode(){
+ try{
+  var q=new URLSearchParams(location.search),tv=q.get('tv');
+  var ua=navigator.userAgent||'';
+  var isTv=tv==='1'||tv==='true'||
+   (tv!=='0'&&/Silk|Fire ?TV|AFT[A-Z0-9]{2,}|AmazonWebAppPlatform|BRAVIA|SmartTV|Web0S|Tizen/i.test(ua));
+  if(!isTv)return;
+  document.documentElement.classList.add('tv');
+  var st=document.createElement('style');st.id='fmTvStyle';
+  st.textContent=[
+  'html.tv #wrap{padding:0}',
+  'html.tv #pod{width:100vw;height:100vh;height:100svh;max-width:none;max-height:none;border-radius:0;padding:26px 118px 22px 34px;display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:minmax(0,1fr) auto;column-gap:34px}',
+  'html.tv #pod:before{border-radius:0;inset:0}',
+  'html.tv #lcd{grid-column:1;grid-row:1/3;border-radius:18px}',
+  'html.tv #wheel{grid-column:2;grid-row:1;width:min(280px,24vw);margin:auto}',
+  'html.tv #engrave{grid-column:2;grid-row:2;font-size:13px;margin:0 0 6px}',
+  'html.tv #bar{height:52px;padding:10px 20px;font-size:19px}',
+  'html.tv #srcBar{font-size:16px;padding:4px 14px}',
+  'html.tv #view{padding:20px 30px}',
+  'html.tv h3,html.tv .menuTitle{font-size:36px;margin-bottom:14px}',
+  'html.tv .row{font-size:27px;height:74px;padding:10px 20px;border-radius:12px}',
+  'html.tv .row small{font-size:21px}',
+  'html.tv .menu{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;grid-template-rows:repeat(4,minmax(64px,1fr))}',
+  'html.tv .menu .row{font-size:31px;min-height:64px;border-radius:12px;background-color:rgba(255,255,255,.03)}',
+  'html.tv .menu .chev{font-size:34px}',
+  'html.tv .listWin{overflow-y:auto;overflow-x:hidden;scrollbar-width:auto;scrollbar-color:#c81e1e #14181f;touch-action:pan-y}',
+  'html.tv .listWin::-webkit-scrollbar{width:16px;display:block}',
+  'html.tv .listWin::-webkit-scrollbar-track{background:#14181f}',
+  'html.tv .listWin::-webkit-scrollbar-thumb{background:linear-gradient(#c81e1e,#8f1414);border-radius:8px}',
+  'html.tv .settingsFit,html.tv .aboutFit{font-size:22px}',
+  'html.tv .settingsFit label{min-height:64px;font-size:23px}',
+  'html.tv button.act,html.tv .settingsFit button.act,html.tv input{min-height:64px;font-size:23px;border-radius:14px}',
+  'html.tv .vizstyles button{min-height:64px;font-size:21px}',
+  'html.tv .plTools button,html.tv .tgls button{min-height:68px;font-size:23px;border-radius:14px}',
+  'html.tv .plHint{font-size:20px}',
+  'html.tv #sortSel{font-size:21px;padding:12px 40px 12px 20px}',
+  'html.tv #title{font-size:38px}',
+  'html.tv #sub{font-size:21px}',
+  'html.tv #plBar{height:36px;font-size:19px;padding:0 20px}',
+  'html.tv #times{font-size:19px}',
+  'html.tv #cover,html.tv #coverPh{max-width:min(440px,100%);max-height:440px}',
+  'html.tv #viz{height:84px}',
+  'html.tv .fmReact button{min-height:60px;font-size:23px;padding:8px 20px}',
+  'html.tv #verse{font-size:30px;max-width:min(80%,900px);padding:22px 30px}',
+  'html.tv .bootMeta{font-size:17px}html.tv .bootHint{font-size:18px}',
+  'html.tv :focus{outline:5px solid #fff!important;outline-offset:3px;box-shadow:0 0 0 9px rgba(200,30,30,.85),0 0 34px rgba(255,45,45,.8)!important}',
+  'html.tv .row.sel{outline:4px solid #fff;outline-offset:-4px}',
+  '#fmTvRail{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:12px}',
+  '#fmTvRail button{width:76px;height:76px;border-radius:18px;border:2px solid #3a4454;background:rgba(18,22,30,.94);color:#fff;font-size:30px;font-weight:800;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.7)}',
+  '#fmTvRail button:active{background:linear-gradient(#c81e1e,#8f1414)}',
+  '#fmTvHint{position:fixed;left:50%;bottom:8px;transform:translateX(-50%);z-index:50;color:#a9b4c6;font-size:16px;font-weight:600;letter-spacing:.04em;background:rgba(10,13,20,.72);padding:5px 16px;border-radius:999px;pointer-events:none;white-space:nowrap}'
+  ].join('\n');
+  document.head.appendChild(st);
+
+  /* Visible scroll controls, focusable by remote. */
+  var rail=document.createElement('div');rail.id='fmTvRail';
+  rail.setAttribute('aria-label','TV scroll controls');
+  [['pageUp','\u23EB','Page up'],['up','\u25B2','Scroll up'],
+   ['down','\u25BC','Scroll down'],['pageDown','\u23EC','Page down'],
+   ['back','\u21A9','Back']].forEach(function(c){
+    var b=document.createElement('button');b.type='button';
+    b.dataset.tvAct=c[0];b.textContent=c[1];b.title=c[2];
+    b.setAttribute('aria-label',c[2]);rail.appendChild(b)});
+  document.body.appendChild(rail);
+  var hint=document.createElement('div');hint.id='fmTvHint';
+  hint.textContent='Remote: \u2191\u2193\u2190\u2192 move \u00B7 Enter select \u00B7 Back goes back \u00B7 scroll rail on the right';
+  document.body.appendChild(hint);
+  setTimeout(function(){hint.style.display='none'},9000);
+
+  var pageStep=function(){return 10};
+  function act(a){
+    if(a==='up')moveSel(-1);else if(a==='down')moveSel(1);
+    else if(a==='pageUp')moveSel(-pageStep());
+    else if(a==='pageDown')moveSel(pageStep());
+    else if(a==='back')menuBack();
+  }
+  rail.addEventListener('click',function(e){
+    var b=e.target.closest('button[data-tv-act]');if(b)act(b.dataset.tvAct)});
+
+  function focusables(){
+    var els=[].slice.call(document.querySelectorAll(
+      '#view button:not([disabled]),#view input,#view select,#view label input,#wheel button,#fmTvRail button'));
+    var rows=[].slice.call(document.querySelectorAll('#view .row'));
+    return rows.concat(els).filter(function(el){
+      var r=el.getBoundingClientRect();
+      return r.width>0&&r.height>0&&getComputedStyle(el).visibility!=='hidden'});
+  }
+  function spatial(dir){
+    var cur=document.activeElement;
+    var list=focusables();if(!list.length)return;
+    if(!cur||list.indexOf(cur)<0){
+      var selRow=document.querySelector('#view .row.sel')||list[0];
+      selRow.focus();return}
+    var r=cur.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+    var best=null,bestScore=1e18;
+    list.forEach(function(el){if(el===cur)return;
+      var b=el.getBoundingClientRect(),x=b.left+b.width/2,y=b.top+b.height/2;
+      var dx=x-cx,dy=y-cy,primary,secondary;
+      if(dir==='right'){if(dx<8)return;primary=dx;secondary=Math.abs(dy)}
+      else if(dir==='left'){if(dx>-8)return;primary=-dx;secondary=Math.abs(dy)}
+      else if(dir==='down'){if(dy<8)return;primary=dy;secondary=Math.abs(dx)}
+      else{if(dy>-8)return;primary=-dy;secondary=Math.abs(dx)}
+      var score=primary+secondary*2.2;
+      if(score<bestScore){bestScore=score;best=el}});
+    if(best)best.focus();
+  }
+  function isControl(el){
+    return el&&el.closest&&!!el.closest('button,input,select,textarea,#fmTvRail')}
+
+  document.addEventListener('keydown',function(e){
+    var k=e.key,code=e.keyCode||e.which;
+    var inField=e.target.closest&&e.target.closest('input,select,textarea');
+    if(k==='Escape'||k==='BrowserBack'||k==='GoBack'||code===461||code===10009||
+       (k==='Backspace'&&!inField)){
+      e.preventDefault();e.stopPropagation();menuBack();return}
+    if(k==='MediaPlayPause'||code===179){e.preventDefault();toggle();return}
+    if(k==='MediaTrackNext'||code===176){e.preventDefault();next(false,screen!=='now');return}
+    if(k==='MediaTrackPrevious'||code===177){e.preventDefault();prevTrack();return}
+    if(inField)return; /* typing / native select arrows stay native */
+    if(k==='PageDown'){e.preventDefault();e.stopPropagation();moveSel(pageStep())}
+    else if(k==='PageUp'){e.preventDefault();e.stopPropagation();moveSel(-pageStep())}
+    else if(k==='Home'){e.preventDefault();e.stopPropagation();moveSel(-100000)}
+    else if(k==='End'){e.preventDefault();e.stopPropagation();moveSel(100000)}
+    else if(k==='ArrowRight'){e.preventDefault();e.stopPropagation();spatial('right')}
+    else if(k==='ArrowLeft'){e.preventDefault();e.stopPropagation();spatial('left')}
+    else if(k==='ArrowDown'||k==='ArrowUp'){
+      if(isControl(document.activeElement)){
+        e.preventDefault();e.stopPropagation();
+        spatial(k==='ArrowDown'?'down':'up')}
+      /* else existing handler moves the list selection */}
+    else if(k==='Enter'){
+      var a=document.activeElement;
+      if(a&&a.classList&&a.classList.contains('row')){
+        e.preventDefault();e.stopPropagation();a.click()}
+      else if(isControl(a)){e.stopPropagation()/* native button click */}
+    }
+  },true);
+
+  /* Rows become remote-focusable; focus follows the selection so the
+     ring is always visible, without stealing focus from controls. */
+  var view=document.getElementById('view');
+  function enhance(){
+    document.querySelectorAll('#view .row').forEach(function(r){
+      r.tabIndex=-1;r.setAttribute('role','button')});
+    var a=document.activeElement;
+    var selRow=document.querySelector('#view .row.sel');
+    if(selRow&&(!a||a===document.body||!document.contains(a)||
+       (a.classList&&a.classList.contains('row')))){
+      if(a!==selRow)selRow.focus({preventScroll:true});
+      selRow.scrollIntoView({block:'nearest'})}
+  }
+  if(view)new MutationObserver(function(){requestAnimationFrame(enhance)})
+    .observe(view,{childList:true,subtree:false});
+  enhance();
+  window.__fmTvMode=true;
+ }catch(err){/* TV layer must never break the iPod */}
+})();
