@@ -34,7 +34,7 @@ function restoreState(){if(restored||!songs.length)return false;const st=store.g
  curPlId=st.curPlId||null;if(typeof st.activePl==='string'&&st.activePl)activePl=st.activePl;screen='menu';sel=0; /* start at menu: saved screen ignored on startup */
  restored=true;const s=queue[qi];
  /* preload paused at saved time, never autoplay */
- (async()=>{try{const url=s.demo?await demoUrl(s):s.url;if(!url||playing||wantPlay)return;
+ (async()=>{try{const url=await songUrl(s);if(!url||playing||wantPlay)return;
   au.src=url;au.load();const seek=()=>{try{if(st.time>0&&(!au.duration||st.time<au.duration-1))au.currentTime=st.time}catch(e){}render()};
   au.addEventListener('loadedmetadata',seek,{once:true});setTimeout(seek,800)}catch(e){}})();
  return true}
@@ -798,12 +798,24 @@ function signOut(){if(CFG.demoUnlocked){identity='demo-unlocked';unlocked=true;t
 function unlock(announce=true){if(queue[qi]&&queue[qi].demo&&au.src){playSeq++;clearTimeout(loadTimer);au.pause();au.removeAttribute('src');au.load();playing=false;wantPlay=false}unlocked=true;const li=$('#lockIco');if(li)li.innerHTML=UNLOCK_SVG;
  if(CFG._disk)songs=CFG._disk;queue=songs.slice();qi=0;activePl='All Songs';if(announce)tip(identityLabel()+' — full library');render()}
 /* playback with 7s retry then skip/indicate */
-async function demoUrl(s){if(s._url)return s._url;
- for(const ch of s.chunks){await new Promise((res,rej)=>{const sc=document.createElement('script');
-  sc.src=SRC.base+'public/'+ch;sc.onload=res;sc.onerror=()=>{const s2=document.createElement('script');
-   s2.src=ch;s2.onload=res;s2.onerror=rej;document.head.appendChild(s2)};
-  document.head.appendChild(sc)})}
- s._url=window.FM_BUNDLED[s.n];return s._url}
+async function demoUrl(s){if(s._url)return s._url;if(s._urlP)return s._urlP;
+ s._urlP=(async()=>{window.FM_BUNDLED=window.FM_BUNDLED||{};delete window.FM_BUNDLED[s.n];
+  for(const ch of s.chunks){await new Promise((res,rej)=>{const sc=document.createElement('script');
+   sc.src=SRC.base+'public/'+ch;sc.onload=res;sc.onerror=()=>{const s2=document.createElement('script');
+    s2.src='public/'+ch;s2.onload=res;s2.onerror=rej;document.head.appendChild(s2)};
+   document.head.appendChild(sc)})}
+  const data=window.FM_BUNDLED[s.n];if(!data)throw new Error('demo chunk missing');
+  try{const b64=data.split(',')[1]||'';const bin=atob(b64);const bytes=new Uint8Array(bin.length);
+   for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+   s._url=URL.createObjectURL(new Blob([bytes],{type:'audio/mp4'}))}catch(e){s._url=data}
+  return s._url})().catch(e=>{s._urlP=null;throw e});
+ return s._urlP}
+async function songUrl(s){if(s.demo)return demoUrl(s);if(s._blobUrl)return s._blobUrl;
+ if(/xtools\.questloops\.com/.test(s.url||'')){if(s._blobP)return s._blobP;
+  s._blobP=fetch(s.url).then(r=>{if(!r.ok)throw new Error('audio '+r.status);return r.blob()})
+   .then(b=>s._blobUrl=URL.createObjectURL(b)).catch(e=>{s._blobP=null;throw e});
+  return s._blobP}
+ return s.url}
 function playVideoAt(i){playAt(i,true)} /* rc24: video is the display, no mode */
 function setErr(x){const e=$('#err');if(e)e.textContent=x}
 async function playAt(i,auto=false,stay=false){if(!(document.hidden&&bgAudio))unlockAudio();if(!queue.length)return;if(!stay)failStreak=0;
@@ -813,8 +825,8 @@ async function playAt(i,auto=false,stay=false){if(!(document.hidden&&bgAudio))un
  const start=Date.now();if(!window._playLoad){window._playLoad=true;setLoading(true)}
  const attempt=async()=>{if(seq!==playSeq)return;
   try{let el=(document.hidden&&bgAudio)?auBg:au;if(el===au&&!(await graphAudible()))el=auBg;route=el===auBg?'bg':'fg';
-   if(el===au)unlockAudio();el.crossOrigin=el===au?'anonymous':'';if(el===auBg)el.volume=vol;
-   el.src=s.demo?await demoUrl(s):s.url;if(seq!==playSeq)return;el.load();
+   if(el===au)unlockAudio();el.crossOrigin='';if(el===auBg)el.volume=vol;
+   el.src=await songUrl(s);if(seq!==playSeq)return;el.load();
    await Promise.race([el.play(),new Promise((_,rej)=>setTimeout(()=>rej(new Error('stall')),Math.max(1,7000-(Date.now()-start))))]);
    if(seq!==playSeq)return;
    if(el===au){unlockAudio();applyEq()} requestWake();playing=true;failStreak=0;setErr('');if(window._playLoad){window._playLoad=false;setLoading(false)}media(s);try{HouseCounts.start(s.n,s.dur||el.duration||0)}catch(e){}syncPlayBtn()}
@@ -1041,14 +1053,14 @@ function render(){const v=$('#view');if(!v)return;
 function renderInner(){const v=$('#view');if(!v)return;
  if(screen==='now'){const s=queue[qi]||songs[0]||{title:'No songs'};
   const showVid=true; /* rc24 (Ralph): video is the Now Playing display itself, both twins; no Video/Music option. Public locked limits unchanged (demos only until unlock; canvas renders from cover art, gitdisk video recipes stay admin). */
-  const hc=HouseCounts.countsFor(s.n);
+  const hc=HouseCounts.countsFor(s.n);const dk=deck();
   v.innerHTML=`<div class="nowWrap"><div class="artWrap">${showVid?'<canvas id="vid" width="640" height="360"></canvas>':(s.cover?`<img id="cover" src="${s.cover}" alt="">`:'<div id="coverPh">FLOGGING<br>MARS</div>')}</div><div id="plBar" title="Active playlist">\u266A ${esc(activePl)} <span class="plPos">${qi+1} of ${queue.length}</span></div><div id="title">${esc(s.title)}</div>
   <div class="fmReact left"><button id="bLove" aria-label="Love this song" class="${HouseCounts.isLoved(s.n)?'on':''}">${HouseCounts.isLoved(s.n)?'\u2764 Loved':'\u2764 Love'} ${hc.loves}</button></div><div class="fmReact right"><button id="bSick" aria-label="Nope, report a problem with this song" class="${HouseCounts.isSick(s.n)?'sickOn':''}">\u{1F922} Nope ${hc.sick}</button></div><div id="sub">${esc(s.date||'')} ${s.demo?'· Demo · ':''}<span id="playCount" title="Qualified plays: community total when known, plus plays on this iPod">\u25b6 ${HouseCounts.playLabel(s.n)}</span> · Vol ${Math.round(vol*100)}%</div>
   ${vizOn?'<canvas id="viz" width="640" height="144" title="Tap to change visualizer style"></canvas>':''}
-  <div id="prog"><div id="fill" style="width:${au.duration?Math.min(100,au.currentTime/au.duration*100):0}%"></div></div><div id="times"><span id="tcur">${fmt(au.currentTime||0)}</span><span id="trem">-${fmt(Math.max(0,(au.duration||s.dur||0)-(au.currentTime||0)))}</span></div>
+  <div id="prog"><div id="fill" style="width:${dk.duration?Math.min(100,dk.currentTime/dk.duration*100):0}%"></div></div><div id="times"><span id="tcur">${fmt(dk.currentTime||0)}</span><span id="trem">-${fmt(Math.max(0,(dk.duration||s.dur||0)-(dk.currentTime||0)))}</span></div>
   <div class="tgls"><button id="bSh" class="${shuffle?'on':''}">Shuffle</button>
   <button id="bLoop" class="${loop!=='off'?'on':''}">Loop ${loop}</button>
-  <button id="bPlay">${playing&&!au.paused?'❚❚ Pause':'▶︎ Play'}</button>
+  <button id="bPlay">${playing&&!dk.paused?'❚❚ Pause':'▶︎ Play'}</button>
   ${vizOn?`<button id="bVizStyle" title="Visualizer style">${VIZ_STYLES[vizStyle]}</button>`:''}
   <button id="bFull">Full</button><button id="bAddPl">+ Playlist</button></div><div id="err"></div></div>`;
   $('#bSh').onclick=()=>{shuffle=!shuffle;store.set('shuffle',shuffle);tip('Shuffle '+(shuffle?'on':'off'));render()};
@@ -1067,11 +1079,12 @@ function renderInner(){const v=$('#view');if(!v)return;
    else tip('Fullscreen not available')};
   HouseCounts.refreshCounts(()=>{if(screen==='now')render()});
   if(showVid)drawVideo(s);
-  $('#prog').onclick=e=>{if(au.duration){const r=e.currentTarget.getBoundingClientRect();
-   const ratio=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));
-   au.currentTime=ratio*au.duration;saveState(true);const f=$('#fill');if(f)f.style.width=(ratio*100)+'%';
-   const tc=$('#tcur');if(tc)tc.textContent=fmt(au.currentTime);
-   const tr=$('#trem');if(tr)tr.textContent='-'+fmt(au.duration-au.currentTime)}};
+  $('#prog').onclick=e=>{const d=deck();const dur=d.duration||s.dur||0;if(dur){const r=e.currentTarget.getBoundingClientRect();
+   const ratio=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));const target=ratio*dur;
+   const apply=()=>{try{d.currentTime=target}catch(err){}saveState(true);const f=$('#fill');if(f)f.style.width=(ratio*100)+'%';
+    const tc=$('#tcur');if(tc)tc.textContent=fmt(d.currentTime||target);
+    const tr=$('#trem');if(tr)tr.textContent='-'+fmt(Math.max(0,dur-(d.currentTime||target)))};
+   if(d.readyState>=1)apply();else{d.addEventListener('loadedmetadata',apply,{once:true});apply()}}};
   drawViz();return}
  if(screen==='menu'){const menuItems=[
    {label:'Now Playing',go:'now'},{label:'All Songs',go:'all'},
@@ -1515,7 +1528,7 @@ let refreshing=false;
 async function refreshPlayer(){if(refreshing||!queue.length)return;refreshing=true;
  try{const s=queue[qi],d=deck(),t=d&&isFinite(d.currentTime)?d.currentTime:0;
   saveState(true);playSeq++;clearTimeout(loadTimer);switching=false;
-  const url=s.demo?await demoUrl(s):s.url;if(!url)return;
+  const url=await songUrl(s);if(!url)return;
   [au,auBg].forEach(el=>{try{el.pause()}catch(e){}});
   route='fg';au.crossOrigin='anonymous';au.src=url;au.load();
   await new Promise(r=>{au.addEventListener('loadedmetadata',r,{once:true});setTimeout(r,1500)});
