@@ -3,9 +3,21 @@
  "id": "newest-10",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-23T04:43:02.726588+00:00",
+ "updated": "2026-12-23T05:41:31.133613+00:00",
  "count": 10,
  "songs": [
+  {
+   "n": 2025,
+   "title": "Wonderful Christmastime",
+   "date": "2026-12-23",
+   "dur": 224
+  },
+  {
+   "n": 2024,
+   "title": "Wonderful Christmastime",
+   "date": "2026-12-23",
+   "dur": 224
+  },
   {
    "n": 2023,
    "title": "RebJ26",
@@ -53,18 +65,6 @@
    "title": "Seyahtw 2",
    "date": "2026-12-22",
    "dur": 305
-  },
-  {
-   "n": 2015,
-   "title": "Seyahtw 2",
-   "date": "2026-12-22",
-   "dur": 276
-  },
-  {
-   "n": 2014,
-   "title": "Holy Ghost, Come On In",
-   "date": "2026-12-22",
-   "dur": 280
   }
  ]
 }

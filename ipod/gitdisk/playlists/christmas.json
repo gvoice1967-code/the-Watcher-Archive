@@ -3,9 +3,21 @@
  "id": "christmas",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-23T04:43:02.726588+00:00",
- "count": 372,
+ "updated": "2026-12-23T05:41:31.133613+00:00",
+ "count": 374,
  "songs": [
+  {
+   "n": 2025,
+   "title": "Wonderful Christmastime",
+   "date": "2026-12-23",
+   "dur": 224
+  },
+  {
+   "n": 2024,
+   "title": "Wonderful Christmastime",
+   "date": "2026-12-23",
+   "dur": 224
+  },
   {
    "n": 1988,
    "title": "Dew Yew Heeer What I Heeer",

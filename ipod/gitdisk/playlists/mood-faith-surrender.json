@@ -4,10 +4,22 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-23T04:43:03.294170+00:00",
- "count": 565,
+ "updated": "2026-12-23T05:41:31.978748+00:00",
+ "count": 567,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 2025,
+   "title": "Wonderful Christmastime",
+   "date": "2026-12-23",
+   "dur": 224
+  },
+  {
+   "n": 2024,
+   "title": "Wonderful Christmastime",
+   "date": "2026-12-23",
+   "dur": 224
+  },
   {
    "n": 2018,
    "title": "Fire in the Stadium",

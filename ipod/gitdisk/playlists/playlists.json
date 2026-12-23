@@ -1,6 +1,6 @@
 {
  "name": "FLOGGING MARS default playlists",
- "updated": "2026-12-23T04:43:03.294170+00:00",
+ "updated": "2026-12-23T05:41:35.381694+00:00",
  "playlists": [
   {
    "id": "newest-10",
@@ -14,7 +14,7 @@
    "id": "basement",
    "name": "Basement Studios",
    "default": true,
-   "count": 60,
+   "count": 65,
    "file": "playlists/basement.json",
    "category": "default"
   },
@@ -22,7 +22,7 @@
    "id": "ai",
    "name": "AI",
    "default": true,
-   "count": 228,
+   "count": 233,
    "file": "playlists/ai.json",
    "category": "default"
   },
@@ -30,7 +30,7 @@
    "id": "christmas",
    "name": "Christmas",
    "default": true,
-   "count": 372,
+   "count": 374,
    "file": "playlists/christmas.json",
    "category": "genre"
   },
@@ -38,7 +38,7 @@
    "id": "not-christmas",
    "name": "Not Christmas",
    "default": true,
-   "count": 626,
+   "count": 629,
    "file": "playlists/not-christmas.json",
    "category": "default"
   },
@@ -52,23 +52,23 @@
   },
   {
    "id": "one-version-1",
-   "name": "One Version \u2014 Set 1",
+   "name": "One Version — Set 1",
    "default": true,
    "category": "default",
-   "count": 442,
+   "count": 443,
    "file": "playlists/one-version-1.json"
   },
   {
    "id": "one-version-2",
-   "name": "One Version \u2014 Set 2",
+   "name": "One Version — Set 2",
    "default": true,
    "category": "default",
-   "count": 204,
+   "count": 205,
    "file": "playlists/one-version-2.json"
   },
   {
    "id": "one-version-3",
-   "name": "One Version \u2014 Set 3",
+   "name": "One Version — Set 3",
    "default": true,
    "category": "default",
    "count": 97,
@@ -76,7 +76,7 @@
   },
   {
    "id": "one-version-4",
-   "name": "One Version \u2014 Set 4",
+   "name": "One Version — Set 4",
    "default": true,
    "category": "default",
    "count": 72,
@@ -84,7 +84,7 @@
   },
   {
    "id": "one-version-5",
-   "name": "One Version \u2014 Set 5",
+   "name": "One Version — Set 5",
    "default": true,
    "category": "default",
    "count": 37,
@@ -95,7 +95,7 @@
    "name": "Praise & Worship",
    "default": true,
    "category": "genre",
-   "count": 390,
+   "count": 392,
    "file": "playlists/genre-praise-worship.json"
   },
   {
@@ -151,7 +151,7 @@
    "name": "Electronic & Dance",
    "default": true,
    "category": "genre",
-   "count": 147,
+   "count": 149,
    "file": "playlists/genre-electronic-dance.json"
   },
   {
@@ -207,7 +207,7 @@
    "name": "Faith & Surrender",
    "default": true,
    "category": "mood",
-   "count": 565,
+   "count": 567,
    "file": "playlists/mood-faith-surrender.json"
   },
   {
@@ -239,7 +239,7 @@
    "name": "Wonder & Night Sky",
    "default": true,
    "category": "mood",
-   "count": 272,
+   "count": 274,
    "file": "playlists/mood-wonder-night-sky.json"
   },
   {
