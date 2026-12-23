@@ -4,10 +4,16 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-23T04:34:12.444319+00:00",
- "count": 312,
+ "updated": "2026-12-23T04:35:30.644835+00:00",
+ "count": 313,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 2022,
+   "title": "Olive, the Other Reindeer",
+   "date": "2026-12-22",
+   "dur": 218
+  },
   {
    "n": 2021,
    "title": "Stay With Me",
