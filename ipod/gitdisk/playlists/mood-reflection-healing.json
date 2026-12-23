@@ -4,7 +4,7 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-23T04:19:46.621480+00:00",
+ "updated": "2026-12-23T04:34:12.444319+00:00",
  "count": 270,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [

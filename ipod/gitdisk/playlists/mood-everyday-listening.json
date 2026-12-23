@@ -4,13 +4,13 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-23T04:27:35.387032+00:00",
+ "updated": "2026-12-23T04:34:12.444319+00:00",
  "count": 127,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
   {
    "n": 2020,
-   "title": "无标题曲",
+   "title": "\u65e0\u6807\u9898\u66f2",
    "date": "2026-12-22",
    "dur": 199
   },
@@ -760,13 +760,13 @@
   },
   {
    "n": 912,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 305
   },
   {
    "n": 911,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 317
   }

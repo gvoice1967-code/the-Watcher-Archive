@@ -4,13 +4,13 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-23T04:27:35.387032+00:00",
+ "updated": "2026-12-23T04:34:12.444319+00:00",
  "count": 135,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
   {
    "n": 2020,
-   "title": "无标题曲",
+   "title": "\u65e0\u6807\u9898\u66f2",
    "date": "2026-12-22",
    "dur": 199
   },
@@ -664,7 +664,7 @@
   },
   {
    "n": 221,
-   "title": "No label… no system…",
+   "title": "No label\u2026 no system\u2026",
    "date": "2026-03-23",
    "dur": null
   },

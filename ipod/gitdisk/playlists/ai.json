@@ -3,10 +3,16 @@
  "id": "ai",
  "default": true,
  "sort": "creation-date-desc",
- "updated": "2026-12-23T04:27:35.387032+00:00",
- "count": 228,
+ "updated": "2026-12-23T04:34:12.131365+00:00",
+ "count": 229,
  "rule": "All new AI-team songs from the night of 2026-12-19/20 onward; maintained daily — every new intake tagged ai:true joins automatically on rebuild.",
  "songs": [
+  {
+   "n": 2021,
+   "title": "Stay With Me",
+   "date": "2026-12-22",
+   "dur": 210
+  },
   {
    "n": 2020,
    "title": "无标题曲",
