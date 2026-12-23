@@ -767,7 +767,7 @@ async function demoUrl(s){if(s._url)return s._url;if(s._urlP)return s._urlP;
    s._url=URL.createObjectURL(new Blob([bytes],{type:'audio/mp4'}))}catch(e){s._url=data}
   return s._url})().catch(e=>{s._urlP=null;throw e});
  return s._urlP}
-async function songUrl(s){if(s.demo)return demoUrl(s);if(s._blobUrl)return s._blobUrl;
+async function songUrl(s){if(s.demo||(s.chunks&&s.chunks.length))return demoUrl(s);if(s._blobUrl)return s._blobUrl;
  if(/xtools\.questloops\.com/.test(s.url||'')){if(s._blobP)return s._blobP;
   s._blobP=fetch(s.url).then(r=>{if(!r.ok)throw new Error('audio '+r.status);return r.blob()})
    .then(b=>s._blobUrl=URL.createObjectURL(b)).catch(e=>{s._blobP=null;throw e});
