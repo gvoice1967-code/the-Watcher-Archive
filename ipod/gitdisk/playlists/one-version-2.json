@@ -4,15 +4,45 @@
  "default": true,
  "category": "default",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T21:22:47.732243+00:00",
- "count": 199,
+ "updated": "2026-12-23T04:19:54.450018+00:00",
+ "count": 204,
  "rule": "Ralph 2026-12-22: one version of each song per playlist, up to five variation sets. Family = same group prefix or normalized title core; newest take in Set 1, second newest in Set 2, through fifth newest in Set 5. Older takes remain in the full catalog only.",
  "songs": [
   {
-   "n": 1999,
+   "n": 2015,
+   "title": "Seyahtw 2",
+   "date": "2026-12-22",
+   "dur": 276
+  },
+  {
+   "n": 2012,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 277
+  },
+  {
+   "n": 2008,
+   "title": "Fire in the Stadium",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2006,
+   "title": "Rock You Like A Hurricane",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2005,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2000,
    "title": "Come Home Anyway",
    "date": "2026-12-22",
-   "dur": 245
+   "dur": 255
   },
   {
    "n": 1997,

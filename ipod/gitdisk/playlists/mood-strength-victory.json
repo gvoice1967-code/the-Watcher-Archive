@@ -4,10 +4,106 @@
  "default": true,
  "category": "mood",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T17:54:14.905202+00:00",
- "count": 381,
+ "updated": "2026-12-23T04:19:46.621480+00:00",
+ "count": 397,
  "rule": "Default mood playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 2018,
+   "title": "Fire in the Stadium",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2017,
+   "title": "Oompa",
+   "date": "2026-12-22",
+   "dur": 200
+  },
+  {
+   "n": 2016,
+   "title": "Seyahtw 2",
+   "date": "2026-12-22",
+   "dur": 305
+  },
+  {
+   "n": 2015,
+   "title": "Seyahtw 2",
+   "date": "2026-12-22",
+   "dur": 276
+  },
+  {
+   "n": 2014,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 280
+  },
+  {
+   "n": 2013,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 245
+  },
+  {
+   "n": 2011,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 270
+  },
+  {
+   "n": 2010,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 262
+  },
+  {
+   "n": 2008,
+   "title": "Fire in the Stadium",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2007,
+   "title": "Rock You Like A Hurricane",
+   "date": "2026-12-22",
+   "dur": 200
+  },
+  {
+   "n": 2006,
+   "title": "Rock You Like A Hurricane",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2005,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2004,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2003,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 289
+  },
+  {
+   "n": 2002,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 265
+  },
+  {
+   "n": 2001,
+   "title": "Seyahtw 2",
+   "date": "2026-12-22",
+   "dur": 298
+  },
   {
    "n": 1960,
    "title": "Still Being Written",

@@ -1,6 +1,6 @@
 {
  "name": "FLOGGING MARS default playlists",
- "updated": "2026-12-22T21:22:47.732243+00:00",
+ "updated": "2026-12-23T04:19:54.450018+00:00",
  "playlists": [
   {
    "id": "newest-10",
@@ -14,7 +14,7 @@
    "id": "basement",
    "name": "Basement Studios",
    "default": true,
-   "count": 40,
+   "count": 59,
    "file": "playlists/basement.json",
    "category": "default"
   },
@@ -22,7 +22,7 @@
    "id": "ai",
    "name": "AI",
    "default": true,
-   "count": 208,
+   "count": 227,
    "file": "playlists/ai.json",
    "category": "default"
   },
@@ -38,7 +38,7 @@
    "id": "not-christmas",
    "name": "Not Christmas",
    "default": true,
-   "count": 606,
+   "count": 625,
    "file": "playlists/not-christmas.json",
    "category": "default"
   },
@@ -55,7 +55,7 @@
    "name": "One Version — Set 1",
    "default": true,
    "category": "default",
-   "count": 431,
+   "count": 438,
    "file": "playlists/one-version-1.json"
   },
   {
@@ -63,7 +63,7 @@
    "name": "One Version — Set 2",
    "default": true,
    "category": "default",
-   "count": 199,
+   "count": 204,
    "file": "playlists/one-version-2.json"
   },
   {
@@ -71,7 +71,7 @@
    "name": "One Version — Set 3",
    "default": true,
    "category": "default",
-   "count": 93,
+   "count": 97,
    "file": "playlists/one-version-3.json"
   },
   {
@@ -79,7 +79,7 @@
    "name": "One Version — Set 4",
    "default": true,
    "category": "default",
-   "count": 70,
+   "count": 72,
    "file": "playlists/one-version-4.json"
   },
   {
@@ -87,7 +87,7 @@
    "name": "One Version — Set 5",
    "default": true,
    "category": "default",
-   "count": 36,
+   "count": 37,
    "file": "playlists/one-version-5.json"
   },
   {
@@ -95,7 +95,7 @@
    "name": "Praise & Worship",
    "default": true,
    "category": "genre",
-   "count": 387,
+   "count": 389,
    "file": "playlists/genre-praise-worship.json"
   },
   {
@@ -103,7 +103,7 @@
    "name": "Power Pop & Rock",
    "default": true,
    "category": "genre",
-   "count": 294,
+   "count": 311,
    "file": "playlists/genre-power-pop-rock.json"
   },
   {
@@ -127,7 +127,7 @@
    "name": "Soul, Blues & Funk",
    "default": true,
    "category": "genre",
-   "count": 248,
+   "count": 249,
    "file": "playlists/genre-soul-blues-funk.json"
   },
   {
@@ -143,7 +143,7 @@
    "name": "Hip-Hop & Spoken",
    "default": true,
    "category": "genre",
-   "count": 168,
+   "count": 182,
    "file": "playlists/genre-hiphop-spoken.json"
   },
   {
@@ -151,7 +151,7 @@
    "name": "Electronic & Dance",
    "default": true,
    "category": "genre",
-   "count": 133,
+   "count": 147,
    "file": "playlists/genre-electronic-dance.json"
   },
   {
@@ -159,7 +159,7 @@
    "name": "Ballads, Crooner & Jazz",
    "default": true,
    "category": "genre",
-   "count": 95,
+   "count": 96,
    "file": "playlists/genre-ballad-crooner-jazz.json"
   },
   {
@@ -167,7 +167,7 @@
    "name": "Family, Novelty & Animals",
    "default": true,
    "category": "genre",
-   "count": 195,
+   "count": 211,
    "file": "playlists/genre-family-novelty.json"
   },
   {
@@ -183,7 +183,7 @@
    "name": "Joyful Celebration",
    "default": true,
    "category": "mood",
-   "count": 237,
+   "count": 254,
    "file": "playlists/mood-joyful-celebration.json"
   },
   {
@@ -191,7 +191,7 @@
    "name": "Peaceful & Tender",
    "default": true,
    "category": "mood",
-   "count": 317,
+   "count": 320,
    "file": "playlists/mood-peaceful-tender.json"
   },
   {
@@ -199,7 +199,7 @@
    "name": "Hope & Mercy",
    "default": true,
    "category": "mood",
-   "count": 308,
+   "count": 309,
    "file": "playlists/mood-hope-mercy.json"
   },
   {
@@ -207,7 +207,7 @@
    "name": "Faith & Surrender",
    "default": true,
    "category": "mood",
-   "count": 550,
+   "count": 565,
    "file": "playlists/mood-faith-surrender.json"
   },
   {
@@ -215,7 +215,7 @@
    "name": "Strength & Victory",
    "default": true,
    "category": "mood",
-   "count": 381,
+   "count": 397,
    "file": "playlists/mood-strength-victory.json"
   },
   {
@@ -223,7 +223,7 @@
    "name": "Reflection & Healing",
    "default": true,
    "category": "mood",
-   "count": 269,
+   "count": 270,
    "file": "playlists/mood-reflection-healing.json"
   },
   {
@@ -231,7 +231,7 @@
    "name": "Fun & Playful",
    "default": true,
    "category": "mood",
-   "count": 260,
+   "count": 262,
    "file": "playlists/mood-fun-playful.json"
   },
   {
@@ -247,7 +247,7 @@
    "name": "Everyday Listening",
    "default": true,
    "category": "mood",
-   "count": 125,
+   "count": 126,
    "file": "playlists/mood-everyday-listening.json"
   }
  ]

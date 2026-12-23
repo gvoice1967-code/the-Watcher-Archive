@@ -4,15 +4,57 @@
  "default": true,
  "category": "default",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T21:22:47.732243+00:00",
- "count": 431,
+ "updated": "2026-12-23T04:19:54.450018+00:00",
+ "count": 438,
  "rule": "Ralph 2026-12-22: one version of each song per playlist, up to five variation sets. Family = same group prefix or normalized title core; newest take in Set 1, second newest in Set 2, through fifth newest in Set 5. Older takes remain in the full catalog only.",
  "songs": [
   {
-   "n": 2000,
+   "n": 2019,
    "title": "Come Home Anyway",
    "date": "2026-12-22",
-   "dur": 255
+   "dur": 245
+  },
+  {
+   "n": 2018,
+   "title": "Fire in the Stadium",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2017,
+   "title": "Oompa",
+   "date": "2026-12-22",
+   "dur": 200
+  },
+  {
+   "n": 2016,
+   "title": "Seyahtw 2",
+   "date": "2026-12-22",
+   "dur": 305
+  },
+  {
+   "n": 2014,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 280
+  },
+  {
+   "n": 2013,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 245
+  },
+  {
+   "n": 2009,
+   "title": "Oh",
+   "date": "2026-12-22",
+   "dur": 137
+  },
+  {
+   "n": 2007,
+   "title": "Rock You Like A Hurricane",
+   "date": "2026-12-22",
+   "dur": 200
   },
   {
    "n": 1998,

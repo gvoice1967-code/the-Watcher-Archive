@@ -4,10 +4,16 @@
  "default": true,
  "category": "genre",
  "sort": "creation-date-desc",
- "updated": "2026-12-22T20:37:59.644681+00:00",
- "count": 248,
+ "updated": "2026-12-23T04:19:46.621480+00:00",
+ "count": 249,
  "rule": "Default genre playlist built from catalog title/Christmas flag, songs.db style/essence/description metadata, and stored lyrics for mood strength. A song may appear in several lists.",
  "songs": [
+  {
+   "n": 2019,
+   "title": "Come Home Anyway",
+   "date": "2026-12-22",
+   "dur": 245
+  },
   {
    "n": 2000,
    "title": "Come Home Anyway",
