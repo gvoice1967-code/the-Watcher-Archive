@@ -1,12 +1,10 @@
 {
- "name": "One Version — Set 4",
+ "name": "One Version \u2014 Set 4",
  "id": "one-version-4",
  "default": true,
- "category": "default",
- "sort": "creation-date-desc",
- "updated": "2026-12-23T05:41:32.539109+00:00",
+ "sort": "catalog-order",
+ "updated": "2026-12-23T21:39:03.888602+00:00",
  "count": 72,
- "rule": "Ralph 2026-12-22: one version of each song per playlist, up to five variation sets. Family = same group prefix or normalized title core; newest take in Set 1, second newest in Set 2, through fifth newest in Set 5. Older takes remain in the full catalog only.",
  "songs": [
   {
    "n": 2010,
@@ -94,7 +92,7 @@
   },
   {
    "n": 1901,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 250
   },
@@ -196,7 +194,7 @@
   },
   {
    "n": 1566,
-   "title": "Gesù Bambino",
+   "title": "Ges\u00f9 Bambino",
    "date": "2026-12-17",
    "dur": 286
   },
@@ -376,7 +374,7 @@
   },
   {
    "n": 982,
-   "title": "The Rebel Jesus (0.89x)",
+   "title": "The Rebel Jesus",
    "date": "",
    "dur": 224
   },
@@ -424,7 +422,7 @@
   },
   {
    "n": 909,
-   "title": "Харанхуйн Хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
    "dur": 260
   },
@@ -436,7 +434,7 @@
   },
   {
    "n": 680,
-   "title": "Nativity (Kenya) NE",
+   "title": "Nativity (Kenya)",
    "date": "",
    "dur": 265
   }

@@ -1,12 +1,10 @@
 {
- "name": "One Version — Set 5",
+ "name": "One Version \u2014 Set 5",
  "id": "one-version-5",
  "default": true,
- "category": "default",
- "sort": "creation-date-desc",
- "updated": "2026-12-23T05:41:32.539109+00:00",
+ "sort": "catalog-order",
+ "updated": "2026-12-23T21:39:03.888602+00:00",
  "count": 37,
- "rule": "Ralph 2026-12-22: one version of each song per playlist, up to five variation sets. Family = same group prefix or normalized title core; newest take in Set 1, second newest in Set 2, through fifth newest in Set 5. Older takes remain in the full catalog only.",
  "songs": [
   {
    "n": 2002,
@@ -58,7 +56,7 @@
   },
   {
    "n": 1878,
-   "title": "Intelligence Is Sexy 🥰",
+   "title": "Intelligence Is Sexy \ud83e\udd70",
    "date": "2026-12-20",
    "dur": 233
   },
@@ -112,7 +110,7 @@
   },
   {
    "n": 1565,
-   "title": "Gesù Bambino",
+   "title": "Ges\u00f9 Bambino",
    "date": "2026-12-17",
    "dur": 237
   },
@@ -226,7 +224,7 @@
   },
   {
    "n": 679,
-   "title": "Nativity (Kenya) NE",
+   "title": "Nativity (Kenya)",
    "date": "",
    "dur": 250
   }

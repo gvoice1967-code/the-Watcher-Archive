@@ -1,0 +1,160 @@
+{
+ "name": "Newest 25",
+ "id": "newest-25",
+ "default": true,
+ "sort": "catalog-order",
+ "updated": "2026-12-23T21:39:03.888602+00:00",
+ "count": 25,
+ "songs": [
+  {
+   "n": 2025,
+   "title": "Wonderful Christmastime",
+   "date": "2026-12-23",
+   "dur": 232
+  },
+  {
+   "n": 2024,
+   "title": "Wonderful Christmastime",
+   "date": "2026-12-23",
+   "dur": 224
+  },
+  {
+   "n": 2023,
+   "title": "RebJ26",
+   "date": "2026-12-22",
+   "dur": 193
+  },
+  {
+   "n": 2022,
+   "title": "Olive, the Other Reindeer",
+   "date": "2026-12-22",
+   "dur": 218
+  },
+  {
+   "n": 2021,
+   "title": "Stay With Me",
+   "date": "2026-12-22",
+   "dur": 210
+  },
+  {
+   "n": 2020,
+   "title": "\u65e0\u6807\u9898\u66f2",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2019,
+   "title": "Come Home Anyway",
+   "date": "2026-12-22",
+   "dur": 245
+  },
+  {
+   "n": 2018,
+   "title": "Fire in the Stadium",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2017,
+   "title": "Oompa",
+   "date": "2026-12-22",
+   "dur": 200
+  },
+  {
+   "n": 2016,
+   "title": "Seyahtw 2",
+   "date": "2026-12-22",
+   "dur": 305
+  },
+  {
+   "n": 2015,
+   "title": "Seyahtw 2",
+   "date": "2026-12-22",
+   "dur": 276
+  },
+  {
+   "n": 2014,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 280
+  },
+  {
+   "n": 2013,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 245
+  },
+  {
+   "n": 2012,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 277
+  },
+  {
+   "n": 2011,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 270
+  },
+  {
+   "n": 2010,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 262
+  },
+  {
+   "n": 2009,
+   "title": "Oh",
+   "date": "2026-12-22",
+   "dur": 137
+  },
+  {
+   "n": 2008,
+   "title": "Fire in the Stadium",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2007,
+   "title": "Rock You Like A Hurricane",
+   "date": "2026-12-22",
+   "dur": 200
+  },
+  {
+   "n": 2006,
+   "title": "Rock You Like A Hurricane",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2005,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2004,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2003,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 289
+  },
+  {
+   "n": 2002,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 265
+  },
+  {
+   "n": 2001,
+   "title": "Seyahtw 2",
+   "date": "2026-12-22",
+   "dur": 298
+  }
+ ]
+}

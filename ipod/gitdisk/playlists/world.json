@@ -2,200 +2,171 @@
  "name": "World",
  "id": "world",
  "default": true,
- "category": "genre",
- "sort": "creation-date-desc",
- "updated": "2026-12-22T19:00:31.152089+00:00",
+ "sort": "catalog-order",
+ "updated": "2026-12-23T21:39:03.888602+00:00",
  "count": 27,
- "rule": "Ralph 2026-12-22: any iPod catalog song whose lyrics are in a foreign language (including mixed/bilingual lyrics) goes in the World playlist. Verified from stored lyrics, Suno MCP lyrics/style, and catalog records; foreign-styled English songs are excluded.",
  "songs": [
   {
    "n": 1982,
-   "title": "Nôdzeja sã ùrodzëła",
+   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
    "date": "2026-12-21",
-   "dur": 256,
-   "language": "Kashubian"
+   "dur": 256
   },
   {
    "n": 1981,
-   "title": "Nôdzeja sã ùrodzëła",
+   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
    "date": "2026-12-21",
-   "dur": 262,
-   "language": "Kashubian"
+   "dur": 262
   },
   {
    "n": 1980,
    "title": "Hoffnung ist geboren",
    "date": "2026-12-21",
-   "dur": 308,
-   "language": "German"
+   "dur": 308
   },
   {
    "n": 1979,
    "title": "Hoffnung ist geboren",
    "date": "2026-12-21",
-   "dur": 287,
-   "language": "German"
+   "dur": 287
   },
   {
    "n": 1978,
    "title": "Hoffnung ist geboren",
    "date": "2026-12-21",
-   "dur": 299,
-   "language": "German"
+   "dur": 299
   },
   {
    "n": 1977,
    "title": "Hoffnung ist geboren",
    "date": "2026-12-21",
-   "dur": 333,
-   "language": "German"
+   "dur": 333
   },
   {
    "n": 1976,
    "title": "Hoffnung ist geboren",
    "date": "2026-12-21",
-   "dur": 360,
-   "language": "German"
+   "dur": 360
   },
   {
    "n": 1975,
    "title": "Hoffnung ist geboren",
    "date": "2026-12-21",
-   "dur": 266,
-   "language": "German"
+   "dur": 266
   },
   {
    "n": 1974,
    "title": "Hoffnung ist geboren",
    "date": "2026-12-21",
-   "dur": 307,
-   "language": "German"
+   "dur": 307
   },
   {
    "n": 1973,
    "title": "Hoffnung ist geboren",
    "date": "2026-12-21",
-   "dur": 334,
-   "language": "German"
+   "dur": 334
   },
   {
    "n": 1569,
-   "title": "Gesù Bambino",
+   "title": "Ges\u00f9 Bambino",
    "date": "2026-12-17",
-   "dur": 293,
-   "language": "Spanish (mixed)"
+   "dur": 293
   },
   {
    "n": 1568,
-   "title": "Gesù Bambino",
+   "title": "Ges\u00f9 Bambino",
    "date": "2026-12-17",
-   "dur": 296,
-   "language": "Spanish (mixed)"
+   "dur": 296
   },
   {
    "n": 1549,
    "title": "Billy Who?",
    "date": "2026-12-16",
-   "dur": 340,
-   "language": "Mongolian (mixed)"
+   "dur": 340
   },
   {
    "n": 1548,
    "title": "Billy Who?",
    "date": "2026-12-16",
-   "dur": 337,
-   "language": "Mongolian (mixed)"
+   "dur": 337
   },
   {
    "n": 1531,
    "title": "Billy Who?",
    "date": "2026-12-16",
-   "dur": 304,
-   "language": "Mongolian (mixed)"
+   "dur": 304
   },
   {
    "n": 1530,
    "title": "Billy Who?",
    "date": "2026-12-16",
-   "dur": 322,
-   "language": "Mongolian (mixed)"
+   "dur": 322
   },
   {
    "n": 162,
    "title": "UntitledMay102026602PM",
    "date": "2026-05-11",
-   "dur": null,
-   "language": "Pennsylvania Dutch"
+   "dur": null
   },
   {
    "n": 196,
    "title": "Imba Wimbo Kwa Bwana",
    "date": "2026-04-27",
-   "dur": null,
-   "language": "Swahili"
+   "dur": null
   },
   {
    "n": 232,
-   "title": "Yo, sanidad y resurrección connected tig",
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
    "date": "2026-02-08",
-   "dur": null,
-   "language": "Spanish (mixed)"
+   "dur": null
   },
   {
    "n": 231,
-   "title": "Yo, sanidad y resurrección connected tig",
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
    "date": "2026-02-08",
-   "dur": null,
-   "language": "Spanish (mixed)"
+   "dur": null
   },
   {
    "n": 230,
-   "title": "Yo, sanidad y resurrección connected tig",
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
    "date": "2026-02-08",
-   "dur": null,
-   "language": "Spanish (mixed)"
+   "dur": null
   },
   {
    "n": 1045,
    "title": "intheBrain (0.82x) (Remastered)",
    "date": "2026-01-15",
-   "dur": 245,
-   "language": "Spanish (mixed)"
+   "dur": 245
   },
   {
    "n": 1018,
    "title": "Parmeshwar Sadi Panah",
    "date": "",
-   "dur": 284,
-   "language": "Punjabi"
+   "dur": 284
   },
   {
    "n": 912,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
-   "dur": 305,
-   "language": "Mongolian (mixed)"
+   "dur": 305
   },
   {
    "n": 911,
-   "title": "Харанхуйн хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
-   "dur": 317,
-   "language": "Mongolian (mixed)"
+   "dur": 317
   },
   {
    "n": 910,
-   "title": "Харанхуйн Хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
-   "dur": 302,
-   "language": "Mongolian (mixed)"
+   "dur": 302
   },
   {
    "n": 909,
-   "title": "Харанхуйн Хаанчлал",
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
    "date": "",
-   "dur": 260,
-   "language": "Mongolian (mixed)"
+   "dur": 260
   }
  ]
 }

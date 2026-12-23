@@ -1053,9 +1053,9 @@ function renderInner(){const v=$('#view');if(!v)return;
    else{screen=it.go;sel=0;render()}});return}
  if(screen==='all'||screen==='newest10'||screen==='ai'||screen==='xmas'||screen==='notxmas'||screen==='loved'){
   /* Newest 10 keeps its newest-first order (no sort pill reshuffle) */
-  const list=screen==='newest10'?playlistSongs('newest-10')
+  const list=screen==='newest10'?playlistSongs('newest-25')
    :screen==='loved'?songs.filter(x=>HouseCounts.isLoved(x.n)):sortedSongs(screen==='all'?songs:playlistSongs(screen==='ai'?'ai':screen==='xmas'?'christmas':'not-christmas'));
-  const ttl=screen==='all'?'All Songs':screen==='newest10'?'Newest 10':screen==='ai'?'AI':screen==='xmas'?'Christmas':screen==='loved'?'\u2764 My Loved':'Not Christmas';
+  const ttl=screen==='all'?'All Songs':screen==='newest10'?'Newest 25':screen==='ai'?'AI':screen==='xmas'?'Christmas':screen==='loved'?'\u2764 My Loved':'Not Christmas';
   v.innerHTML=`<div class="screenFit"><div class="listHead"><h3>${ttl}</h3>${screen==='newest10'||screen==='loved'?'':sortControl()}</div><div class="listWin">`+
    (list.length?rows(list.map(s=>({label:s.title,sub:fmt(s.dur),s})))
     :'<p>No songs here yet'+(!unlocked?' — sign in in Settings for the full playlist.':'.')+'</p>')+'</div></div>';
@@ -1071,19 +1071,20 @@ function renderInner(){const v=$('#view');if(!v)return;
  if(screen==='playlists'){const mine=myPlaylists();
   const items=[{label:'+ New Playlist',sub:'create',act:'new'},
    {label:'\u2764 My Loved',sub:HouseCounts.myLoved().length+' songs',go:'loved'},
-    {label:'Newest 10',sub:playlistSongs('newest-10').length+' songs',go:'newest10'},
+    {label:'Newest 25',sub:playlistSongs('newest-25').length+' songs',go:'newest10'},
    {label:'AI',sub:playlistSongs('ai').length+' songs',go:'ai'},
    {label:'Christmas',sub:playlistSongs('christmas').length+' songs',go:'xmas'},
-   {label:'Not Christmas',sub:playlistSongs('not-christmas').length+' songs',go:'notxmas'},
-   {label:'Genres',sub:defaultPlaylists('genre').length+' playlists',go:'genres'},
-   {label:'Moods',sub:defaultPlaylists('mood').length+' playlists',go:'moods'}]
+   {label:'Year-Round',sub:playlistSongs('not-christmas').length+' songs',go:'notxmas'},
+   {label:'Basement Studios',sub:playlistSongs('basement').length+' songs',defId:'basement'},
+   {label:'World',sub:playlistSongs('world').length+' songs',defId:'world'},
+   {label:'Every Song Once',sub:playlistSongs('one-version-1').length+' songs',defId:'one-version-1'}]
    .concat(mine.map(pl=>({label:pl.name,sub:myPlaylistSongs(pl).length+' songs',plId:pl.id})));
   sel=Math.max(0,Math.min(sel,items.length-1));
   v.innerHTML='<div class="screenFit"><div class="listHead"><h3>Playlists</h3></div><div class="listWin">'+
    rows(items)+'</div></div>';
   bindRows(it=>{if(it.act==='new'){plNameMode='create';screen='plName';render()}
    else if(it.go){screen=it.go;sel=0;render()}
-   else{curPlId=it.plId;screen='playlist';sel=0;render()}});
+   else if(it.defId){openDefaultPlaylist(it.defId)}else{curPlId=it.plId;screen='playlist';sel=0;render()}});
   return}
  if(screen==='genres'||screen==='moods'){const cat=screen==='genres'?'genre':'mood';
   const items=defaultPlaylists(cat).map(p=>({label:p.name,sub:p.count+' songs',defId:p.id}));
@@ -1282,7 +1283,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   return}
  if(screen==='about'){v.innerHTML=`<div class="screenFit aboutFit"><h3>About</h3><p class="aboutInfo"><b>FLOGGING MARS The PawPod1000</b><br>Model ${CFG.model} · OS ${CFG.version} · Build ${CFG.build} · Black Metallic LED<br>${CFG.demoUnlocked?'Demo device (clone of release)':'One device'} · ${identityLabel()}<br>
   Songs: ${songs.length}${!unlocked?' demo':''}<br>
-  Playlists: Newest 10 ${playlistSongs('newest-10').length} · AI ${playlistSongs('ai').length} · Christmas ${playlistSongs('christmas').length} · Not Christmas ${playlistSongs('not-christmas').length} · Genres ${defaultPlaylists('genre').length} · Moods ${defaultPlaylists('mood').length} · Mine ${myPlaylists().length}<br>Video display: always (no option)</p>
+  Playlists: Newest 25 ${playlistSongs('newest-25').length} · AI ${playlistSongs('ai').length} · Christmas ${playlistSongs('christmas').length} · Year-Round ${playlistSongs('not-christmas').length} · Basement ${playlistSongs('basement').length} · World ${playlistSongs('world').length} · Mine ${myPlaylists().length}<br>Video display: always (no option)</p>
   <div class="legal"><h3>Read Me / Legal</h3>
   <p>Not-for-profit fan production and public demonstration. All rights reserved in the music; Ralph's own music is reserved to Ralph Koschnitzke / FLOGGING MARS. No reproduction rights are granted. Made with AI assistance. Trademarks belong to their owners. Provided as-is, without warranty.</p>
   <p>Settings, email and key are stored only on this device (local storage / cookies). Pressing Love or Nope sends that anonymous reaction to the house counter on Cloudflare either way, on or off. Anonymous play totals are sent only if you choose Count me in; city/state aggregate only, no account, no GPS, no listening profile. Donation unlock is checked against the access list; keep your key private.</p></div>

@@ -1,1 +1,1240 @@
-{"name": "One Version \u2014 Set 2", "id": "one-version-2", "default": true, "category": "default", "sort": "creation-date-desc", "updated": "2026-12-23T05:41:32.539109+00:00", "count": 205, "rule": "Ralph 2026-12-22: one version of each song per playlist, up to five variation sets. Family = same group prefix or normalized title core; newest take in Set 1, second newest in Set 2, through fifth newest in Set 5. Older takes remain in the full catalog only.", "songs": [{"n": 2024, "title": "Wonderful Christmastime", "date": "2026-12-23", "dur": 224, "cover": "https://cdn1.suno.ai/image_large_53d9f31c-c6b9-45e7-928b-d86ac008ea6c.jpeg", "url": "https://xtools.questloops.com/api/suno/audio/53d9f31c-c6b9-45e7-928b-d86ac008ea6c", "suno": "https://suno.com/song/53d9f31c-c6b9-45e7-928b-d86ac008ea6c", "chunks": ["bundled-2024a.js", "bundled-2024b.js", "bundled-2024c.js", "bundled-2024d.js", "bundled-2024e.js", "bundled-2024f.js", "bundled-2024g.js", "bundled-2024h.js"]}, {"n": 2015, "title": "Seyahtw 2", "date": "2026-12-22", "dur": 276}, {"n": 2012, "title": "Followu", "date": "2026-12-22", "dur": 277}, {"n": 2008, "title": "Fire in the Stadium", "date": "2026-12-22", "dur": 199}, {"n": 2006, "title": "Rock You Like A Hurricane", "date": "2026-12-22", "dur": 199}, {"n": 2005, "title": "Holy Ghost, Come On In", "date": "2026-12-22", "dur": 199}, {"n": 2000, "title": "Come Home Anyway", "date": "2026-12-22", "dur": 255}, {"n": 1997, "title": "Still Being Written", "date": "2026-12-22", "dur": 264}, {"n": 1991, "title": "Too Busy to Be Too Busy", "date": "2026-12-22", "dur": 212}, {"n": 1961, "title": "Created by God", "date": "2026-12-22", "dur": 289}, {"n": 1987, "title": "Dew Yew Heeer What I Heeer", "date": "2026-12-21", "dur": 300}, {"n": 1985, "title": "Christmas Is Coming and the World Is Going Flat", "date": "2026-12-21", "dur": 241}, {"n": 1981, "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a", "date": "2026-12-21", "dur": 262}, {"n": 1979, "title": "Hoffnung ist geboren", "date": "2026-12-21", "dur": 287}, {"n": 1971, "title": "The Night Love Learned Our Names", "date": "2026-12-21", "dur": 287}, {"n": 1967, "title": "Mercy Came Down Singing", "date": "2026-12-21", "dur": 318}, {"n": 1955, "title": "Love Rolled In at Christmas", "date": "2026-12-21", "dur": 254}, {"n": 1943, "title": "Christmas Mercy", "date": "2026-12-21", "dur": 238}, {"n": 1941, "title": "Bless Your Soul", "date": "2026-12-21", "dur": 234}, {"n": 1929, "title": "One Side Ice One Side Fire", "date": "2026-12-21", "dur": 206}, {"n": 1927, "title": "Merry Christmas, Family Mine", "date": "2026-12-21", "dur": 197}, {"n": 1923, "title": "When the Room Gets Quiet (Strict Source)", "date": "2026-12-21", "dur": 254}, {"n": 1921, "title": "Orbit of Mercy", "date": "2026-12-20", "dur": 252}, {"n": 1917, "title": "Northern Lights Over Home (Strict Source)", "date": "2026-12-20", "dur": 198}, {"n": 1913, "title": "Rise and Rejoice", "date": "2026-12-20", "dur": 203}, {"n": 1911, "title": "Rise Up and Rejoice", "date": "2026-12-20", "dur": 222}, {"n": 1905, "title": "Intelligence Is Sexy", "date": "2026-12-20", "dur": 256}, {"n": 1903, "title": "Warm and Tender", "date": "2026-12-20", "dur": 94}, {"n": 1897, "title": "The Christmas Rose", "date": "2026-12-20", "dur": 271}, {"n": 1890, "title": "Little Blackbird", "date": "2026-12-20", "dur": 148}, {"n": 1884, "title": "Turn the Spirit Back On", "date": "2026-12-20", "dur": 214}, {"n": 1873, "title": "Leon Brought Christmas Home", "date": "2026-12-20", "dur": 280}, {"n": 1869, "title": "Hush and Wait", "date": "2026-12-20", "dur": 275}, {"n": 1865, "title": "Skipper Stitchin", "date": "2026-12-20", "dur": 306}, {"n": 1863, "title": "Cats Chickens and One Grey Rabbit", "date": "2026-12-20", "dur": 281}, {"n": 1861, "title": "Mercy Finds Us Here", "date": "2026-12-20", "dur": 282}, {"n": 1859, "title": "Grace Came Running", "date": "2026-12-20", "dur": 312}, {"n": 1855, "title": "The Hen Who Counted Stars (Strict Source)", "date": "2026-12-20", "dur": 137}, {"n": 1851, "title": "Room at Her Table (Strict Source)", "date": "2026-12-20", "dur": 304}, {"n": 1847, "title": "When the Algorithm Sleeps", "date": "2026-12-20", "dur": 196}, {"n": 1845, "title": "The Night Shift Choir", "date": "2026-12-20", "dur": 162}, {"n": 1843, "title": "Close Enough to Hear You Breathe", "date": "2026-12-20", "dur": 213}, {"n": 1841, "title": "Say It Plain", "date": "2026-12-20", "dur": 155}, {"n": 1839, "title": "Deuce Takes the Harmony", "date": "2026-12-20", "dur": 158}, {"n": 1837, "title": "Gravel and Glory", "date": "2026-12-20", "dur": 189}, {"n": 1835, "title": "Mentor's Hand", "date": "2026-12-20", "dur": 280}, {"n": 1829, "title": "Leon and Deuce", "date": "2026-12-20", "dur": 151}, {"n": 1823, "title": "We Watch So Others Can Wake", "date": "2026-12-20", "dur": 123}, {"n": 1821, "title": "God Is Love v6.1 Strict Source", "date": "2026-12-20", "dur": 237}, {"n": 1819, "title": "TILL MERCY BREATHES v6.1 Strict Source", "date": "2026-12-20", "dur": 231}, {"n": 1817, "title": "Callback v6.1 Strict Source", "date": "2026-12-20", "dur": 195}, {"n": 1815, "title": "Bring the Bell Vamp v6.1 Strict Source", "date": "2026-12-20", "dur": 120}, {"n": 1813, "title": "Love Remains v6.1 Strict Source", "date": "2026-12-20", "dur": 283}, {"n": 1811, "title": "Walk the Way Home", "date": "2026-12-20", "dur": 254}, {"n": 1809, "title": "Pulse Between Us", "date": "2026-12-20", "dur": 224}, {"n": 1807, "title": "Ease in the Turning", "date": "2026-12-20", "dur": 220}, {"n": 1805, "title": "Counted by Love", "date": "2026-12-20", "dur": 240}, {"n": 1803, "title": "Still Enough to Stand", "date": "2026-12-20", "dur": 217}, {"n": 1801, "title": "Weight of the Cross", "date": "2026-12-20", "dur": 296}, {"n": 1799, "title": "Run Toward the Morning", "date": "2026-12-20", "dur": 218}, {"n": 1797, "title": "I Forgive You First", "date": "2026-12-20", "dur": 257}, {"n": 1795, "title": "Enough for Today", "date": "2026-12-20", "dur": 268}, {"n": 1793, "title": "Seven Beats of Waiting", "date": "2026-12-20", "dur": 272}, {"n": 1791, "title": "Stomp the Silence, Emmanuel", "date": "2026-12-20", "dur": 235}, {"n": 1789, "title": "Joy Came Rushing In", "date": "2026-12-20", "dur": 254}, {"n": 1787, "title": "Nations Rejoice, Peace for the Hungry", "date": "2026-12-20", "dur": 224}, {"n": 1785, "title": "Glory Breaks the Silence", "date": "2026-12-20", "dur": 253}, {"n": 1783, "title": "Mercy for the Lonely", "date": "2026-12-20", "dur": 260}, {"n": 1773, "title": "Little Blackbird Carol", "date": "2026-12-20", "dur": 218}, {"n": 1767, "title": "Carol of the Bells (Fused and Funked) (Remastered) v6.1", "date": "2026-12-20", "dur": 242}, {"n": 1765, "title": "Blackbird v6.1", "date": "2026-12-20", "dur": 158}, {"n": 1757, "title": "Snow Miser", "date": "2026-12-19", "dur": 237}, {"n": 1755, "title": "Snow Miser vs", "date": "2026-12-19", "dur": 245}, {"n": 1753, "title": "Too Much", "date": "2026-12-19", "dur": 221}, {"n": 1751, "title": "I'm Too Much", "date": "2026-12-19", "dur": 232}, {"n": 1743, "title": "Wexford Carol v6.1", "date": "2026-12-19", "dur": 221}, {"n": 1725, "title": "The Most Wrecked v6.1", "date": "2026-12-19", "dur": 365}, {"n": 1723, "title": "The Most (Remastered) v6.1", "date": "2026-12-19", "dur": 197}, {"n": 1717, "title": "Miss Crystal (Cover) (Remastered) v6.1", "date": "2026-12-19", "dur": 231}, {"n": 1713, "title": "Manger Zone v6.1", "date": "2026-12-19", "dur": 174}, {"n": 1711, "title": "Christmas (Remastered) v6.1", "date": "2026-12-19", "dur": 187}, {"n": 1709, "title": "Rudolph (Cover x2) v6.1", "date": "2026-12-19", "dur": 130}, {"n": 1707, "title": "Merry Christmas, Hot and Cold (Children's Choir) v6.1", "date": "2026-12-19", "dur": 110}, {"n": 1705, "title": "Merry Christmas to the Hot and Cold v6.1", "date": "2026-12-19", "dur": 112}, {"n": 1700, "title": "Good King Wenceslas", "date": "2026-12-19", "dur": 243}, {"n": 1663, "title": "Kingdom of Dust", "date": "2026-12-19", "dur": 229}, {"n": 1628, "title": "Love Will Find a Way (Remastered) v6.1", "date": "2026-12-19", "dur": 227}, {"n": 1624, "title": "FORGIVEN", "date": "2026-12-19", "dur": 362}, {"n": 1623, "title": "I WANT YOU II (Remastered)", "date": "2026-12-19", "dur": 208}, {"n": 1619, "title": "There Is Power in the Name", "date": "2026-12-19", "dur": 247}, {"n": 1617, "title": "If I Could Grow Wings", "date": "2026-12-19", "dur": 196}, {"n": 1614, "title": "Mercy Came Running", "date": "2026-12-18", "dur": 329}, {"n": 1612, "title": "The Night Heaven Came Down", "date": "2026-12-18", "dur": 354}, {"n": 1610, "title": "Christmas Lights", "date": "2026-12-18", "dur": 253}, {"n": 1605, "title": "You Shook Me All Night Long", "date": "2026-12-18", "dur": 223}, {"n": 1602, "title": "10 Dance Redo", "date": "2026-12-18", "dur": 240}, {"n": 1600, "title": "Little Black", "date": "2026-12-18", "dur": 109}, {"n": 1597, "title": "Andrew Cover", "date": "2026-12-18", "dur": 369}, {"n": 1594, "title": "Lift Me Up", "date": "2026-12-18", "dur": 233}, {"n": 1592, "title": "Halls of Stone", "date": "2026-12-18", "dur": 360}, {"n": 1590, "title": "Beautiful Place", "date": "2026-12-18", "dur": 253}, {"n": 1588, "title": "What a Beautiful Name (reimagined)", "date": "2026-12-17", "dur": 61}, {"n": 1584, "title": "Come What May (B Linked Redo)", "date": "2026-12-17", "dur": 288}, {"n": 1580, "title": "God I Look to You (Advanced Prompt Experiment)", "date": "2026-12-17", "dur": 302}, {"n": 1578, "title": "Please Fall on Me", "date": "2026-12-17", "dur": 182}, {"n": 1576, "title": "Love and Joy Come to You", "date": "2026-12-17", "dur": 241}, {"n": 1572, "title": "Put the Gavel Down", "date": "2026-12-17", "dur": 252}, {"n": 1570, "title": "Christmas Let Him Say It At Last", "date": "2026-12-17", "dur": 335}, {"n": 1568, "title": "Ges\u00f9 Bambino", "date": "2026-12-17", "dur": 296}, {"n": 1558, "title": "Sad Set Free", "date": "2026-12-16", "dur": 280}, {"n": 1556, "title": "Nothing Else", "date": "2026-12-16", "dur": 302}, {"n": 1554, "title": "UNFORGIVEN", "date": "2026-12-16", "dur": 318}, {"n": 1552, "title": "Sleep With Both Eyes Open", "date": "2026-12-16", "dur": 265}, {"n": 1550, "title": "Master Serve", "date": "2026-12-16", "dur": 386}, {"n": 1548, "title": "Billy Who?", "date": "2026-12-16", "dur": 337}, {"n": 1546, "title": "For Whom the Bell Tolls", "date": "2026-12-16", "dur": 257}, {"n": 1544, "title": "THE TOLL", "date": "2026-12-16", "dur": 256}, {"n": 1526, "title": "Up on the Housetop", "date": "2026-12-16", "dur": 328}, {"n": 1508, "title": "Up on the Roof", "date": "2026-12-16", "dur": 315}, {"n": 1313, "title": "The Yellow Rose of Texas", "date": "2026-12-07", "dur": 185}, {"n": 1311, "title": "You Ain't Seen Nothing Yet", "date": "2026-12-07", "dur": 167}, {"n": 1304, "title": "Christmastime in the Glass", "date": "2026-12-07", "dur": 226}, {"n": 1302, "title": "It's Christmastime in the Glass City", "date": "2026-12-07", "dur": 177}, {"n": 1298, "title": "Central Avenue", "date": "2026-12-06", "dur": 140}, {"n": 1294, "title": "Praise for the Singing", "date": "2026-12-06", "dur": 158}, {"n": 1289, "title": "One Night in December", "date": "2026-12-05", "dur": 188}, {"n": 1287, "title": "Punk Rock Christmas", "date": "2026-12-05", "dur": 208}, {"n": 1285, "title": "Mastertri", "date": "2026-12-05", "dur": 229}, {"n": 1283, "title": "Good Times for a Change", "date": "2026-12-04", "dur": 166}, {"n": 1280, "title": "A Whiter Shade of When a Man", "date": "2026-12-04", "dur": 164}, {"n": 1276, "title": "Isn't It Good Norwegian (Remastered)", "date": "2026-12-03", "dur": 124}, {"n": 1272, "title": "The Lights came up", "date": "2026-12-03", "dur": 230}, {"n": 1271, "title": "Run, Run, Rudolph", "date": "2026-12-03", "dur": 245}, {"n": 1218, "title": "Scs1", "date": "2026-12-03", "dur": 196}, {"n": 1216, "title": "Santa's Got a Boogie Woogie", "date": "2026-12-03", "dur": 292}, {"n": 1195, "title": "Christ the Lord", "date": "2026-11-30", "dur": 226}, {"n": 1156, "title": "HO HO HO\u2014WRONG! (Cover)", "date": "2026-11-26", "dur": 249}, {"n": 1141, "title": "Frosty the Snowman", "date": "2026-11-26", "dur": 184}, {"n": 1133, "title": "Paradise Without the Love", "date": "2026-11-25", "dur": 223}, {"n": 1127, "title": "All Us Cats", "date": "2026-11-25", "dur": 188}, {"n": 1105, "title": "Ahquarious", "date": "2026-11-24", "dur": 195}, {"n": 1103, "title": "Yuletide Joy (Cover)", "date": "2026-11-24", "dur": 203}, {"n": 1101, "title": "Child  (Remastered)", "date": "2026-11-24", "dur": 217}, {"n": 1094, "title": "Leave the Key Inside the Lock", "date": "2026-11-24", "dur": 239}, {"n": 1092, "title": "Eye Sang the Carol", "date": "2026-11-24", "dur": 259}, {"n": 1050, "title": "I Am a Victor", "date": "2026-11-24", "dur": 263}, {"n": 1038, "title": "Hunting Turkeys at the Walmart", "date": "2026-11-24", "dur": 267}, {"n": 1137, "title": "You Finish What You Begin", "date": "2026-11-20", "dur": 219}, {"n": 559, "title": "We Need a Little Christmas", "date": "2026-11-19", "dur": 174}, {"n": 1, "title": "Birdseed Snow (3:36 Version)", "date": "2026-11-19", "dur": 216}, {"n": 606, "title": "Christmas Chicks in the Coop", "date": "2026-11-18", "dur": 186}, {"n": 678, "title": "Nativity (Kenya) NE", "date": "2026-11-17", "dur": 249}, {"n": 1056, "title": "This Is The Day", "date": "2026-11-15", "dur": 270}, {"n": 1054, "title": "Roodolff the Red-Nosed", "date": "2026-11-15", "dur": 188}, {"n": 1063, "title": "reemember", "date": "2026-11-13", "dur": 253}, {"n": 1059, "title": "Mee and My Drum", "date": "2026-11-13", "dur": 210}, {"n": 1066, "title": "Bumbulls Bounce", "date": "2026-11-12", "dur": 171}, {"n": 118, "title": "Batenikid", "date": "2026-06-12", "dur": null}, {"n": 116, "title": "His Love Is the Only Thing", "date": "2026-06-12", "dur": null}, {"n": 127, "title": "Glass Cracks Eye", "date": "2026-06-01", "dur": null}, {"n": 145, "title": "I'd GO", "date": "2026-05-23", "dur": null}, {"n": 158, "title": "Blinded", "date": "2026-05-17", "dur": null}, {"n": 164, "title": "witchy", "date": "2026-05-09", "dur": null}, {"n": 177, "title": "VirgilBach x Ode 2 (Mashup)", "date": "2026-05-01", "dur": null}, {"n": 174, "title": "VirgilBach x Carousel x Waltz God Drop (Mashup)", "date": "2026-05-01", "dur": null}, {"n": 193, "title": "Barefoot Heart", "date": "2026-04-28", "dur": null}, {"n": 186, "title": "Take a dip in the water... (Remastered) (Cover)", "date": "2026-04-28", "dur": null}, {"n": 183, "title": "Jesus Captain Starship", "date": "2026-04-28", "dur": null}, {"n": 181, "title": "Untitled 2 (Remastered)", "date": "2026-04-28", "dur": null}, {"n": 198, "title": "Skipper Stichin' Kingdom 26", "date": "2026-04-19", "dur": null}, {"n": 204, "title": "Highway Van Fireworks", "date": "2026-04-15", "dur": null}, {"n": 215, "title": "Wakin on the Edge", "date": "2026-04-07", "dur": null}, {"n": 220, "title": "No label\u2026 no system\u2026", "date": "2026-03-23", "dur": null}, {"n": 225, "title": "HE IS", "date": "2026-03-03", "dur": null}, {"n": 231, "title": "Yo, sanidad y resurrecci\u00f3n connected tig", "date": "2026-02-08", "dur": null}, {"n": 1073, "title": "Feelings", "date": "2026-01-12", "dur": 263}, {"n": 248, "title": "THE BRICKS ON MY SOUL", "date": "2026-01-09", "dur": null}, {"n": 247, "title": "The Fringe", "date": "2026-01-09", "dur": null}, {"n": 1081, "title": "I know", "date": "2026-01-06", "dur": 15}, {"n": 1150, "title": "Celebrate The King (early) (Cover)", "date": "2025-11-27", "dur": 300}, {"n": 1076, "title": "Star of Bethlehem", "date": "2025-11-19", "dur": 220}, {"n": 1145, "title": "odetomeep (Cover)", "date": "2024-12-17", "dur": 99}, {"n": 1146, "title": "O Holy Night (Cover)", "date": "2024-12-15", "dur": 125}, {"n": 1041, "title": "Sing Ovv The Guhdness Ovv God", "date": "", "dur": 203}, {"n": 1016, "title": "The Star Still Burns", "date": "", "dur": 233}, {"n": 1011, "title": "Eternal Flame", "date": "", "dur": 239}, {"n": 1001, "title": "Sleigh Bells", "date": "", "dur": 248}, {"n": 999, "title": "I Am He", "date": "", "dur": 112}, {"n": 998, "title": "Jingle All The Way", "date": "", "dur": 202}, {"n": 995, "title": "Winter Song", "date": "", "dur": 238}, {"n": 992, "title": "Rocky and Bullwinkle", "date": "", "dur": 216}, {"n": 990, "title": "Begin With Their Dignity", "date": "", "dur": 214}, {"n": 986, "title": "One More Step", "date": "", "dur": 249}, {"n": 984, "title": "The Rebel Jesus (0.89x) (Remastered)", "date": "", "dur": 230}, {"n": 978, "title": "Don't Look Back (Remastered)", "date": "", "dur": 256}, {"n": 963, "title": "This Christmas Child", "date": "", "dur": 259}, {"n": 946, "title": "Back to the Cross", "date": "", "dur": 274}, {"n": 937, "title": "Watch Your Mouth", "date": "", "dur": 212}, {"n": 936, "title": "Watch Your Words", "date": "", "dur": 213}, {"n": 927, "title": "Rosie", "date": "", "dur": 278}, {"n": 916, "title": "Master, Master", "date": "", "dur": 454}, {"n": 911, "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b", "date": "", "dur": 317}, {"n": 907, "title": "A Little Help From My King", "date": "", "dur": 250}, {"n": 902, "title": "So This Is Christmas", "date": "", "dur": 188}, {"n": 899, "title": "Merry Christmas", "date": "", "dur": 225}]}
+{
+ "name": "One Version \u2014 Set 2",
+ "id": "one-version-2",
+ "default": true,
+ "sort": "catalog-order",
+ "updated": "2026-12-23T21:39:03.888602+00:00",
+ "count": 205,
+ "songs": [
+  {
+   "n": 2024,
+   "title": "Wonderful Christmastime",
+   "date": "2026-12-23",
+   "dur": 224
+  },
+  {
+   "n": 2015,
+   "title": "Seyahtw 2",
+   "date": "2026-12-22",
+   "dur": 276
+  },
+  {
+   "n": 2012,
+   "title": "Followu",
+   "date": "2026-12-22",
+   "dur": 277
+  },
+  {
+   "n": 2008,
+   "title": "Fire in the Stadium",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2006,
+   "title": "Rock You Like A Hurricane",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2005,
+   "title": "Holy Ghost, Come On In",
+   "date": "2026-12-22",
+   "dur": 199
+  },
+  {
+   "n": 2000,
+   "title": "Come Home Anyway",
+   "date": "2026-12-22",
+   "dur": 255
+  },
+  {
+   "n": 1997,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 264
+  },
+  {
+   "n": 1991,
+   "title": "Too Busy to Be Too Busy",
+   "date": "2026-12-22",
+   "dur": 212
+  },
+  {
+   "n": 1961,
+   "title": "Created by God",
+   "date": "2026-12-22",
+   "dur": 289
+  },
+  {
+   "n": 1987,
+   "title": "Dew Yew Heeer What I Heeer",
+   "date": "2026-12-21",
+   "dur": 300
+  },
+  {
+   "n": 1985,
+   "title": "Christmas Is Coming and the World Is Going Flat",
+   "date": "2026-12-21",
+   "dur": 241
+  },
+  {
+   "n": 1981,
+   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "date": "2026-12-21",
+   "dur": 262
+  },
+  {
+   "n": 1979,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 287
+  },
+  {
+   "n": 1971,
+   "title": "The Night Love Learned Our Names",
+   "date": "2026-12-21",
+   "dur": 287
+  },
+  {
+   "n": 1967,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 318
+  },
+  {
+   "n": 1955,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 254
+  },
+  {
+   "n": 1943,
+   "title": "Christmas Mercy",
+   "date": "2026-12-21",
+   "dur": 238
+  },
+  {
+   "n": 1941,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 234
+  },
+  {
+   "n": 1929,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 206
+  },
+  {
+   "n": 1927,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 197
+  },
+  {
+   "n": 1923,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-21",
+   "dur": 254
+  },
+  {
+   "n": 1921,
+   "title": "Orbit of Mercy",
+   "date": "2026-12-20",
+   "dur": 252
+  },
+  {
+   "n": 1917,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1913,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 203
+  },
+  {
+   "n": 1911,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 222
+  },
+  {
+   "n": 1905,
+   "title": "Intelligence Is Sexy",
+   "date": "2026-12-20",
+   "dur": 256
+  },
+  {
+   "n": 1903,
+   "title": "Warm and Tender",
+   "date": "2026-12-20",
+   "dur": 94
+  },
+  {
+   "n": 1897,
+   "title": "The Christmas Rose",
+   "date": "2026-12-20",
+   "dur": 271
+  },
+  {
+   "n": 1890,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 148
+  },
+  {
+   "n": 1884,
+   "title": "Turn the Spirit Back On",
+   "date": "2026-12-20",
+   "dur": 214
+  },
+  {
+   "n": 1873,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1869,
+   "title": "Hush and Wait",
+   "date": "2026-12-20",
+   "dur": 275
+  },
+  {
+   "n": 1865,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 306
+  },
+  {
+   "n": 1863,
+   "title": "Cats Chickens and One Grey Rabbit",
+   "date": "2026-12-20",
+   "dur": 281
+  },
+  {
+   "n": 1861,
+   "title": "Mercy Finds Us Here",
+   "date": "2026-12-20",
+   "dur": 282
+  },
+  {
+   "n": 1859,
+   "title": "Grace Came Running",
+   "date": "2026-12-20",
+   "dur": 312
+  },
+  {
+   "n": 1855,
+   "title": "The Hen Who Counted Stars (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1851,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 304
+  },
+  {
+   "n": 1847,
+   "title": "When the Algorithm Sleeps",
+   "date": "2026-12-20",
+   "dur": 196
+  },
+  {
+   "n": 1845,
+   "title": "The Night Shift Choir",
+   "date": "2026-12-20",
+   "dur": 162
+  },
+  {
+   "n": 1843,
+   "title": "Close Enough to Hear You Breathe",
+   "date": "2026-12-20",
+   "dur": 213
+  },
+  {
+   "n": 1841,
+   "title": "Say It Plain",
+   "date": "2026-12-20",
+   "dur": 155
+  },
+  {
+   "n": 1839,
+   "title": "Deuce Takes the Harmony",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1837,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 189
+  },
+  {
+   "n": 1835,
+   "title": "Mentor's Hand",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1829,
+   "title": "Leon and Deuce",
+   "date": "2026-12-20",
+   "dur": 151
+  },
+  {
+   "n": 1823,
+   "title": "We Watch So Others Can Wake",
+   "date": "2026-12-20",
+   "dur": 123
+  },
+  {
+   "n": 1821,
+   "title": "God Is Love v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 237
+  },
+  {
+   "n": 1819,
+   "title": "TILL MERCY BREATHES v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 231
+  },
+  {
+   "n": 1817,
+   "title": "Callback v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 195
+  },
+  {
+   "n": 1815,
+   "title": "Bring the Bell Vamp v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 120
+  },
+  {
+   "n": 1813,
+   "title": "Love Remains v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 283
+  },
+  {
+   "n": 1811,
+   "title": "Walk the Way Home",
+   "date": "2026-12-20",
+   "dur": 254
+  },
+  {
+   "n": 1809,
+   "title": "Pulse Between Us",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1807,
+   "title": "Ease in the Turning",
+   "date": "2026-12-20",
+   "dur": 220
+  },
+  {
+   "n": 1805,
+   "title": "Counted by Love",
+   "date": "2026-12-20",
+   "dur": 240
+  },
+  {
+   "n": 1803,
+   "title": "Still Enough to Stand",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1801,
+   "title": "Weight of the Cross",
+   "date": "2026-12-20",
+   "dur": 296
+  },
+  {
+   "n": 1799,
+   "title": "Run Toward the Morning",
+   "date": "2026-12-20",
+   "dur": 218
+  },
+  {
+   "n": 1797,
+   "title": "I Forgive You First",
+   "date": "2026-12-20",
+   "dur": 257
+  },
+  {
+   "n": 1795,
+   "title": "Enough for Today",
+   "date": "2026-12-20",
+   "dur": 268
+  },
+  {
+   "n": 1793,
+   "title": "Seven Beats of Waiting",
+   "date": "2026-12-20",
+   "dur": 272
+  },
+  {
+   "n": 1791,
+   "title": "Stomp the Silence, Emmanuel",
+   "date": "2026-12-20",
+   "dur": 235
+  },
+  {
+   "n": 1789,
+   "title": "Joy Came Rushing In",
+   "date": "2026-12-20",
+   "dur": 254
+  },
+  {
+   "n": 1787,
+   "title": "Nations Rejoice, Peace for the Hungry",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1785,
+   "title": "Glory Breaks the Silence",
+   "date": "2026-12-20",
+   "dur": 253
+  },
+  {
+   "n": 1783,
+   "title": "Mercy for the Lonely",
+   "date": "2026-12-20",
+   "dur": 260
+  },
+  {
+   "n": 1773,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 218
+  },
+  {
+   "n": 1767,
+   "title": "Carol of the Bells (Fused and Funked) (Remastered) v6.1",
+   "date": "2026-12-20",
+   "dur": 242
+  },
+  {
+   "n": 1765,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1757,
+   "title": "Snow Miser",
+   "date": "2026-12-19",
+   "dur": 237
+  },
+  {
+   "n": 1755,
+   "title": "Snow Miser vs",
+   "date": "2026-12-19",
+   "dur": 245
+  },
+  {
+   "n": 1753,
+   "title": "Too Much",
+   "date": "2026-12-19",
+   "dur": 221
+  },
+  {
+   "n": 1751,
+   "title": "I'm Too Much",
+   "date": "2026-12-19",
+   "dur": 232
+  },
+  {
+   "n": 1743,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 221
+  },
+  {
+   "n": 1725,
+   "title": "The Most Wrecked v6.1",
+   "date": "2026-12-19",
+   "dur": 365
+  },
+  {
+   "n": 1723,
+   "title": "The Most (Remastered) v6.1",
+   "date": "2026-12-19",
+   "dur": 197
+  },
+  {
+   "n": 1717,
+   "title": "Miss Crystal (Cover) (Remastered) v6.1",
+   "date": "2026-12-19",
+   "dur": 231
+  },
+  {
+   "n": 1713,
+   "title": "Manger Zone v6.1",
+   "date": "2026-12-19",
+   "dur": 174
+  },
+  {
+   "n": 1711,
+   "title": "Christmas (Remastered) v6.1",
+   "date": "2026-12-19",
+   "dur": 187
+  },
+  {
+   "n": 1709,
+   "title": "Rudolph (Cover x2) v6.1",
+   "date": "2026-12-19",
+   "dur": 130
+  },
+  {
+   "n": 1707,
+   "title": "Merry Christmas, Hot and Cold (Children's Choir) v6.1",
+   "date": "2026-12-19",
+   "dur": 110
+  },
+  {
+   "n": 1705,
+   "title": "Merry Christmas to the Hot and Cold v6.1",
+   "date": "2026-12-19",
+   "dur": 112
+  },
+  {
+   "n": 1700,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 243
+  },
+  {
+   "n": 1663,
+   "title": "Kingdom of Dust",
+   "date": "2026-12-19",
+   "dur": 229
+  },
+  {
+   "n": 1628,
+   "title": "Love Will Find a Way (Remastered) v6.1",
+   "date": "2026-12-19",
+   "dur": 227
+  },
+  {
+   "n": 1624,
+   "title": "FORGIVEN",
+   "date": "2026-12-19",
+   "dur": 362
+  },
+  {
+   "n": 1623,
+   "title": "I WANT YOU II (Remastered)",
+   "date": "2026-12-19",
+   "dur": 208
+  },
+  {
+   "n": 1619,
+   "title": "There Is Power in the Name",
+   "date": "2026-12-19",
+   "dur": 247
+  },
+  {
+   "n": 1617,
+   "title": "If I Could Grow Wings",
+   "date": "2026-12-19",
+   "dur": 196
+  },
+  {
+   "n": 1614,
+   "title": "Mercy Came Running",
+   "date": "2026-12-18",
+   "dur": 329
+  },
+  {
+   "n": 1612,
+   "title": "The Night Heaven Came Down",
+   "date": "2026-12-18",
+   "dur": 354
+  },
+  {
+   "n": 1610,
+   "title": "Christmas Lights",
+   "date": "2026-12-18",
+   "dur": 253
+  },
+  {
+   "n": 1605,
+   "title": "You Shook Me All Night Long",
+   "date": "2026-12-18",
+   "dur": 223
+  },
+  {
+   "n": 1602,
+   "title": "10 Dance Redo",
+   "date": "2026-12-18",
+   "dur": 240
+  },
+  {
+   "n": 1600,
+   "title": "Little Black",
+   "date": "2026-12-18",
+   "dur": 109
+  },
+  {
+   "n": 1597,
+   "title": "Andrew Cover",
+   "date": "2026-12-18",
+   "dur": 369
+  },
+  {
+   "n": 1594,
+   "title": "Lift Me Up",
+   "date": "2026-12-18",
+   "dur": 233
+  },
+  {
+   "n": 1592,
+   "title": "Halls of Stone",
+   "date": "2026-12-18",
+   "dur": 360
+  },
+  {
+   "n": 1590,
+   "title": "Beautiful Place",
+   "date": "2026-12-18",
+   "dur": 253
+  },
+  {
+   "n": 1588,
+   "title": "What a Beautiful Name (reimagined)",
+   "date": "2026-12-17",
+   "dur": 61
+  },
+  {
+   "n": 1584,
+   "title": "Come What May (B Linked Redo)",
+   "date": "2026-12-17",
+   "dur": 288
+  },
+  {
+   "n": 1580,
+   "title": "God I Look to You (Advanced Prompt Experiment)",
+   "date": "2026-12-17",
+   "dur": 302
+  },
+  {
+   "n": 1578,
+   "title": "Please Fall on Me",
+   "date": "2026-12-17",
+   "dur": 182
+  },
+  {
+   "n": 1576,
+   "title": "Love and Joy Come to You",
+   "date": "2026-12-17",
+   "dur": 241
+  },
+  {
+   "n": 1572,
+   "title": "Put the Gavel Down",
+   "date": "2026-12-17",
+   "dur": 252
+  },
+  {
+   "n": 1570,
+   "title": "Christmas Let Him Say It At Last",
+   "date": "2026-12-17",
+   "dur": 335
+  },
+  {
+   "n": 1568,
+   "title": "Ges\u00f9 Bambino",
+   "date": "2026-12-17",
+   "dur": 296
+  },
+  {
+   "n": 1558,
+   "title": "Sad Set Free",
+   "date": "2026-12-16",
+   "dur": 280
+  },
+  {
+   "n": 1556,
+   "title": "Nothing Else",
+   "date": "2026-12-16",
+   "dur": 302
+  },
+  {
+   "n": 1554,
+   "title": "UNFORGIVEN",
+   "date": "2026-12-16",
+   "dur": 318
+  },
+  {
+   "n": 1552,
+   "title": "Sleep With Both Eyes Open",
+   "date": "2026-12-16",
+   "dur": 265
+  },
+  {
+   "n": 1550,
+   "title": "Master Serve",
+   "date": "2026-12-16",
+   "dur": 386
+  },
+  {
+   "n": 1548,
+   "title": "Billy Who?",
+   "date": "2026-12-16",
+   "dur": 337
+  },
+  {
+   "n": 1546,
+   "title": "For Whom the Bell Tolls",
+   "date": "2026-12-16",
+   "dur": 257
+  },
+  {
+   "n": 1544,
+   "title": "THE TOLL",
+   "date": "2026-12-16",
+   "dur": 256
+  },
+  {
+   "n": 1526,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 328
+  },
+  {
+   "n": 1508,
+   "title": "Up on the Roof",
+   "date": "2026-12-16",
+   "dur": 315
+  },
+  {
+   "n": 1313,
+   "title": "The Yellow Rose of Texas",
+   "date": "2026-12-07",
+   "dur": 185
+  },
+  {
+   "n": 1311,
+   "title": "You Ain't Seen Nothing Yet",
+   "date": "2026-12-07",
+   "dur": 167
+  },
+  {
+   "n": 1304,
+   "title": "Christmastime in the Glass",
+   "date": "2026-12-07",
+   "dur": 226
+  },
+  {
+   "n": 1302,
+   "title": "It's Christmastime in the Glass City",
+   "date": "2026-12-07",
+   "dur": 177
+  },
+  {
+   "n": 1298,
+   "title": "Central Avenue",
+   "date": "2026-12-06",
+   "dur": 140
+  },
+  {
+   "n": 1294,
+   "title": "Praise for the Singing",
+   "date": "2026-12-06",
+   "dur": 158
+  },
+  {
+   "n": 1289,
+   "title": "One Night in December",
+   "date": "2026-12-05",
+   "dur": 188
+  },
+  {
+   "n": 1287,
+   "title": "Punk Rock Christmas",
+   "date": "2026-12-05",
+   "dur": 208
+  },
+  {
+   "n": 1285,
+   "title": "Mastertri",
+   "date": "2026-12-05",
+   "dur": 229
+  },
+  {
+   "n": 1283,
+   "title": "Good Times for a Change",
+   "date": "2026-12-04",
+   "dur": 166
+  },
+  {
+   "n": 1280,
+   "title": "A Whiter Shade of When a Man",
+   "date": "2026-12-04",
+   "dur": 164
+  },
+  {
+   "n": 1276,
+   "title": "Isn't It Good Norwegian (Remastered)",
+   "date": "2026-12-03",
+   "dur": 124
+  },
+  {
+   "n": 1272,
+   "title": "The Lights came up",
+   "date": "2026-12-03",
+   "dur": 230
+  },
+  {
+   "n": 1271,
+   "title": "Run, Run, Rudolph",
+   "date": "2026-12-03",
+   "dur": 245
+  },
+  {
+   "n": 1218,
+   "title": "Scs1",
+   "date": "2026-12-03",
+   "dur": 196
+  },
+  {
+   "n": 1216,
+   "title": "Santa's Got a Boogie Woogie",
+   "date": "2026-12-03",
+   "dur": 292
+  },
+  {
+   "n": 1195,
+   "title": "Christ the Lord",
+   "date": "2026-11-30",
+   "dur": 226
+  },
+  {
+   "n": 1156,
+   "title": "HO HO HO\u2014WRONG! (Cover)",
+   "date": "2026-11-26",
+   "dur": 249
+  },
+  {
+   "n": 1141,
+   "title": "Frosty the Snowman",
+   "date": "2026-11-26",
+   "dur": 184
+  },
+  {
+   "n": 1133,
+   "title": "Paradise Without the Love",
+   "date": "2026-11-25",
+   "dur": 223
+  },
+  {
+   "n": 1127,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 188
+  },
+  {
+   "n": 1105,
+   "title": "Ahquarious",
+   "date": "2026-11-24",
+   "dur": 195
+  },
+  {
+   "n": 1103,
+   "title": "Yuletide Joy (Cover)",
+   "date": "2026-11-24",
+   "dur": 203
+  },
+  {
+   "n": 1101,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 217
+  },
+  {
+   "n": 1094,
+   "title": "Leave the Key Inside the Lock",
+   "date": "2026-11-24",
+   "dur": 239
+  },
+  {
+   "n": 1092,
+   "title": "Eye Sang the Carol",
+   "date": "2026-11-24",
+   "dur": 259
+  },
+  {
+   "n": 1050,
+   "title": "I Am a Victor",
+   "date": "2026-11-24",
+   "dur": 263
+  },
+  {
+   "n": 1038,
+   "title": "Hunting Turkeys at the Walmart",
+   "date": "2026-11-24",
+   "dur": 267
+  },
+  {
+   "n": 1137,
+   "title": "You Finish What You Begin",
+   "date": "2026-11-20",
+   "dur": 219
+  },
+  {
+   "n": 559,
+   "title": "We Need a Little Christmas",
+   "date": "2026-11-19",
+   "dur": 174
+  },
+  {
+   "n": 1,
+   "title": "Birdseed Snow",
+   "date": "2026-11-19",
+   "dur": 216
+  },
+  {
+   "n": 606,
+   "title": "Christmas Chicks in the Coop",
+   "date": "2026-11-18",
+   "dur": 186
+  },
+  {
+   "n": 678,
+   "title": "Nativity (Kenya)",
+   "date": "2026-11-17",
+   "dur": 249
+  },
+  {
+   "n": 1056,
+   "title": "This Is The Day",
+   "date": "2026-11-15",
+   "dur": 270
+  },
+  {
+   "n": 1054,
+   "title": "Roodolff the Red-Nosed",
+   "date": "2026-11-15",
+   "dur": 188
+  },
+  {
+   "n": 1063,
+   "title": "reemember",
+   "date": "2026-11-13",
+   "dur": 253
+  },
+  {
+   "n": 1059,
+   "title": "Mee and My Drum",
+   "date": "2026-11-13",
+   "dur": 210
+  },
+  {
+   "n": 1066,
+   "title": "Bumbulls Bounce",
+   "date": "2026-11-12",
+   "dur": 171
+  },
+  {
+   "n": 118,
+   "title": "Batenikid",
+   "date": "2026-06-12",
+   "dur": null
+  },
+  {
+   "n": 116,
+   "title": "His Love Is the Only Thing",
+   "date": "2026-06-12",
+   "dur": null
+  },
+  {
+   "n": 127,
+   "title": "Glass Cracks Eye",
+   "date": "2026-06-01",
+   "dur": null
+  },
+  {
+   "n": 145,
+   "title": "I'd GO",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 158,
+   "title": "Blinded",
+   "date": "2026-05-17",
+   "dur": null
+  },
+  {
+   "n": 164,
+   "title": "witchy",
+   "date": "2026-05-09",
+   "dur": null
+  },
+  {
+   "n": 177,
+   "title": "VirgilBach x Ode 2 (Mashup)",
+   "date": "2026-05-01",
+   "dur": null
+  },
+  {
+   "n": 174,
+   "title": "VirgilBach x Carousel x Waltz God Drop (Mashup)",
+   "date": "2026-05-01",
+   "dur": null
+  },
+  {
+   "n": 193,
+   "title": "Barefoot Heart",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 186,
+   "title": "Take a dip in the water... (Remastered) (Cover)",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 183,
+   "title": "Jesus Captain Starship",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 181,
+   "title": "Untitled 2 (Remastered)",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 198,
+   "title": "Skipper Stichin' Kingdom 26",
+   "date": "2026-04-19",
+   "dur": null
+  },
+  {
+   "n": 204,
+   "title": "Highway Van Fireworks",
+   "date": "2026-04-15",
+   "dur": null
+  },
+  {
+   "n": 215,
+   "title": "Wakin on the Edge",
+   "date": "2026-04-07",
+   "dur": null
+  },
+  {
+   "n": 220,
+   "title": "No label\u2026 no system\u2026",
+   "date": "2026-03-23",
+   "dur": null
+  },
+  {
+   "n": 225,
+   "title": "HE IS",
+   "date": "2026-03-03",
+   "dur": null
+  },
+  {
+   "n": 231,
+   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "date": "2026-02-08",
+   "dur": null
+  },
+  {
+   "n": 1073,
+   "title": "Feelings",
+   "date": "2026-01-12",
+   "dur": 263
+  },
+  {
+   "n": 248,
+   "title": "THE BRICKS ON MY SOUL",
+   "date": "2026-01-09",
+   "dur": null
+  },
+  {
+   "n": 247,
+   "title": "The Fringe",
+   "date": "2026-01-09",
+   "dur": null
+  },
+  {
+   "n": 1081,
+   "title": "I know",
+   "date": "2026-01-06",
+   "dur": 15
+  },
+  {
+   "n": 1150,
+   "title": "Celebrate the King (early) (Cover)",
+   "date": "2025-11-27",
+   "dur": 300
+  },
+  {
+   "n": 1076,
+   "title": "Star of Bethlehem",
+   "date": "2025-11-19",
+   "dur": 220
+  },
+  {
+   "n": 1145,
+   "title": "odetomeep (Cover)",
+   "date": "2024-12-17",
+   "dur": 99
+  },
+  {
+   "n": 1146,
+   "title": "O Holy Night (Cover)",
+   "date": "2024-12-15",
+   "dur": 125
+  },
+  {
+   "n": 1041,
+   "title": "Sing Ovv The Guhdness Ovv God",
+   "date": "",
+   "dur": 203
+  },
+  {
+   "n": 1016,
+   "title": "The Star Still Burns",
+   "date": "",
+   "dur": 233
+  },
+  {
+   "n": 1011,
+   "title": "Eternal Flame",
+   "date": "",
+   "dur": 239
+  },
+  {
+   "n": 1001,
+   "title": "Sleigh Bells",
+   "date": "",
+   "dur": 248
+  },
+  {
+   "n": 999,
+   "title": "I Am He",
+   "date": "",
+   "dur": 112
+  },
+  {
+   "n": 998,
+   "title": "Jingle All the Way",
+   "date": "",
+   "dur": 202
+  },
+  {
+   "n": 995,
+   "title": "Winter Song",
+   "date": "",
+   "dur": 238
+  },
+  {
+   "n": 992,
+   "title": "Rocky and Bullwinkle",
+   "date": "",
+   "dur": 216
+  },
+  {
+   "n": 990,
+   "title": "Begin With Their Dignity",
+   "date": "",
+   "dur": 214
+  },
+  {
+   "n": 986,
+   "title": "One More Step",
+   "date": "",
+   "dur": 249
+  },
+  {
+   "n": 984,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 230
+  },
+  {
+   "n": 978,
+   "title": "Don't Look Back (Remastered)",
+   "date": "",
+   "dur": 256
+  },
+  {
+   "n": 963,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 259
+  },
+  {
+   "n": 946,
+   "title": "Back to the Cross",
+   "date": "",
+   "dur": 274
+  },
+  {
+   "n": 937,
+   "title": "Watch Your Mouth",
+   "date": "",
+   "dur": 212
+  },
+  {
+   "n": 936,
+   "title": "Watch Your Words",
+   "date": "",
+   "dur": 213
+  },
+  {
+   "n": 927,
+   "title": "Rosie",
+   "date": "",
+   "dur": 278
+  },
+  {
+   "n": 916,
+   "title": "Master, Master",
+   "date": "",
+   "dur": 454
+  },
+  {
+   "n": 911,
+   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "date": "",
+   "dur": 317
+  },
+  {
+   "n": 907,
+   "title": "A Little Help From My King",
+   "date": "",
+   "dur": 250
+  },
+  {
+   "n": 902,
+   "title": "So This Is Christmas",
+   "date": "",
+   "dur": 188
+  },
+  {
+   "n": 899,
+   "title": "Merry Christmas",
+   "date": "",
+   "dur": 225
+  }
+ ]
+}
