@@ -500,7 +500,7 @@ function playList(list,i,useShuffle){
  if(useShuffle&&!shuffle){shuffle=true;store.set('shuffle',true)}
  playAt(qi);openNP(false);
 }
-let fading=false;
+let fading=false,fadeToken=0;
 async function playAt(i,opts={}){
  if(!queue.length)return;qi=(i+queue.length)%queue.length;const s=queue[qi];const seq=++playSeq;
  syncPlayer();$('#err').textContent='Loading…';$('#miniPlay').textContent='⏸';$('#npPlay').textContent='⏸';lastSyncKey='';
@@ -530,8 +530,8 @@ function setDeckLevel(d,level){ // 0..1 of user volume
  d.level=level;
 }
 function crossfadeDecks(from,to,secs){
- fading=true;const t0=performance.now();
- (function step(){const k=Math.min(1,(performance.now()-t0)/(secs*1000));
+ fading=true;const tok=++fadeToken;const t0=performance.now();
+ (function step(){if(tok!==fadeToken)return;const k=Math.min(1,(performance.now()-t0)/(secs*1000));
   setDeckLevel(from,Math.cos(k*Math.PI/2));setDeckLevel(to,Math.sin(k*Math.PI/2));
   if(k<1)requestAnimationFrame(step);
   else{from.el.pause();setDeckLevel(from,1);setDeckLevel(to,1);fading=false}})();
@@ -547,9 +547,11 @@ async function prefetchNext(){
  }catch(e){}
 }
 const au=()=>activeDeck?activeDeck.el:decks[0].el;
+function pauseAll(){fadeToken++;fading=false;clearTimeout(scrubT);
+ decks.forEach(d=>{if(!d.el.paused)d.el.pause();setDeckLevel(d,1)})}
 function toggle(){if(qi<0||!activeDeck){playList(songs,0,shuffle);return}
  const el=au();if(el.paused){if(AC&&AC.state==='suspended')AC.resume();
-  el.play().catch(()=>playAt(qi))}else el.pause();syncPlayer()}
+  el.play().catch(()=>playAt(qi))}else pauseAll();syncPlayer()}
 function next(auto){
  if(loop==='one'&&auto){au().currentTime=0;au().play();return}
  if(qi>=queue.length-1&&loop==='off'&&auto){syncPlayer();return}
@@ -596,7 +598,7 @@ $('#queueList').addEventListener('click',e=>{
   queue.splice(i,1);if(i<qi)qi--;renderQueue();toast('Removed from queue')}});
 function openNP(open=true){$('#np').classList.toggle('open',open);if(open){lastSyncKey='';syncPlayer();renderQueue();updateEqState()}}
 /* time: throttled text, transform-only progress, crossfade trigger */
-let seeking=false,lastText=0;
+let seeking=false,lastText=0,scrubT=0;
 function onTime(d){
  const el=d.el,dur=el.duration||(queue[qi]&&queue[qi].dur)||0;
  $('#miniBar').style.transform='scaleX('+(dur?el.currentTime/dur:0)+')';
@@ -669,7 +671,6 @@ $('#vol').value=Math.round(vol*100);
 $('#vol').oninput=e=>{vol=e.target.value/100;store.set('vol',vol);
  decks.forEach(d=>{if(!d.graphed)d.el.volume=vol*(d.level==null?1:d.level)});
  if(master&&AC)master.gain.setTargetAtTime(vol,AC.currentTime,.03)};
-let scrubT=0;
 $('#seek').addEventListener('pointerdown',()=>seeking=true);
 $('#seek').addEventListener('input',e=>{const el=au();if(!el.duration)return;
  const t=el.duration*e.target.value/1000;$('#tCur').textContent=fmt(t);
@@ -690,6 +691,10 @@ document.addEventListener('keydown',e=>{
 if(new URLSearchParams(location.search).get('tv')==='1'||/Silk|FireTV|AFT/i.test(navigator.userAgent))document.body.classList.add('tv');
 if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='127.0.0.1'||location.hostname==='localhost'))
  navigator.serviceWorker.register('sw.js').catch(()=>{});
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden)return; // hidden: keep playing, media session owns lock controls
+ if(activeDeck&&!activeDeck.el.paused&&AC&&AC.state==='suspended')AC.resume();
+ lastSyncKey='';syncPlayer()});
 buildSoundUI();
 window.__sp={get decks(){return decks},get AC(){return AC},get analyser(){return analyser},
  get queue(){return queue},get qi(){return qi},eqState:()=>({preset:eqPreset,gains:currentGains(),soundCheck,xfade,
