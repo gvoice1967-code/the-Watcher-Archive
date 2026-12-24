@@ -3,11 +3,11 @@
  "model": "FM-POD-1",
  "os": "3.0.0-rc38",
  "build": "rc38-20261219-clean-resume",
- "updated": "2026-12-23T21:39:03.888602+00:00",
- "count": 1003,
+ "updated": "2026-12-24T07:52:07.793024+00:00",
+ "count": 1005,
  "videos": {
   "folder": "gitdisk/videos",
-  "count": 1003,
+  "count": 1005,
   "access": "admin",
   "kind": "generated",
   "note": "One video per MP3; rc27 one device, playback screen is the video, no visualizer inside it, only one main visualizer; pulse glow to music. Recipes admin access; public canvas renders from cover art, locked demos only until unlock."
@@ -83,6 +83,56 @@
   "note": "Default playlists: Newest 10 dynamic in OS; AI, Christmas, Not Christmas; genre and mood lists selectable under Playlists > Genres / Moods, loaded on demand."
  },
  "songs": [
+  {
+   "n": 2027,
+   "title": "gby",
+   "exactTitle": "gby",
+   "group": "gby--2026-12-23",
+   "take": 2,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-23",
+   "dateUnknown": false,
+   "dur": 115,
+   "cover": "https://cdn1.suno.ai/image_large_8d0f159e-12bc-401c-9885-6d1ce79a0484.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/8d0f159e-12bc-401c-9885-6d1ce79a0484",
+   "suno": "https://suno.com/song/8d0f159e-12bc-401c-9885-6d1ce79a0484",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/2027.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
+  {
+   "n": 2026,
+   "title": "gby",
+   "exactTitle": "gby",
+   "group": "gby--2026-12-23",
+   "take": 1,
+   "takes": 2,
+   "variant": [],
+   "date": "2026-12-23",
+   "dateUnknown": false,
+   "dur": 163,
+   "cover": "https://cdn1.suno.ai/image_large_150c9edc-93ae-4217-a618-dbf28d05aa72.jpeg",
+   "url": "https://xtools.questloops.com/api/suno/audio/150c9edc-93ae-4217-a618-dbf28d05aa72",
+   "suno": "https://suno.com/song/150c9edc-93ae-4217-a618-dbf28d05aa72",
+   "christmas": true,
+   "ai": true,
+   "video": {
+    "file": "videos/2026.fmvid",
+    "kind": "generated",
+    "access": "admin",
+    "w": 640,
+    "h": 360,
+    "style": "cover-pan-logo-title"
+   }
+  },
   {
    "n": 2025,
    "title": "Wonderful Christmastime",

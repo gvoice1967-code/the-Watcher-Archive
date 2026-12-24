@@ -3,9 +3,21 @@
  "id": "newest-25",
  "default": true,
  "sort": "catalog-order",
- "updated": "2026-12-23T21:39:03.888602+00:00",
+ "updated": "2026-12-24T07:52:07.793024+00:00",
  "count": 25,
  "songs": [
+  {
+   "n": 2027,
+   "title": "gby",
+   "date": "2026-12-23",
+   "dur": 115
+  },
+  {
+   "n": 2026,
+   "title": "gby",
+   "date": "2026-12-23",
+   "dur": 163
+  },
   {
    "n": 2025,
    "title": "Wonderful Christmastime",
@@ -143,18 +155,6 @@
    "title": "Holy Ghost, Come On In",
    "date": "2026-12-22",
    "dur": 289
-  },
-  {
-   "n": 2002,
-   "title": "Holy Ghost, Come On In",
-   "date": "2026-12-22",
-   "dur": 265
-  },
-  {
-   "n": 2001,
-   "title": "Seyahtw 2",
-   "date": "2026-12-22",
-   "dur": 298
   }
  ]
 }

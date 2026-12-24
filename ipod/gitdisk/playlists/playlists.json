@@ -1,12 +1,12 @@
 {
  "name": "SiriusPAWS / PawPod1000 master playlists",
- "updated": "2026-12-23T21:39:03.888602+00:00",
+ "updated": "2026-12-24T07:52:07.793024+00:00",
  "playlists": [
   {
    "id": "all-songs",
    "name": "All Songs",
    "default": true,
-   "count": 1003,
+   "count": 1005,
    "file": "playlists/all-songs.json",
    "category": "library"
   },
@@ -22,7 +22,7 @@
    "id": "christmas",
    "name": "Christmas",
    "default": true,
-   "count": 381,
+   "count": 383,
    "file": "playlists/christmas.json",
    "category": "season"
   },
@@ -38,7 +38,7 @@
    "id": "ai",
    "name": "AI",
    "default": true,
-   "count": 233,
+   "count": 235,
    "file": "playlists/ai.json",
    "category": "provenance"
   },
@@ -62,7 +62,7 @@
    "id": "one-version-1",
    "name": "Every Song Once",
    "default": true,
-   "count": 443,
+   "count": 444,
    "file": "playlists/one-version-1.json",
    "category": "library"
   },
@@ -70,7 +70,7 @@
    "id": "one-version-2",
    "name": "One Version \u2014 Set 2",
    "default": true,
-   "count": 205,
+   "count": 206,
    "file": "playlists/one-version-2.json",
    "category": "archive"
   },

@@ -1,1 +1,10 @@
-{"ok":true,"name":"SiriusPAWS Music","catalog":1003,"playlists":12,"christmas":381,"yearRound":622,"source":"../ipod/gitdisk master","radio":false}
+{
+ "ok": true,
+ "name": "SiriusPAWS Music",
+ "catalog": 1005,
+ "playlists": 12,
+ "christmas": 383,
+ "yearRound": 622,
+ "source": "../ipod/gitdisk master",
+ "radio": false
+}
