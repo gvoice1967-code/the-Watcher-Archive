@@ -692,6 +692,7 @@ var autoplayTimer=null, playToken=0;
    cued / unstarted / buffering state -- the iPod starts it, unmuted,
    with retries until it is actually playing. No second tap. */
 var intendPlay=false, readyTimers=[], pauseRetries=0, soundHeldResumed=false;
+var listenTimer=null, ytReady=false;
 var CAPTION_DEFAULT="Angel & Paul Crites — a legacy player. Select a video and it autoplays alone on the handset display; MENU shows its information.";
 /* The player has two states. "info": title, speaker and description are shown
    and the iframe stays blank -- no video loads. "video": the iframe is the
@@ -880,6 +881,25 @@ function clearReadyTimers(){
   readyTimers.forEach(function(t){ clearTimeout(t); });
   readyTimers=[];
 }
+function stopListening(){
+  if(listenTimer){ clearInterval(listenTimer); listenTimer=null; }
+}
+/* Repeat the API handshake until the player answers: a single
+   "listening" post can land before the embed is ready to hear it,
+   and then onReady / state events never arrive. */
+function startListening(token){
+  stopListening(); ytReady=false;
+  var ask=function(){
+    if(token!==playToken||playerMode!=="video"||ytReady){ stopListening(); return; }
+    try{
+      frameEl.contentWindow.postMessage(JSON.stringify({
+        event:"listening", id:"crites-player", channel:"widget"
+      }), "https://www.youtube.com");
+    }catch(e){}
+  };
+  ask();
+  listenTimer=setInterval(ask,250);
+}
 /* Start it now: unmuted, full volume, play. Called the instant the
    player reports ready and on every not-yet-playing state report
    while the play intention stands. */
@@ -921,7 +941,7 @@ function scheduleMutedFallback(token){
   },2200);
 }
 function unloadFrame(){
-  clearAutoplayTimer(); clearReadyTimers(); intendPlay=false;
+  clearAutoplayTimer(); clearReadyTimers(); stopListening(); intendPlay=false;
   var src=frameEl.getAttribute("src");
   if(src&&src!=="about:blank") frameEl.src="about:blank";
 }
@@ -1016,12 +1036,8 @@ function togglePlay(){
    video ending clears that intention. */
 frameEl.addEventListener("load",function(){
   if(playerMode!=="video")return;
-  try{
-    frameEl.contentWindow.postMessage(JSON.stringify({
-      event:"listening", id:"crites-player", channel:"widget"
-    }), "https://www.youtube.com");
-  }catch(e){}
   var token=playToken;
+  startListening(token);
   readyTimers.push(setTimeout(function(){
     if(token===playToken)startWhenReady();
   },350));
@@ -1033,6 +1049,7 @@ window.addEventListener("message",function(e){
   try{ data=typeof e.data==="string"?JSON.parse(e.data):e.data; }catch(err){ return; }
   if(!data||typeof data!=="object")return;
   if(data.event==="onReady"){
+    ytReady=true; stopListening();
     /* Ready means start it: the play intention was already given. */
     startWhenReady();
     return;
@@ -1042,7 +1059,7 @@ window.addEventListener("message",function(e){
   else if(data.event==="infoDelivery"&&data.info&&typeof data.info.playerState==="number")
     state=data.info.playerState;
   if(state===null)return;
-  ytState=state;
+  ytState=state; ytReady=true; stopListening();
   if(state===1){ /* playing */
     playing=true;
     clearAutoplayTimer(); clearReadyTimers(); pauseRetries=0;
