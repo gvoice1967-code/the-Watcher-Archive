@@ -68,6 +68,15 @@ h2{font-size:23px;margin:30px 0 12px;letter-spacing:-.02em}
 @keyframes sh{to{background-position:-200% 0}}
 .skelrow{height:70px;margin:8px 0}.skelcard{width:172px;height:172px;flex:0 0 auto}
 @media(prefers-reduced-motion:reduce){.skel{animation:none}button{transition:none}}
+/* glowing network status frame on song art (iPod language, subtle) */
+#miniArt,#npArt,.row.playing img,.row.playing .ph,.card.current img,.card.current .ph{border:2px solid rgba(255,255,255,.18);box-shadow:0 0 0 1px rgba(255,255,255,.06),0 0 14px rgba(160,170,190,.18);transition:border-color .25s,box-shadow .25s,filter .25s}
+body[data-art-status="loading"] #miniArt,body[data-art-status="loading"] #npArt,body[data-art-status="loading"] .row.playing img,body[data-art-status="loading"] .card.current img{border-color:#f5b942;animation:artPulse 1.05s ease-in-out infinite}
+body[data-art-status="playing"] #miniArt,body[data-art-status="playing"] #npArt,body[data-art-status="playing"] .row.playing img,body[data-art-status="playing"] .card.current img{border-color:#2ee6a8;box-shadow:0 0 0 1px rgba(46,230,168,.35),0 0 18px rgba(34,211,238,.45),0 18px 50px rgba(0,0,0,.45)}
+body[data-art-status="paused"] #miniArt,body[data-art-status="paused"] #npArt,body[data-art-status="paused"] .row.playing img,body[data-art-status="paused"] .card.current img{border-color:rgba(180,190,210,.35);box-shadow:0 0 8px rgba(140,150,175,.16);filter:saturate(.82) brightness(.88)}
+body[data-art-status="error"] #miniArt,body[data-art-status="error"] #npArt,body[data-art-status="error"] .row.playing img,body[data-art-status="error"] .card.current img{border-color:#ff4d5e;box-shadow:0 0 0 1px rgba(255,77,94,.4),0 0 18px rgba(255,77,94,.5)}
+@keyframes artPulse{0%,100%{box-shadow:0 0 0 1px rgba(245,185,66,.25),0 0 8px rgba(245,185,66,.28)}50%{box-shadow:0 0 0 2px rgba(245,185,66,.55),0 0 22px rgba(245,185,66,.65)}}
+@media(prefers-reduced-motion:reduce){body[data-art-status="loading"] #miniArt,body[data-art-status="loading"] #npArt{animation:none}}
+
 #mini{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(24,24,32,.96);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;gap:14px}
 #mini.show{display:flex}
 #mini img{width:52px;height:52px;border-radius:8px;object-fit:cover;background:#222}
@@ -135,7 +144,7 @@ input[type=range]{width:100%;accent-color:var(--accent);height:34px;touch-action
 @media(min-width:1600px){#side{width:320px;flex-basis:320px}#scroll{padding:40px 56px 150px}h1{font-size:48px}.nav,.plnav{font-size:18px}.row .t{font-size:17px}}
 body.tv #side{width:340px;flex-basis:340px}
 body.tv button:focus{outline:4px solid var(--accent);background:var(--panel2)}
-</style></head><body>
+</style></head><body data-art-status="ready">
 <div id="app">
  <aside id="side" aria-label="Sidebar"></aside>
  <div id="main"><div id="scroll" tabindex="-1"></div></div>
@@ -277,7 +286,7 @@ function derived(id){ // instant shelves from the index while playlist files war
 }
 function sub(s){const bits=['FLOGGING MARS'];if(s.date)bits.push(s.date);if(s.christmas)bits.push('Christmas');return bits.join(' · ')}
 const img=(s,sz)=>s.cover?`<img loading="lazy" decoding="async" width="${sz}" height="${sz}" src="${esc(s.cover)}" alt="" onerror="this.style.visibility='hidden'">`:'<span class="ph"></span>';
-function card(s){return `<button class="card" data-play="${s.n}" aria-label="Play ${esc(s.title)}">${img(s,172)}<div class="t">${esc(s.title)}</div><div class="s">${esc(sub(s))}</div></button>`}
+function card(s){const cur=queue[qi]&&queue[qi].n===s.n;return `<button class="card${cur?' current':''}" data-play="${s.n}" aria-label="Play ${esc(s.title)}">${img(s,172)}<div class="t">${esc(s.title)}</div><div class="s">${esc(sub(s))}</div></button>`}
 const ROWH=70;
 function rowHtml(s,i){const cur=queue[qi]&&queue[qi].n===s.n;
  return `<button class="row${cur?' playing':''}" data-play="${s.n}" data-i="${i}" style="transform:translateY(${i*ROWH}px)" aria-label="Play ${esc(s.title)}">${img(s,52)}<span class="meta"><span class="t">${esc(s.title)}</span><span class="s">${esc(sub(s))}</span></span>${cur?'<span class="eq">♪</span>':''}<span class="d">${fmt(s.dur)}</span></button>`}
@@ -427,10 +436,14 @@ function makeDeck(el){
  if(!el)document.body.appendChild(d.el);
  d.el.volume=vol;
  d.el.addEventListener('timeupdate',()=>{if(d===activeDeck)onTime(d)});
- d.el.addEventListener('play',()=>{if(d===activeDeck)syncPlayer()});
- d.el.addEventListener('pause',()=>{if(d===activeDeck)syncPlayer()});
+ d.el.addEventListener('play',()=>{if(d===activeDeck){setArtStatus('playing');syncPlayer()}});
+ d.el.addEventListener('playing',()=>{if(d===activeDeck)setArtStatus('playing')});
+ d.el.addEventListener('waiting',()=>{if(d===activeDeck)setArtStatus('loading')});
+ d.el.addEventListener('stalled',()=>{if(d===activeDeck&&!d.el.paused)setArtStatus('loading')});
+ d.el.addEventListener('canplay',()=>{if(d===activeDeck&&artStatus==='loading')setArtStatus(d.el.paused?'paused':'playing')});
+ d.el.addEventListener('pause',()=>{if(d===activeDeck){if(artStatus!=='error')setArtStatus(queue[qi]?'paused':'ready');syncPlayer()}});
  d.el.addEventListener('ended',()=>{if(d===activeDeck&&!fading)next(true)});
- d.el.addEventListener('error',()=>{if(d===activeDeck&&d.el.src&&!d.retried){d.retried=true;blobFallback(d)}});
+ d.el.addEventListener('error',()=>{if(d===activeDeck&&d.el.src){setArtStatus('loading');if(!d.retried){d.retried=true;blobFallback(d)}}});
  decks.push(d);return d;
 }
 function graphDeck(d){
@@ -482,8 +495,8 @@ async function blobFallback(d){ // xtools seek fix from PawPod: full blob when s
  try{if(!blobCache[s.n]){const r=await fetch(s.url);if(!r.ok)throw 0;
    blobCache[s.n]=URL.createObjectURL(await r.blob())}
   const at=d.el.currentTime||0;d.el.src=blobCache[s.n];d.el.load();
-  d.el.currentTime=at;await d.el.play();$('#err').textContent='';
- }catch(e){$('#err').textContent='Audio error — tap next or try again.'}
+  d.el.currentTime=at;await d.el.play();setArtStatus('playing');$('#err').textContent='';
+ }catch(e){setArtStatus('error');$('#err').textContent='Audio error — tap next or try again.'}
 }
 function pickDeck(s,wantEq,forceOther){
  let d=decks.find(x=>x!==activeDeck&&(wantEq?true:!x.graphed));
@@ -509,7 +522,7 @@ function playList(list,i,useShuffle){
 let fading=false,fadeToken=0;
 async function playAt(i,opts={}){
  if(!queue.length)return;qi=(i+queue.length)%queue.length;const s=queue[qi];const seq=++playSeq;
- syncPlayer();$('#err').textContent='Loading…';$('#miniPlay').textContent='⏸';$('#npPlay').textContent='⏸';lastSyncKey='';
+ setArtStatus('loading');syncPlayer();$('#err').textContent='Loading…';$('#miniPlay').textContent='⏸';$('#npPlay').textContent='⏸';lastSyncKey='';
  const wantEq=eqOn()&&(corsKnown(s)||await probeCors(s));
  if(seq!==playSeq)return;
  const d=pickDeck(s,wantEq,!!opts.fade);const prev=activeDeck;
@@ -521,13 +534,13 @@ async function playAt(i,opts={}){
   setDeckLevel(d,opts.fade?0:1);
   if(AC&&AC.state==='suspended')await AC.resume();
   await d.el.play();if(seq!==playSeq)return;
-  activeDeck=d;$('#err').textContent='';HC.start(s.n,s.dur||d.el.duration||0);media(s);
+  activeDeck=d;setArtStatus('playing');$('#err').textContent='';HC.start(s.n,s.dur||d.el.duration||0);media(s);
   if(opts.fade&&prev&&prev!==d)crossfadeDecks(prev,d,opts.fade);
   else if(prev&&prev!==d){prev.el.pause()}
   updateEqState(s,wantEq);prefetchNext();
  }catch(e){if(seq!==playSeq)return;
   if(!d.retried&&(s.url||'').includes('xtools')){d.song=s;activeDeck=d;blobFallback(d)}
-  else{$('#err').textContent='Could not load “'+s.title+'”. Tap next or try again.';toast('Could not load '+s.title)}}
+  else{setArtStatus('error');$('#err').textContent='Could not load “'+s.title+'”. Tap next or try again.';toast('Could not load '+s.title)}}
  syncPlayer();renderQueue();if(vlist)vlist.refresh();
 }
 function setDeckLevel(d,level){ // 0..1 of user volume
@@ -553,11 +566,12 @@ async function prefetchNext(){
  }catch(e){}
 }
 const au=()=>activeDeck?activeDeck.el:decks[0].el;
+let artStatus='ready';function setArtStatus(v){artStatus=v;document.body.dataset.artStatus=v;const label={loading:'Loading song',playing:'Playing',paused:'Paused',error:'Audio error',ready:'Ready'}[v]||v;$('#miniArt').title=label;$('#npArt').title=label;$('#miniArt').setAttribute('aria-label',label);$('#npArt').setAttribute('aria-label','Cover art — '+label)}
 function pauseAll(){fadeToken++;fading=false;clearTimeout(scrubT);
  decks.forEach(d=>{if(!d.el.paused)d.el.pause();setDeckLevel(d,1)})}
 function toggle(){if(qi<0||!activeDeck){playList(songs,0,shuffle);return}
  const el=au();if(el.paused){if(AC&&AC.state==='suspended')AC.resume();
-  el.play().catch(()=>playAt(qi))}else pauseAll();syncPlayer()}
+  el.play().catch(()=>playAt(qi))}else{pauseAll();setArtStatus('paused')}syncPlayer()}
 function next(auto){
  if(loop==='one'&&auto){au().currentTime=0;au().play();return}
  if(qi>=queue.length-1&&loop==='off'&&auto){syncPlayer();return}
@@ -701,7 +715,7 @@ document.addEventListener('visibilitychange',()=>{
  if(document.hidden)return; // hidden: keep playing, media session owns lock controls
  if(activeDeck&&!activeDeck.el.paused&&AC&&AC.state==='suspended')AC.resume();
  lastSyncKey='';syncPlayer()});
-async function powerOff(){
+async function powerOff(){setArtStatus('ready');
  pauseAll();playSeq++;preloaded=null;blobCache={};
  decks.forEach(d=>{try{d.el.removeAttribute('src');d.el.load()}catch(e){}d.song=null;d.url=null});
  if('mediaSession'in navigator){try{navigator.mediaSession.metadata=null;
@@ -718,7 +732,7 @@ $('#btnPower').onclick=powerOff;
 $('#btnRestart').onclick=()=>location.reload();
 buildSoundUI();
 window.__sp={get decks(){return decks},get AC(){return AC},get analyser(){return analyser},
- get queue(){return queue},get qi(){return qi},eqState:()=>({preset:eqPreset,gains:currentGains(),soundCheck,xfade,
+ get queue(){return queue},get qi(){return qi},get artStatus(){return artStatus},setArtStatus,eqState:()=>({preset:eqPreset,gains:currentGains(),soundCheck,xfade,
   ctx:AC?AC.state:'none',graphed:decks.map(d=>d.graphed),
   filters:(decks.find(d=>d.graphed)||{filters:[]}).filters.map(f=>Math.round(f.gain.value*10)/10)})};
 load().then(()=>{lastSyncKey='';syncPlayer()});
