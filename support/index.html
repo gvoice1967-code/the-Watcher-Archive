@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support Ralph Koschnitzke — FLOGGING MARS</title>
+<style>body{margin:0;font-family:-apple-system,Segoe UI,Arial,sans-serif;background:#0b0e14;color:#eef2f8}main{max-width:760px;margin:auto;padding:32px 20px 56px}h1{font-size:40px;line-height:1.05}.card{background:#151b27;border:1px solid #2a3446;border-radius:20px;padding:24px;margin:20px 0}label{display:block;margin:14px 0 6px;font-weight:700}input,textarea,select{width:100%;box-sizing:border-box;padding:13px;border-radius:12px;border:1px solid #3a465c;background:#0d121c;color:#fff;font-size:16px}.amounts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.amounts button{padding:16px;border-radius:14px;border:1px solid #3a465c;background:#0d121c;color:#fff;font-size:18px;font-weight:800}.amounts button.on{background:#c8102e;border-color:#ff526d}button.pay{width:100%;padding:16px;border:0;border-radius:999px;background:#0070ba;color:white;font-size:18px;font-weight:800;margin-top:20px}.muted{color:#aeb9ca;line-height:1.55}.gold{color:#f2c14e}</style></head>
+<body><main><p class="gold"><b>FLOGGING MARS · PawPod1000 · SiriusPAWS</b></p>
+<h1>Support the music. Keep it playing.</h1>
+<p class="muted">Thank you for listening, and thank you for considering support. Your gift helps Ralph Koschnitzke keep making songs, maintaining the players, and sharing music and ministry with people who need a lift. Choose an amount, tell us where to send your supporter license key, then complete payment securely with PayPal. After payment is verified, your key is emailed to you. Enter that email and key in the PawPod Settings to unlock supporter access.</p>
+<div class="card"><h2>Choose your support</h2><div class="amounts" id="amounts"></div>
+<label>Custom amount (USD)</label><input id="custom" type="number" min="1" step="1" placeholder="Any amount">
+<label>Your name</label><input id="name" autocomplete="name" required>
+<label>Email for your license key</label><input id="email" type="email" autocomplete="email" required>
+<label>Note for Ralph (optional)</label><textarea id="note" rows="3"></textarea>
+<label style="font-weight:400"><input id="consent" type="checkbox" style="width:auto"> Email my supporter license key and receipt information to the email above.</label>
+<button class="pay" id="pay">Continue to PayPal</button>
+<p class="muted" id="msg">Payment is completed on PayPal. We never see or store your card or PayPal password.</p></div>
+<div class="card"><h2>What happens next</h2><p class="muted">1. PayPal confirms your payment. 2. A supporter license key is created for your email. 3. The key is emailed to you. 4. Open PawPod1000 Settings, enter your email and key under Supporter sign in, and the full library unlocks on that device.</p>
+<p class="muted">Support is voluntary. Listening access is a thank-you license for personal use; it does not transfer ownership or reproduction rights in the music.</p></div>
+<script>
+let amount=10;const box=document.getElementById('amounts');
+[5,10,25,50].forEach(v=>{const b=document.createElement('button');b.textContent='$'+v;if(v===amount)b.className='on';b.onclick=()=>{amount=v;document.getElementById('custom').value='';[...box.children].forEach(x=>x.classList.toggle('on',x===b))};box.appendChild(b)});
+document.getElementById('pay').onclick=()=>{
+ const name=document.getElementById('name').value.trim(),email=document.getElementById('email').value.trim(),custom=+document.getElementById('custom').value;
+ if(custom>=1)amount=custom;
+ if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)||!document.getElementById('consent').checked){document.getElementById('msg').textContent='Please add your name, a valid email, and check the license-key email box.';return}
+ const pending={name,email,amount,note:document.getElementById('note').value.trim(),created:new Date().toISOString(),source:new URLSearchParams(location.search).get('from')||'support'};
+ localStorage.setItem('fm-support-pending',JSON.stringify(pending));
+ // Backend checkout endpoint, when configured, creates a server-side PayPal order and
+ // fulfills the license after verified capture/webhook. Until then, PayPal.Me amount link.
+ const api=window.FM_SUPPORT_API||'';
+ if(api){fetch(api+'/checkout',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(pending)}).then(r=>r.json()).then(d=>{if(d.approveUrl)location.href=d.approveUrl;else throw 0}).catch(()=>document.getElementById('msg').textContent='Checkout could not start. Please try again.');return}
+ location.href='https://www.paypal.com/paypalme/RalphKoschnitzke/'+amount;
+};
+</script></main></body></html>

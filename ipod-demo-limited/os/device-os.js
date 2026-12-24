@@ -1313,7 +1313,7 @@ function renderInner(){const v=$('#view');if(!v)return;
    tip('Source: '+SRC.name);load()};
   $('#bCountIn').onclick=()=>{HouseCounts.setConsent('in');tip('Counting on \u2014 thank you');render()};
    $('#bCountDevice').onclick=()=>{HouseCounts.setConsent('device');tip('Device only \u2014 plays stay here, Love/Nope still updates');render()};
-   $('#bSupport').onclick=()=>window.open('https://www.paypal.com/paypalme/RalphKoschnitzke','_blank');
+   $('#bSupport').onclick=()=>window.open('https://gvoice1967-code.github.io/the-Watcher-Archive/support/','_blank');
   $('#bAbout').onclick=()=>{screen='about';render()};
   const bu=$('#bUnlock');if(bu){const saveDraft=()=>unlockDraft={em:$('#em').value,key:$('#key').value};
    $('#em').oninput=saveDraft;$('#key').oninput=saveDraft;
@@ -1592,7 +1592,7 @@ load();
    the display and an always-visible Support button, simplified.
    Support opens the same PayPal as Settings > Support Me. */
 (()=>{try{
- const EXP=Date.parse('2027-01-02T05:00:00Z');
+ const EXP=Date.parse('2027-01-09T05:00:00Z');
  const lcd=document.getElementById('lcd'),bar=document.getElementById('bar');
  if(!lcd||!bar||document.getElementById('fmLimitedBar'))return;
  const strip=document.createElement('div');strip.id='fmLimitedBar';
@@ -1603,7 +1603,7 @@ load();
  panel.innerHTML='<div id="fmSupportCard"><h3>Support the ministry</h3>'+
   '<p>Enjoying the songs? Consider supporting Ralph\u2019s ministry and outreach.</p>'+
   '<p>Tap Give, choose any amount. No pressure \u2014 listening and sharing help too.</p>'+
-  '<p>After January 2 this opens the public PawPod1000. Supporters sign in there in Settings with email + key.</p>'+
+  '<p>After January 9 this opens the public PawPod1000. Supporters sign in there in Settings with email + key.</p>'+
   '<button id="fmSupportGive" type="button">Give</button>'+
   '<button id="fmSupportClose" type="button">Close</button></div>';
  lcd.appendChild(panel);
@@ -1613,7 +1613,7 @@ load();
  document.getElementById('fmSupportClose').addEventListener('click',()=>panel.classList.remove('open'));
  panel.addEventListener('click',e=>{if(e.target===panel)panel.classList.remove('open')});
  document.getElementById('fmSupportGive').addEventListener('click',()=>
-  window.open('https://www.paypal.com/paypalme/RalphKoschnitzke','_blank'));
+  window.open('https://gvoice1967-code.github.io/the-Watcher-Archive/support/','_blank'));
  const count=document.getElementById('fmLimitedCount');
  const pad=n=>String(n).padStart(2,'0');
  const tick=()=>{const ms=EXP-Date.now();
@@ -1784,3 +1784,6 @@ load();
   window.__fmTvMode=true;
  }catch(err){/* TV layer must never break the iPod */}
 })();
+
+/* Ralph 2026-12-24: after demo date Jan 9 2027, Christmas greyed but accessible */
+(function(){const EXP=Date.parse('2027-01-09T05:00:00Z');function apply(){if(Date.now()<EXP)return;document.documentElement.classList.add('christmas-greyed');let s=document.getElementById('christmasGrey');if(!s){s=document.createElement('style');s.id='christmasGrey';s.textContent='.christmas-greyed [data-christmas],.christmas-greyed .christmas-grey{filter:grayscale(1);opacity:.62}.christmas-greyed img[src*="christmas" i]{filter:grayscale(1);opacity:.72}';document.head.appendChild(s)}document.querySelectorAll('*').forEach(el=>{if(el.children.length===0&&/^Christmas(\b|\s|·)/.test((el.textContent||'').trim()))el.classList.add('christmas-grey')})}apply();new MutationObserver(apply).observe(document.documentElement,{childList:true,subtree:true});setInterval(apply,60000)})();

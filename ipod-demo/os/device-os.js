@@ -1270,7 +1270,7 @@ function renderInner(){const v=$('#view');if(!v)return;
    tip('Source: '+SRC.name);load()};
   $('#bCountIn').onclick=()=>{HouseCounts.setConsent('in');tip('Counting on \u2014 thank you');render()};
    $('#bCountDevice').onclick=()=>{HouseCounts.setConsent('device');tip('Device only \u2014 plays stay here, Love/Nope still updates');render()};
-   $('#bSupport').onclick=()=>window.open('https://www.paypal.com/paypalme/RalphKoschnitzke','_blank');
+   $('#bSupport').onclick=()=>window.open('https://gvoice1967-code.github.io/the-Watcher-Archive/support/','_blank');
   $('#bAbout').onclick=()=>{screen='about';render()};
   const bu=$('#bUnlock');if(bu){const saveDraft=()=>unlockDraft={em:$('#em').value,key:$('#key').value};
    $('#em').oninput=saveDraft;$('#key').oninput=saveDraft;
@@ -1706,3 +1706,6 @@ load();
   window.__fmTvMode=true;
  }catch(err){/* TV layer must never break the iPod */}
 })();
+
+/* Ralph 2026-12-24: after demo date Jan 9 2027, Christmas greyed but accessible */
+(function(){const EXP=Date.parse('2027-01-09T05:00:00Z');function apply(){if(Date.now()<EXP)return;document.documentElement.classList.add('christmas-greyed');let s=document.getElementById('christmasGrey');if(!s){s=document.createElement('style');s.id='christmasGrey';s.textContent='.christmas-greyed [data-christmas],.christmas-greyed .christmas-grey{filter:grayscale(1);opacity:.62}.christmas-greyed img[src*="christmas" i]{filter:grayscale(1);opacity:.72}';document.head.appendChild(s)}document.querySelectorAll('*').forEach(el=>{if(el.children.length===0&&/^Christmas(\b|\s|·)/.test((el.textContent||'').trim()))el.classList.add('christmas-grey')})}apply();new MutationObserver(apply).observe(document.documentElement,{childList:true,subtree:true});setInterval(apply,60000)})();
