@@ -779,7 +779,7 @@ async function load(){setLoading(true);try{
   store.set('indexCount',idx.count);}catch(e){}
  try{const pm=await (await fetchBoxed(SRC.base+'gitdisk/playlists/playlists.json?v='+CFG.build)).json();
   playlistManifest=pm.playlists||[];playlists={};
-  for(const pl of playlistManifest.filter(p=>!p.id.startsWith('genre-')&&!p.id.startsWith('mood-'))){const d=await (await fetchBoxed(SRC.base+'gitdisk/'+pl.file+'?v='+CFG.build)).json();
+  for(const pl of playlistManifest.filter(p=>!['genre','mood','versions'].includes(p.category))){const d=await (await fetchBoxed(SRC.base+'gitdisk/'+pl.file+'?v='+CFG.build)).json();
    playlists[pl.id]=d;}}catch(e){playlists=null;playlistManifest=null}
  if(!unlocked){try{const em=store.get('email',''),key=store.get('key','');
    if(em&&key&&await checkGrant(em,key)){identity='supporter';unlock(false)}
@@ -960,7 +960,7 @@ function playlistSongs(id){if(id==='newest-10')return newest10Songs();
    manifest, locked device resolves only its demo songs like every list. */
 function defaultPlaylists(cat){return (playlistManifest||[]).filter(p=>p.category===cat)}
 function defaultPlaylistMeta(id){return (playlistManifest||[]).find(p=>p.id===id)||null}
-async function openDefaultPlaylist(id,cat){curDefaultId=id;curDefaultCat=cat;screen='defaultPlaylist';sel=0;render();
+async function openDefaultPlaylist(id,cat){curDefaultId=id;curDefaultCat=cat||curDefaultCat;screen='defaultPlaylist';sel=0;render();
  if(playlists&&playlists[id])return;
  const meta=defaultPlaylistMeta(id);if(!meta)return;
  try{const d=await (await fetchBoxed(SRC.base+'gitdisk/'+meta.file+'?v='+CFG.build)).json();
@@ -1120,16 +1120,20 @@ function renderInner(){const v=$('#view');if(!v)return;
    {label:'Year-Round',sub:playlistSongs('not-christmas').length+' songs',go:'notxmas'},
    {label:'Basement Studios',sub:playlistSongs('basement').length+' songs',defId:'basement'},
    {label:'World',sub:playlistSongs('world').length+' songs',defId:'world'},
-   {label:'Every Song Once',sub:playlistSongs('one-version-1').length+' songs',defId:'one-version-1'}]
+   {label:'Every Song Once',sub:playlistSongs('one-version-1').length+' songs',defId:'one-version-1'},
+   {label:'New Releases',sub:playlistSongs('new-releases').length+' songs · one month',defId:'new-releases'},
+   {label:'Genres & Style',sub:defaultPlaylists('genre').length+' playlists',cat:'genre'},
+   {label:'Moods',sub:defaultPlaylists('mood').length+' playlists',cat:'mood'},
+   {label:'One Version Sets',sub:defaultPlaylists('versions').length+' sets · all accounted',cat:'versions'}]
    .concat(mine.map(pl=>({label:pl.name,sub:myPlaylistSongs(pl).length+' songs',plId:pl.id})));
   sel=Math.max(0,Math.min(sel,items.length-1));
   v.innerHTML='<div class="screenFit"><div class="listHead"><h3>Playlists</h3></div><div class="listWin">'+
    rows(items)+'</div></div>';
   bindRows(it=>{if(it.act==='new'){plNameMode='create';screen='plName';render()}
    else if(it.go){screen=it.go;sel=0;render()}
-   else if(it.defId){openDefaultPlaylist(it.defId)}else{curPlId=it.plId;screen='playlist';sel=0;render()}});
+   else if(it.cat){screen='genres';curDefaultCat=it.cat;sel=0;render()}else if(it.defId){openDefaultPlaylist(it.defId)}else{curPlId=it.plId;screen='playlist';sel=0;render()}});
   return}
- if(screen==='genres'||screen==='moods'){const cat=screen==='genres'?'genre':'mood';
+ if(screen==='genres'||screen==='moods'){const cat=curDefaultCat||(screen==='genres'?'genre':'mood');
   const items=defaultPlaylists(cat).map(p=>({label:p.name,sub:p.count+' songs',defId:p.id}));
   sel=Math.max(0,Math.min(sel,Math.max(0,items.length-1)));
   v.innerHTML='<div class="screenFit"><div class="listHead"><h3>'+(cat==='genre'?'Genres':'Moods')+'</h3></div><div class="listWin">'+
@@ -1150,7 +1154,7 @@ function renderInner(){const v=$('#view');if(!v)return;
     :'<p class="plHint">Loading playlist…</p>')+'</div></div>';
   bindSort();
   $('#defPlay').onclick=()=>{if(list.length){queue=list.slice();activePl=meta?meta.name:'Playlist';playAt(0,true)}};
-  $('#defBack').onclick=()=>{screen=curDefaultCat==='mood'?'moods':'genres';sel=0;render()};
+  $('#defBack').onclick=()=>{screen=['genre','mood','versions'].includes(curDefaultCat)?'genres':'playlists';sel=0;render()};
   bindRows(it=>{queue=list.slice();activePl=meta?meta.name:'Playlist';playAt(list.indexOf(it.s),true)});
   return}
  if(screen==='plPick'){const mine=myPlaylists();
@@ -1216,10 +1220,10 @@ function renderInner(){const v=$('#view');if(!v)return;
   if(!pl){screen='playlists';sel=0;render();return}
   const inPl=new Set(pl.songs);
   const all=sortedSongs(songs).filter(s=>!plFilter||
-   s.title.toLowerCase().includes(plFilter.toLowerCase()));
+   (s.title+' '+(s.exactTitle||'')+' '+(s.date||'')+' '+(s.group||'')+' '+(s.tags||'')).toLowerCase().includes(plFilter.toLowerCase()));
   sel=Math.max(0,Math.min(sel,Math.max(0,all.length-1)));
   v.innerHTML='<div class="screenFit"><div class="listHead"><h3>Add Songs</h3>'+sortControl()+'</div>'+
-   '<input id="plSearch" type="search" placeholder="Search songs" autocomplete="off" '+
+   '<input id="plSearch" type="search" placeholder="Search title, genre, style, date" autocomplete="off" '+
    'autocapitalize="none" autocorrect="off" spellcheck="false" value="'+esc(plFilter)+'" '+
    'style="font-size:16px;min-height:40px;margin-bottom:6px;flex:none">'+
    '<p class="plHint">Tap a song to add or remove it from '+esc(pl.name)+

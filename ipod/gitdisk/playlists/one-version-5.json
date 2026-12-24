@@ -1,10 +1,14 @@
 {
- "name": "One Version \u2014 Set 5",
+ "name": "One Version — Set 5",
  "id": "one-version-5",
  "default": true,
- "sort": "catalog-order",
- "updated": "2026-12-24T07:52:07.793024+00:00",
- "count": 37,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 35,
+ "rule": "one_version:5",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
   {
    "n": 2002,
@@ -43,28 +47,22 @@
    "dur": 284
   },
   {
+   "n": 1910,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 222
+  },
+  {
    "n": 1899,
    "title": "Merry Christmas, Family Mine",
    "date": "2026-12-20",
    "dur": 188
   },
   {
-   "n": 1887,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 137
-  },
-  {
    "n": 1878,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 233
-  },
-  {
-   "n": 1868,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 209
   },
   {
    "n": 1858,
@@ -79,22 +77,10 @@
    "dur": 234
   },
   {
-   "n": 1770,
-   "title": "Little Blackbird Carol",
-   "date": "2026-12-20",
-   "dur": 198
-  },
-  {
-   "n": 1762,
-   "title": "Blackbird v6.1",
-   "date": "2026-12-20",
-   "dur": 148
-  },
-  {
-   "n": 1748,
-   "title": "I'm Too Much",
+   "n": 1754,
+   "title": "Too Much",
    "date": "2026-12-19",
-   "dur": 165
+   "dur": 238
   },
   {
    "n": 1740,
@@ -110,7 +96,7 @@
   },
   {
    "n": 1565,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 237
   },
@@ -179,6 +165,12 @@
    "title": "The Most",
    "date": "2026-01-25",
    "dur": null
+  },
+  {
+   "n": 1143,
+   "title": "odetomeep (Cover)",
+   "date": "2024-12-17",
+   "dur": 87
   },
   {
    "n": 981,

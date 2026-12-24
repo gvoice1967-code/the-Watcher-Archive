@@ -1,0 +1,20 @@
+{
+ "name": "One Version — Set 41",
+ "id": "one-version-41",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 1,
+ "rule": "one_version:41",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1721,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-19",
+   "dur": 135
+  }
+ ]
+}

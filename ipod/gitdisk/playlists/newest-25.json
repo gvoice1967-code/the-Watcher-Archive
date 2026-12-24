@@ -2,9 +2,13 @@
  "name": "Newest 25",
  "id": "newest-25",
  "default": true,
- "sort": "catalog-order",
- "updated": "2026-12-24T07:52:07.793024+00:00",
+ "category": "home",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
  "count": 25,
+ "rule": "newest",
+ "description": "Latest 25 by date.",
  "songs": [
   {
    "n": 2027,
@@ -50,7 +54,7 @@
   },
   {
    "n": 2020,
-   "title": "\u65e0\u6807\u9898\u66f2",
+   "title": "无标题曲",
    "date": "2026-12-22",
    "dur": 199
   },

@@ -1,0 +1,62 @@
+{
+ "name": "One Version — Set 12",
+ "id": "one-version-12",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 8,
+ "rule": "one_version:12",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1957,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 300
+  },
+  {
+   "n": 1891,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 135
+  },
+  {
+   "n": 1747,
+   "title": "I'm Too Much",
+   "date": "2026-12-19",
+   "dur": 158
+  },
+  {
+   "n": 1733,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 212
+  },
+  {
+   "n": 1690,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 252
+  },
+  {
+   "n": 1516,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 311
+  },
+  {
+   "n": 965,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 225
+  },
+  {
+   "n": 953,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 265
+  }
+ ]
+}

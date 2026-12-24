@@ -1,0 +1,80 @@
+{
+ "name": "One Version — Set 9",
+ "id": "one-version-9",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 11,
+ "rule": "one_version:9",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1960,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 324
+  },
+  {
+   "n": 1894,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 175
+  },
+  {
+   "n": 1868,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 209
+  },
+  {
+   "n": 1750,
+   "title": "I'm Too Much",
+   "date": "2026-12-19",
+   "dur": 158
+  },
+  {
+   "n": 1736,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 184
+  },
+  {
+   "n": 1693,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 229
+  },
+  {
+   "n": 1519,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 311
+  },
+  {
+   "n": 1501,
+   "title": "Up on the Roof",
+   "date": "2026-12-16",
+   "dur": 302
+  },
+  {
+   "n": 971,
+   "title": "Don't Look Back (Remastered)",
+   "date": "",
+   "dur": 267
+  },
+  {
+   "n": 968,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 223
+  },
+  {
+   "n": 956,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 274
+  }
+ ]
+}

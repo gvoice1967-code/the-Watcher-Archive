@@ -1,6 +1,17 @@
 {
  "name": "SiriusPAWS / PawPod1000 master playlists",
- "updated": "2026-12-24T07:52:07.793024+00:00",
+ "version": 2,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "catalog": 1005,
+ "families": 435,
+ "one_version_sets": 43,
+ "new_releases_window": {
+  "from": "2026-11-24",
+  "through": "2026-12-23",
+  "days": 30
+ },
+ "personal_playlists": "Device-local only; master sync never reads or writes them.",
+ "ann_crites": "Untouched by playlists/support; weekly new-info social search only.",
  "playlists": [
   {
    "id": "all-songs",
@@ -8,7 +19,21 @@
    "default": true,
    "count": 1005,
    "file": "playlists/all-songs.json",
-   "category": "library"
+   "category": "library",
+   "description": "Sortable complete catalog: newest, oldest, title A-Z/Z-A, duration.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "new-releases",
+   "name": "New Releases",
+   "default": true,
+   "count": 651,
+   "file": "playlists/new-releases.json",
+   "category": "home",
+   "description": "Rolling one month through newest catalog date 2026-12-23; regenerated on every catalog add.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "newest-25",
@@ -16,7 +41,10 @@
    "default": true,
    "count": 25,
    "file": "playlists/newest-25.json",
-   "category": "home"
+   "category": "home",
+   "description": "Latest 25 by date.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "christmas",
@@ -24,7 +52,10 @@
    "default": true,
    "count": 383,
    "file": "playlists/christmas.json",
-   "category": "season"
+   "category": "season",
+   "description": "Lyric-verified Christmas partition.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "not-christmas",
@@ -32,7 +63,10 @@
    "default": true,
    "count": 622,
    "file": "playlists/not-christmas.json",
-   "category": "season"
+   "category": "season",
+   "description": "Non-Christmas partition.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "ai",
@@ -40,7 +74,10 @@
    "default": true,
    "count": 235,
    "file": "playlists/ai.json",
-   "category": "provenance"
+   "category": "provenance",
+   "description": "AI provenance.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "basement",
@@ -48,7 +85,10 @@
    "default": true,
    "count": 65,
    "file": "playlists/basement.json",
-   "category": "provenance"
+   "category": "provenance",
+   "description": "Basement Studios provenance.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "world",
@@ -56,47 +96,703 @@
    "default": true,
    "count": 27,
    "file": "playlists/world.json",
-   "category": "genre"
+   "category": "genre",
+   "description": "Foreign-language lyrics incl. mixed/bilingual; foreign-styled English excluded.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-praise-worship",
+   "name": "Praise & Worship",
+   "default": true,
+   "count": 392,
+   "file": "playlists/genre-praise-worship.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-power-pop-rock",
+   "name": "Power Pop & Rock",
+   "default": true,
+   "count": 314,
+   "file": "playlists/genre-power-pop-rock.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-plunderfunk-collage",
+   "name": "Plunderfunk & Collage",
+   "default": true,
+   "count": 274,
+   "file": "playlists/genre-plunderfunk-collage.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-folk-americana-country",
+   "name": "Folk, Americana & Country",
+   "default": true,
+   "count": 155,
+   "file": "playlists/genre-folk-americana-country.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-soul-blues-funk",
+   "name": "Soul, Blues & Funk",
+   "default": true,
+   "count": 249,
+   "file": "playlists/genre-soul-blues-funk.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-metal-industrial",
+   "name": "Metal & Industrial",
+   "default": true,
+   "count": 148,
+   "file": "playlists/genre-metal-industrial.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-hiphop-spoken",
+   "name": "Hip-Hop & Spoken",
+   "default": true,
+   "count": 183,
+   "file": "playlists/genre-hiphop-spoken.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-electronic-dance",
+   "name": "Electronic & Dance",
+   "default": true,
+   "count": 149,
+   "file": "playlists/genre-electronic-dance.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-ballad-crooner-jazz",
+   "name": "Ballads, Crooner & Jazz",
+   "default": true,
+   "count": 96,
+   "file": "playlists/genre-ballad-crooner-jazz.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-family-novelty",
+   "name": "Family, Novelty & Animals",
+   "default": true,
+   "count": 214,
+   "file": "playlists/genre-family-novelty.json",
+   "category": "genre",
+   "description": "Genre/style evidence from songs.db + title; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "genre-more-house-songs",
+   "name": "More House Songs",
+   "default": true,
+   "count": 134,
+   "file": "playlists/genre-more-house-songs.json",
+   "category": "genre",
+   "description": "No stronger genre evidence yet; every song reachable.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "mood-joyful-celebration",
+   "name": "Joyful Celebration",
+   "default": true,
+   "count": 254,
+   "file": "playlists/mood-joyful-celebration.json",
+   "category": "mood",
+   "description": "Mood evidence from title/style/lyrics; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "mood-peaceful-tender",
+   "name": "Peaceful & Tender",
+   "default": true,
+   "count": 323,
+   "file": "playlists/mood-peaceful-tender.json",
+   "category": "mood",
+   "description": "Mood evidence from title/style/lyrics; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "mood-hope-mercy",
+   "name": "Hope & Mercy",
+   "default": true,
+   "count": 312,
+   "file": "playlists/mood-hope-mercy.json",
+   "category": "mood",
+   "description": "Mood evidence from title/style/lyrics; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "mood-faith-surrender",
+   "name": "Faith & Surrender",
+   "default": true,
+   "count": 569,
+   "file": "playlists/mood-faith-surrender.json",
+   "category": "mood",
+   "description": "Mood evidence from title/style/lyrics; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "mood-strength-victory",
+   "name": "Strength & Victory",
+   "default": true,
+   "count": 399,
+   "file": "playlists/mood-strength-victory.json",
+   "category": "mood",
+   "description": "Mood evidence from title/style/lyrics; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "mood-reflection-healing",
+   "name": "Reflection & Healing",
+   "default": true,
+   "count": 270,
+   "file": "playlists/mood-reflection-healing.json",
+   "category": "mood",
+   "description": "Mood evidence from title/style/lyrics; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "mood-fun-playful",
+   "name": "Fun & Playful",
+   "default": true,
+   "count": 265,
+   "file": "playlists/mood-fun-playful.json",
+   "category": "mood",
+   "description": "Mood evidence from title/style/lyrics; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "mood-wonder-night-sky",
+   "name": "Wonder & Night Sky",
+   "default": true,
+   "count": 274,
+   "file": "playlists/mood-wonder-night-sky.json",
+   "category": "mood",
+   "description": "Mood evidence from title/style/lyrics; multi-membership.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "mood-everyday-listening",
+   "name": "Everyday Listening",
+   "default": true,
+   "count": 127,
+   "file": "playlists/mood-everyday-listening.json",
+   "category": "mood",
+   "description": "No stronger mood evidence yet; every song reachable.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "one-version-1",
    "name": "Every Song Once",
    "default": true,
-   "count": 444,
+   "count": 435,
    "file": "playlists/one-version-1.json",
-   "category": "library"
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "one-version-2",
-   "name": "One Version \u2014 Set 2",
+   "name": "One Version — Set 2",
    "default": true,
-   "count": 206,
+   "count": 199,
    "file": "playlists/one-version-2.json",
-   "category": "archive"
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "one-version-3",
-   "name": "One Version \u2014 Set 3",
+   "name": "One Version — Set 3",
    "default": true,
-   "count": 97,
+   "count": 94,
    "file": "playlists/one-version-3.json",
-   "category": "archive"
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "one-version-4",
-   "name": "One Version \u2014 Set 4",
+   "name": "One Version — Set 4",
    "default": true,
-   "count": 72,
+   "count": 68,
    "file": "playlists/one-version-4.json",
-   "category": "archive"
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
   },
   {
    "id": "one-version-5",
-   "name": "One Version \u2014 Set 5",
+   "name": "One Version — Set 5",
    "default": true,
-   "count": 37,
+   "count": 35,
    "file": "playlists/one-version-5.json",
-   "category": "archive"
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-6",
+   "name": "One Version — Set 6",
+   "default": true,
+   "count": 27,
+   "file": "playlists/one-version-6.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-7",
+   "name": "One Version — Set 7",
+   "default": true,
+   "count": 22,
+   "file": "playlists/one-version-7.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-8",
+   "name": "One Version — Set 8",
+   "default": true,
+   "count": 21,
+   "file": "playlists/one-version-8.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-9",
+   "name": "One Version — Set 9",
+   "default": true,
+   "count": 11,
+   "file": "playlists/one-version-9.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-10",
+   "name": "One Version — Set 10",
+   "default": true,
+   "count": 11,
+   "file": "playlists/one-version-10.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-11",
+   "name": "One Version — Set 11",
+   "default": true,
+   "count": 8,
+   "file": "playlists/one-version-11.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-12",
+   "name": "One Version — Set 12",
+   "default": true,
+   "count": 8,
+   "file": "playlists/one-version-12.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-13",
+   "name": "One Version — Set 13",
+   "default": true,
+   "count": 5,
+   "file": "playlists/one-version-13.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-14",
+   "name": "One Version — Set 14",
+   "default": true,
+   "count": 5,
+   "file": "playlists/one-version-14.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-15",
+   "name": "One Version — Set 15",
+   "default": true,
+   "count": 4,
+   "file": "playlists/one-version-15.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-16",
+   "name": "One Version — Set 16",
+   "default": true,
+   "count": 4,
+   "file": "playlists/one-version-16.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-17",
+   "name": "One Version — Set 17",
+   "default": true,
+   "count": 3,
+   "file": "playlists/one-version-17.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-18",
+   "name": "One Version — Set 18",
+   "default": true,
+   "count": 3,
+   "file": "playlists/one-version-18.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-19",
+   "name": "One Version — Set 19",
+   "default": true,
+   "count": 3,
+   "file": "playlists/one-version-19.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-20",
+   "name": "One Version — Set 20",
+   "default": true,
+   "count": 3,
+   "file": "playlists/one-version-20.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-21",
+   "name": "One Version — Set 21",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-21.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-22",
+   "name": "One Version — Set 22",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-22.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-23",
+   "name": "One Version — Set 23",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-23.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-24",
+   "name": "One Version — Set 24",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-24.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-25",
+   "name": "One Version — Set 25",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-25.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-26",
+   "name": "One Version — Set 26",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-26.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-27",
+   "name": "One Version — Set 27",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-27.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-28",
+   "name": "One Version — Set 28",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-28.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-29",
+   "name": "One Version — Set 29",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-29.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-30",
+   "name": "One Version — Set 30",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-30.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-31",
+   "name": "One Version — Set 31",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-31.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-32",
+   "name": "One Version — Set 32",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-32.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-33",
+   "name": "One Version — Set 33",
+   "default": true,
+   "count": 2,
+   "file": "playlists/one-version-33.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-34",
+   "name": "One Version — Set 34",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-34.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-35",
+   "name": "One Version — Set 35",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-35.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-36",
+   "name": "One Version — Set 36",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-36.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-37",
+   "name": "One Version — Set 37",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-37.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-38",
+   "name": "One Version — Set 38",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-38.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-39",
+   "name": "One Version — Set 39",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-39.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-40",
+   "name": "One Version — Set 40",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-40.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-41",
+   "name": "One Version — Set 41",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-41.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-42",
+   "name": "One Version — Set 42",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-42.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
+  },
+  {
+   "id": "one-version-43",
+   "name": "One Version — Set 43",
+   "default": true,
+   "count": 1,
+   "file": "playlists/one-version-43.json",
+   "category": "versions",
+   "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+   "sortable": true,
+   "searchable": true
   }
  ]
 }

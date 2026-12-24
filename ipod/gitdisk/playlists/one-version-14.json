@@ -1,0 +1,44 @@
+{
+ "name": "One Version — Set 14",
+ "id": "one-version-14",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 5,
+ "rule": "one_version:14",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1889,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 150
+  },
+  {
+   "n": 1745,
+   "title": "I'm Too Much",
+   "date": "2026-12-19",
+   "dur": 128
+  },
+  {
+   "n": 1731,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 198
+  },
+  {
+   "n": 1514,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 287
+  },
+  {
+   "n": 951,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 273
+  }
+ ]
+}

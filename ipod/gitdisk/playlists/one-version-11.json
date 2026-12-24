@@ -1,0 +1,62 @@
+{
+ "name": "One Version — Set 11",
+ "id": "one-version-11",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 8,
+ "rule": "one_version:11",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1958,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 293
+  },
+  {
+   "n": 1892,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 161
+  },
+  {
+   "n": 1748,
+   "title": "I'm Too Much",
+   "date": "2026-12-19",
+   "dur": 165
+  },
+  {
+   "n": 1734,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 208
+  },
+  {
+   "n": 1691,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 234
+  },
+  {
+   "n": 1517,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 320
+  },
+  {
+   "n": 966,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 227
+  },
+  {
+   "n": 954,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 248
+  }
+ ]
+}

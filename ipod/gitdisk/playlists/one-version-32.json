@@ -1,0 +1,26 @@
+{
+ "name": "One Version — Set 32",
+ "id": "one-version-32",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 2,
+ "rule": "one_version:32",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1766,
+   "title": "Blackbird v6.1",
+   "date": "2026-12-20",
+   "dur": 164
+  },
+  {
+   "n": 1486,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 202
+  }
+ ]
+}

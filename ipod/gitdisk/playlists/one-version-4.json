@@ -1,10 +1,14 @@
 {
- "name": "One Version \u2014 Set 4",
+ "name": "One Version — Set 4",
  "id": "one-version-4",
  "default": true,
- "sort": "catalog-order",
- "updated": "2026-12-24T07:52:07.793024+00:00",
- "count": 72,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 68,
+ "rule": "one_version:4",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
   {
    "n": 2010,
@@ -79,28 +83,16 @@
    "dur": 200
   },
   {
-   "n": 1909,
+   "n": 1911,
    "title": "Rise Up and Rejoice",
    "date": "2026-12-20",
-   "dur": 210
-  },
-  {
-   "n": 1907,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 211
+   "dur": 222
   },
   {
    "n": 1901,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 250
-  },
-  {
-   "n": 1888,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 118
   },
   {
    "n": 1882,
@@ -133,22 +125,10 @@
    "dur": 120
   },
   {
-   "n": 1771,
-   "title": "Little Blackbird Carol",
-   "date": "2026-12-20",
-   "dur": 213
-  },
-  {
-   "n": 1763,
-   "title": "Blackbird v6.1",
-   "date": "2026-12-20",
-   "dur": 165
-  },
-  {
-   "n": 1749,
-   "title": "I'm Too Much",
+   "n": 1755,
+   "title": "Snow Miser vs",
    "date": "2026-12-19",
-   "dur": 158
+   "dur": 245
   },
   {
    "n": 1741,
@@ -194,7 +174,7 @@
   },
   {
    "n": 1566,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 286
   },
@@ -367,10 +347,10 @@
    "dur": null
   },
   {
-   "n": 1143,
+   "n": 1144,
    "title": "odetomeep (Cover)",
    "date": "2024-12-17",
-   "dur": 87
+   "dur": 105
   },
   {
    "n": 982,
@@ -422,7 +402,7 @@
   },
   {
    "n": 909,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн Хаанчлал",
    "date": "",
    "dur": 260
   },

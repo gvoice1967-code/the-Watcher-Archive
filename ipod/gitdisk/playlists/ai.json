@@ -2,9 +2,13 @@
  "name": "AI",
  "id": "ai",
  "default": true,
- "sort": "catalog-order",
- "updated": "2026-12-24T07:52:07.793024+00:00",
+ "category": "provenance",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
  "count": 235,
+ "rule": "ai",
+ "description": "AI provenance.",
  "songs": [
   {
    "n": 2027,
@@ -50,7 +54,7 @@
   },
   {
    "n": 2020,
-   "title": "\u65e0\u6807\u9898\u66f2",
+   "title": "无标题曲",
    "date": "2026-12-22",
    "dur": 199
   },
@@ -290,13 +294,13 @@
   },
   {
    "n": 1982,
-   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "title": "Nôdzeja sã ùrodzëła",
    "date": "2026-12-21",
    "dur": 256
   },
   {
    "n": 1981,
-   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "title": "Nôdzeja sã ùrodzëła",
    "date": "2026-12-21",
    "dur": 262
   },
@@ -698,13 +702,13 @@
   },
   {
    "n": 1902,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 257
   },
   {
    "n": 1901,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 250
   },
@@ -842,25 +846,25 @@
   },
   {
    "n": 1878,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 233
   },
   {
    "n": 1877,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 247
   },
   {
    "n": 1876,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 255
   },
   {
    "n": 1875,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 252
   },

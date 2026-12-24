@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b0b10">
 <title>SiriusPAWS Music</title>
 <meta property="og:title" content="SiriusPAWS Music">
-<meta property="og:description" content="FLOGGING MARS — 1,003 songs. Demo, all songs unlocked.">
+<meta property="og:description" content="FLOGGING MARS — 1,005 songs. Demo, all songs unlocked.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gvoice1967-code.github.io/the-Watcher-Archive/siriuspaws-music/">
 <link rel="preconnect" href="https://cdn1.suno.ai"><link rel="preconnect" href="https://cdn2.suno.ai">
@@ -258,13 +258,13 @@ async function load(){
  try{
   const [idx,man]=await Promise.all([fetch(GIT+'index.json').then(r=>r.json()),fetch(GIT+'playlists/playlists.json').then(r=>r.json())]);
   songs=idx.songs||[];
-  for(const s of songs)s._h=(s.title+' '+(s.exactTitle||'')+' '+(s.date||'')).toLowerCase();
+  for(const s of songs)s._h=(s.title+' '+(s.exactTitle||'')+' '+(s.date||'')+' '+(s.group||'')+' '+(s.tags||'')+' '+(s.christmas?'christmas':'year-round')).toLowerCase();
   byN=new Map(songs.map(s=>[s.n,s]));playlists=man.playlists||[];
   plCache['all-songs']=songs;
   queue=songs.slice();qi=queue.length?0:-1;
   render();
   // warm the home shelves in idle time, never blocking paint
-  const warm=()=>['newest-25','christmas','not-christmas'].forEach(id=>ensurePlaylist(id));
+  const warm=()=>['new-releases','newest-25','christmas','not-christmas'].forEach(id=>ensurePlaylist(id));
   if('requestIdleCallback'in window)requestIdleCallback(warm,{timeout:2500});else setTimeout(warm,600);
  }catch(e){$('#scroll').innerHTML='<h1>SiriusPAWS Music</h1><p class="empty">Catalog could not load. Check connection and reload.<br>'+esc(e.message)+'</p>'}
 }
@@ -280,6 +280,7 @@ const pl=id=>playlists.find(p=>p.id===id);
 function derived(id){ // instant shelves from the index while playlist files warm
  if(plCache[id])return plCache[id];
  if(id==='newest-25')return songs.slice().sort((a,b)=>((b.date||'')<(a.date||'')?-1:(b.date||'')>(a.date||'')?1:b.n-a.n)).slice(0,25);
+ if(id==='new-releases'){const mx=songs.reduce((m,x)=>(x.date||'')>m?x.date:m,'');const cut=new Date(Date.parse(mx)-29*864e5).toISOString().slice(0,10);return songs.filter(x=>(x.date||'')>=cut).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||b.n-a.n)}
  if(id==='christmas')return songs.filter(s=>s.christmas);
  if(id==='not-christmas')return songs.filter(s=>!s.christmas);
  return null;
@@ -290,7 +291,7 @@ function card(s){const cur=queue[qi]&&queue[qi].n===s.n;return `<button class="c
 const ROWH=70;
 function rowHtml(s,i){const cur=queue[qi]&&queue[qi].n===s.n;
  return `<button class="row${cur?' playing':''}" data-play="${s.n}" data-i="${i}" style="transform:translateY(${i*ROWH}px)" aria-label="Play ${esc(s.title)}">${img(s,52)}<span class="meta"><span class="t">${esc(s.title)}</span><span class="s">${esc(sub(s))}</span></span>${cur?'<span class="eq">♪</span>':''}<span class="d">${fmt(s.dur)}</span></button>`}
-/* Windowed list: ~28 DOM rows regardless of 1,003 songs */
+/* Windowed list: ~28 DOM rows regardless of 1,005 songs */
 let vlist=null;
 function mountVList(container,list){
  const wrap=document.createElement('div');wrap.className='vlist';
@@ -314,6 +315,12 @@ function mountVList(container,list){
 function shelf(title,list,plId){if(!list||!list.length)return '';
  return `<h2>${esc(title)}${plId?` <button class="back" style="float:right" data-pl="${plId}">See All</button>`:''}</h2><div class="shelf">${list.slice(0,20).map(card).join('')}</div>`}
 function plCards(){return '<div class="plgrid">'+playlists.map(p=>`<button class="plcard" data-pl="${p.id}"><div class="n">${esc(p.name)}</div><div class="c">${p.count.toLocaleString()} songs</div><div class="go">Play ›</div></button>`).join('')+'</div>'}
+let sortMode=localStorage.getItem('sirius-sort')||'newest';
+function sortedList(list){const a=list.slice();if(sortMode==='oldest')a.sort((x,y)=>(x.date||'').localeCompare(y.date||'')||x.n-y.n);else if(sortMode==='az')a.sort((x,y)=>x.title.localeCompare(y.title)||x.n-y.n);else if(sortMode==='za')a.sort((x,y)=>y.title.localeCompare(x.title)||x.n-y.n);else if(sortMode==='duration')a.sort((x,y)=>(x.dur||0)-(y.dur||0)||x.n-y.n);else a.sort((x,y)=>(y.date||'').localeCompare(x.date||'')||y.n-x.n);return a}
+function sortHtml(){return `<label>Sort <select id="sortSel" aria-label="Sort songs">${[['newest','Newest first'],['oldest','Oldest first'],['az','Title A-Z'],['za','Title Z-A'],['duration','Duration']].map(([v,n])=>`<option value="${v}"${sortMode===v?' selected':''}>${n}</option>`).join('')}</select></label>`}
+function bindSort(list,host){const e=document.querySelector('#sortSel');if(e)e.onchange=()=>{sortMode=e.value;localStorage.setItem('sirius-sort',sortMode);render()}}
+const CATNAMES={home:'Home',library:'Library',season:'Seasons',provenance:'Provenance',genre:'Genres & Style',mood:'Moods',versions:'One Version Sets'};
+function plCardsGrouped(){return Object.keys(CATNAMES).map(cat=>{const ps=playlists.filter(p=>p.category===cat);if(!ps.length)return '';const cards='<div class="plgrid">'+ps.map(p=>`<button class="plcard" data-pl="${p.id}"><div class="n">${esc(p.name)}</div><div class="c">${p.count.toLocaleString()} songs</div><div class="go">Play ›</div></button>`).join('')+'</div>';return (cat==='genre'||cat==='mood'||cat==='versions')?`<details><summary><h2 style="display:inline">${CATNAMES[cat]} (${ps.length})</h2></summary>${cards}</details>`:`<h2>${CATNAMES[cat]}</h2>${cards}`}).join('')}
 const TABS=[['home','⌂','Home'],['new','✦','New'],['library','▦','Library'],['search','⌕','Search']];
 let navBuilt='';
 function renderNav(){
@@ -322,7 +329,7 @@ function renderNav(){
   $('#side').innerHTML=`<div class="brand">Sirius<span>PAWS</span> Music</div><div class="sub">FLOGGING MARS · ${songs.length.toLocaleString()} songs<br>Demo — all songs unlocked</div>`+
    TABS.map(([id,ic,n])=>`<button class="nav" data-tab="${id}"><span class="ic">${ic}</span>${n}</button>`).join('')+
    '<div class="sidehead">Playlists</div>'+
-   playlists.map(p=>`<button class="plnav" data-pl="${p.id}"><span>${esc(p.name)}</span><span class="c">${p.count.toLocaleString()}</span></button>`).join('');
+   playlists.filter(p=>['home','library','season','provenance'].includes(p.category)).map(p=>`<button class="plnav" data-pl="${p.id}"><span>${esc(p.name)}</span><span class="c">${p.count.toLocaleString()}</span></button>`).join('')+'<div class="sub">Genres, moods & one-version sets in Library</div>';
   $('#tabs').innerHTML=TABS.map(([id,ic,n])=>`<button data-tab="${id}"><span class="ic">${ic}</span>${n}</button>`).join('');
  }
  $$('#side .nav,#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===view.tab&&!view.pl));
@@ -334,19 +341,19 @@ async function render(){
  if(view.pl){const p=pl(view.pl);
   el.innerHTML=`<button class="back" data-tab="library">‹ Library</button><h1>${esc(p.name)}</h1>
   <p class="lede">${p.count.toLocaleString()} songs · SiriusPAWS Music</p>
-  <div class="actions"><button class="bigbtn" id="plPlay">▶ Play</button><button class="bigbtn ghost" id="plShuffle">⇄ Shuffle</button></div><div id="listHost">${'<div class="skel skelrow"></div>'.repeat(5)}</div>`;
+  <div class="actions"><button class="bigbtn" id="plPlay">▶ Play</button><button class="bigbtn ghost" id="plShuffle">⇄ Shuffle</button> ${sortHtml()}</div><p class="lede">${esc(p.description||'')}</p><div id="listHost">${'<div class="skel skelrow"></div>'.repeat(5)}</div>`;
   el.scrollTop=0;
-  const list=derived(view.pl)||await ensurePlaylist(view.pl);
+  const rawList=derived(view.pl)||await ensurePlaylist(view.pl);const list=sortedList(rawList);bindSort(list);
   if(view!==myView)return;
   $('#listHost').innerHTML='';mountVList($('#listHost'),list);
   $('#plPlay').onclick=()=>playList(list,0,false);
   $('#plShuffle').onclick=()=>playList(list,0,true);
  }else if(view.tab==='home'){
   el.innerHTML=`<h1>Home</h1><p class="lede">SiriusPAWS Music · ${songs.length.toLocaleString()} songs · Demo — all songs unlocked</p>`+
-   shelf('Newest 25',derived('newest-25'),'newest-25')+
+   shelf('New Releases',derived('new-releases'),'new-releases')+shelf('Newest 25',derived('newest-25'),'newest-25')+
    shelf('Christmas',derived('christmas'),'christmas')+
    shelf('Year-Round',derived('not-christmas'),'not-christmas')+
-   '<h2>Playlists</h2>'+plCards();el.scrollTop=0;
+   '<h2>Playlists</h2>'+plCardsGrouped();el.scrollTop=0;
  }else if(view.tab==='new'){
   el.innerHTML=`<h1>New</h1><p class="lede">Fresh from the House — newest first, then the season.</p>`+
    shelf('Newest 25',derived('newest-25'),'newest-25')+'<div id="newShelves"></div><h2>Every Song Once</h2><div id="listHost"></div>';
@@ -357,21 +364,21 @@ async function render(){
    mountVList($('#listHost'),plCache['one-version-1']||[]);
   });
  }else if(view.tab==='library'){
-  el.innerHTML=`<h1>Library</h1><p class="lede">${songs.length.toLocaleString()} songs · ${playlists.length} base playlists · one master</p>`+plCards()+
-   '<h2>All Songs</h2><div id="listHost"></div>';el.scrollTop=0;
-  mountVList($('#listHost'),songs);
+  el.innerHTML=`<h1>Library</h1><p class="lede">${songs.length.toLocaleString()} songs · ${playlists.length} playlists · one master · grouped</p>`+plCardsGrouped()+
+   '<h2>All Songs</h2>'+sortHtml()+'<div id="listHost"></div>';el.scrollTop=0;
+  mountVList($('#listHost'),sortedList(songs));bindSort(songs);
  }else if(view.tab==='search'){
   el.innerHTML=`<h1>Search</h1><p class="lede">Songs and playlists in the master catalog.</p>
-  <input class="searchbox" id="q" type="search" placeholder="Search songs" aria-label="Search songs" value="${esc(view.q||'')}" autocomplete="off">
+  <input class="searchbox" id="q" type="search" placeholder="Search songs, genre, style, date" aria-label="Search songs" value="${esc(view.q||'')}" autocomplete="off">
   <div id="results"></div>`;el.scrollTop=0;
   const q=$('#q');q.focus({preventScroll:true});q.setSelectionRange(q.value.length,q.value.length);
   let deb=0;
   const draw=()=>{const term=q.value.trim().toLowerCase();view.q=q.value;
    if(vlist){vlist.destroy();vlist=null}
-   if(!term){$('#results').innerHTML='<h2>Playlists</h2>'+plCards();return}
-   const hits=songs.filter(s=>s._h.includes(term));
+   if(!term){$('#results').innerHTML='<h2>Playlists</h2>'+plCardsGrouped();return}
+   const hits=songs.filter(s=>s._h.includes(term));const phits=playlists.filter(p=>(p.name+' '+p.category+' '+(p.description||'')).toLowerCase().includes(term));
    view.hits=hits;
-   $('#results').innerHTML=`<h2>Songs ${hits.length}</h2>`+(hits.length?'<div id="listHost"></div>':'<p class="empty">No songs match.</p>');
+   $('#results').innerHTML=(phits.length?'<h2>Playlists</h2><div class="plgrid">'+phits.map(p=>`<button class="plcard" data-pl="${p.id}"><div class="n">${esc(p.name)}</div><div class="c">${p.count.toLocaleString()} songs</div></button>`).join('')+'</div>':'')+`<h2>Songs ${hits.length}</h2>`+(hits.length?'<div id="listHost"></div>':'<p class="empty">No songs match.</p>');
    if(hits.length)mountVList($('#listHost'),hits)};
   q.oninput=()=>{clearTimeout(deb);deb=setTimeout(draw,110)};draw();
  }
@@ -507,7 +514,7 @@ function pickDeck(s,wantEq,forceOther){
 }
 function shuffled(list,start){
  const rest=list.filter((_,i)=>i!==start);const out=[list[start]];
- const similar=(a,b)=>a&&(a.group===b.group||a.title.toLowerCase()===b.title.toLowerCase());
+ const similar=(a,b)=>a&&((a.group&&a.group===b.group)||a.title.toLowerCase()===b.title.toLowerCase());
  while(rest.length){const ok=rest.map((c,i)=>i).filter(i=>!out.slice(-10).some(p=>similar(p,rest[i])));
   const pick=ok.length?ok[Math.floor(Math.random()*ok.length)]:Math.floor(Math.random()*rest.length);
   out.push(rest.splice(pick,1)[0])}
@@ -691,11 +698,28 @@ $('#vol').value=Math.round(vol*100);
 $('#vol').oninput=e=>{vol=e.target.value/100;store.set('vol',vol);
  decks.forEach(d=>{if(!d.graphed)d.el.volume=vol*(d.level==null?1:d.level)});
  if(master&&AC)master.gain.setTargetAtTime(vol,AC.currentTime,.03)};
+/* Seek: the xtools stream only seeks inside what has buffered; a jump far
+   ahead resets to 0:00 (verified live 2026-12-24). For a target outside the
+   seekable range, swap to the cached full-file blob (same route as
+   blobFallback), then land on the target, preserving play/pause. */
+async function seekTo(t){const d=activeDeck,s=queue[qi];if(!d||!s)return;const el=d.el;
+ const inRange=el.seekable&&el.seekable.length&&t>=el.seekable.start(0)&&t<=el.seekable.end(el.seekable.length-1);
+ if(inRange||(d.url||'').startsWith('blob:')){el.currentTime=t;return}
+ const wasPlaying=!el.paused;setArtStatus('loading');
+ try{if(!blobCache[s.n]){const r=await fetch(s.url);if(!r.ok)throw 0;
+   blobCache[s.n]=URL.createObjectURL(await r.blob())}
+  el.src=blobCache[s.n];d.url=el.src;el.load();
+  await new Promise(res=>{const h=()=>{el.removeEventListener('loadedmetadata',h);res()};
+   el.addEventListener('loadedmetadata',h);setTimeout(res,4000)});
+  el.currentTime=t;if(wasPlaying)await el.play();
+  setArtStatus(wasPlaying?'playing':'paused');
+ }catch(e){try{el.currentTime=t}catch(_){}setArtStatus(wasPlaying?'playing':'paused')}}
 $('#seek').addEventListener('pointerdown',()=>seeking=true);
-$('#seek').addEventListener('input',e=>{const el=au();if(!el.duration)return;
+$('#seek').addEventListener('input',e=>{const el=au();if(!el.duration)return;seeking=true;
  const t=el.duration*e.target.value/1000;$('#tCur').textContent=fmt(t);
- clearTimeout(scrubT);scrubT=setTimeout(()=>{el.currentTime=t},90)}); // fast live scrub, debounced commits
-$('#seek').addEventListener('change',e=>{const el=au();if(el.duration)el.currentTime=el.duration*e.target.value/1000;seeking=false});
+ clearTimeout(scrubT);scrubT=setTimeout(()=>{seekTo(t);seeking=false},90)}); // fast live scrub, debounced commits
+$('#seek').addEventListener('change',e=>{const el=au();clearTimeout(scrubT);
+ if(el.duration)seekTo(el.duration*e.target.value/1000);seeking=false});
 $('#btnLove').onclick=()=>{const s=queue[qi];if(!s)return;const on=HC.love(s.n);lastSyncKey='';syncPlayer();
  toast(on?'Loved ♥ — house total '+(HC.status()==='sent'?'updated':HC.status()):'Love removed')};
 $('#btnNope').onclick=()=>{const s=queue[qi];if(!s)return;const on=HC.sick(s.n);lastSyncKey='';syncPlayer();
@@ -736,4 +760,7 @@ window.__sp={get decks(){return decks},get AC(){return AC},get analyser(){return
   ctx:AC?AC.state:'none',graphed:decks.map(d=>d.graphed),
   filters:(decks.find(d=>d.graphed)||{filters:[]}).filters.map(f=>Math.round(f.gain.value*10)/10)})};
 load().then(()=>{lastSyncKey='';syncPlayer()});
+</script><script>
+/* Ralph 2026-12-24: after demo date Jan 9 2027, Christmas greyed but accessible */
+(function(){const EXP=Date.parse('2027-01-09T05:00:00Z');function apply(){if(Date.now()<EXP)return;document.documentElement.classList.add('christmas-greyed');let s=document.getElementById('christmasGrey');if(!s){s=document.createElement('style');s.id='christmasGrey';s.textContent='.christmas-greyed [data-christmas],.christmas-greyed .christmas-grey{filter:grayscale(1);opacity:.62}.christmas-greyed img[src*="christmas" i]{filter:grayscale(1);opacity:.72}';document.head.appendChild(s)}document.querySelectorAll('*').forEach(el=>{if(el.children.length===0&&/^Christmas(\b|\s|·)/.test((el.textContent||'').trim()))el.classList.add('christmas-grey')})}apply();new MutationObserver(apply).observe(document.documentElement,{childList:true,subtree:true});setInterval(apply,60000)})();
 </script></body></html>

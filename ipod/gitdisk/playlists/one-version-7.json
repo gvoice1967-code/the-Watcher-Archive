@@ -1,0 +1,146 @@
+{
+ "name": "One Version — Set 7",
+ "id": "one-version-7",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 22,
+ "rule": "one_version:7",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1990,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 316
+  },
+  {
+   "n": 1974,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 307
+  },
+  {
+   "n": 1950,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 255
+  },
+  {
+   "n": 1908,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 227
+  },
+  {
+   "n": 1896,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 172
+  },
+  {
+   "n": 1876,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 255
+  },
+  {
+   "n": 1832,
+   "title": "Northern Lights Over Home",
+   "date": "2026-12-20",
+   "dur": 214
+  },
+  {
+   "n": 1826,
+   "title": "Orbit of Mercy",
+   "date": "2026-12-20",
+   "dur": 227
+  },
+  {
+   "n": 1752,
+   "title": "I'm Too Much",
+   "date": "2026-12-19",
+   "dur": 218
+  },
+  {
+   "n": 1738,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 193
+  },
+  {
+   "n": 1695,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 175
+  },
+  {
+   "n": 1563,
+   "title": "Gesù Bambino",
+   "date": "2026-12-17",
+   "dur": 275
+  },
+  {
+   "n": 1521,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 322
+  },
+  {
+   "n": 1503,
+   "title": "Up on the Roof",
+   "date": "2026-12-16",
+   "dur": 313
+  },
+  {
+   "n": 1208,
+   "title": "Love and Joy Come to You",
+   "date": "2026-12-02",
+   "dur": 219
+  },
+  {
+   "n": 1122,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 197
+  },
+  {
+   "n": 1080,
+   "title": "Child  (Remastered)",
+   "date": "2025-11-19",
+   "dur": 232
+  },
+  {
+   "n": 979,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 226
+  },
+  {
+   "n": 973,
+   "title": "Don't Look Back (Remastered)",
+   "date": "",
+   "dur": 278
+  },
+  {
+   "n": 958,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 275
+  },
+  {
+   "n": 941,
+   "title": "Back to the Cross",
+   "date": "",
+   "dur": 257
+  },
+  {
+   "n": 922,
+   "title": "Rosie",
+   "date": "",
+   "dur": 251
+  }
+ ]
+}

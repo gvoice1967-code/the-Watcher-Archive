@@ -1,0 +1,176 @@
+{
+ "name": "One Version — Set 6",
+ "id": "one-version-6",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 27,
+ "rule": "one_version:6",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1993,
+   "title": "Still Being Written",
+   "date": "2026-12-22",
+   "dur": 291
+  },
+  {
+   "n": 1975,
+   "title": "Hoffnung ist geboren",
+   "date": "2026-12-21",
+   "dur": 266
+  },
+  {
+   "n": 1963,
+   "title": "Mercy Came Down Singing",
+   "date": "2026-12-21",
+   "dur": 280
+  },
+  {
+   "n": 1951,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 258
+  },
+  {
+   "n": 1945,
+   "title": "Dew Yew Heeer What I Heeer",
+   "date": "2026-12-21",
+   "dur": 295
+  },
+  {
+   "n": 1909,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 210
+  },
+  {
+   "n": 1898,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 191
+  },
+  {
+   "n": 1877,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 247
+  },
+  {
+   "n": 1857,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1853,
+   "title": "Orbit of Mercy (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 230
+  },
+  {
+   "n": 1753,
+   "title": "Too Much",
+   "date": "2026-12-19",
+   "dur": 221
+  },
+  {
+   "n": 1739,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 227
+  },
+  {
+   "n": 1696,
+   "title": "Good King Wenceslas",
+   "date": "2026-12-19",
+   "dur": 268
+  },
+  {
+   "n": 1564,
+   "title": "Gesù Bambino",
+   "date": "2026-12-17",
+   "dur": 252
+  },
+  {
+   "n": 1542,
+   "title": "FORGIVEN",
+   "date": "2026-12-16",
+   "dur": 350
+  },
+  {
+   "n": 1522,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 318
+  },
+  {
+   "n": 1504,
+   "title": "Up on the Roof",
+   "date": "2026-12-16",
+   "dur": 314
+  },
+  {
+   "n": 1212,
+   "title": "Love and Joy Come to You",
+   "date": "2026-12-02",
+   "dur": 141
+  },
+  {
+   "n": 1123,
+   "title": "All Us Cats",
+   "date": "2026-11-25",
+   "dur": 213
+  },
+  {
+   "n": 1086,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 290
+  },
+  {
+   "n": 238,
+   "title": "The Most (Remastered)",
+   "date": "2026-01-25",
+   "dur": null
+  },
+  {
+   "n": 980,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 224
+  },
+  {
+   "n": 974,
+   "title": "Don't Look Back (Remastered)",
+   "date": "",
+   "dur": 257
+  },
+  {
+   "n": 959,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 260
+  },
+  {
+   "n": 942,
+   "title": "Back to the Cross (Remastered)",
+   "date": "",
+   "dur": 262
+  },
+  {
+   "n": 929,
+   "title": "Watch Your Mouth",
+   "date": "",
+   "dur": 200
+  },
+  {
+   "n": 923,
+   "title": "Rosie",
+   "date": "",
+   "dur": 231
+  }
+ ]
+}

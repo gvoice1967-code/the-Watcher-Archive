@@ -1,0 +1,38 @@
+{
+ "name": "One Version — Set 15",
+ "id": "one-version-15",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 4,
+ "rule": "one_version:15",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1888,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 118
+  },
+  {
+   "n": 1730,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 166
+  },
+  {
+   "n": 1513,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 265
+  },
+  {
+   "n": 950,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 238
+  }
+ ]
+}

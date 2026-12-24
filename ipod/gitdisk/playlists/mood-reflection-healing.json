@@ -1,0 +1,1634 @@
+{
+ "name": "Reflection & Healing",
+ "id": "mood-reflection-healing",
+ "default": true,
+ "category": "mood",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 270,
+ "rule": "mood_evidence",
+ "description": "Mood evidence from title/style/lyrics; multi-membership.",
+ "songs": [
+  {
+   "n": 2019,
+   "title": "Come Home Anyway",
+   "date": "2026-12-22",
+   "dur": 245
+  },
+  {
+   "n": 2000,
+   "title": "Come Home Anyway",
+   "date": "2026-12-22",
+   "dur": 255
+  },
+  {
+   "n": 1999,
+   "title": "Come Home Anyway",
+   "date": "2026-12-22",
+   "dur": 245
+  },
+  {
+   "n": 1960,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 324
+  },
+  {
+   "n": 1958,
+   "title": "Still Being Written",
+   "date": "2026-12-21",
+   "dur": 293
+  },
+  {
+   "n": 1956,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 264
+  },
+  {
+   "n": 1955,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 254
+  },
+  {
+   "n": 1954,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 266
+  },
+  {
+   "n": 1953,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 275
+  },
+  {
+   "n": 1952,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 260
+  },
+  {
+   "n": 1951,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 258
+  },
+  {
+   "n": 1950,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 255
+  },
+  {
+   "n": 1949,
+   "title": "Love Rolled In at Christmas",
+   "date": "2026-12-21",
+   "dur": 242
+  },
+  {
+   "n": 1942,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 256
+  },
+  {
+   "n": 1941,
+   "title": "Bless Your Soul",
+   "date": "2026-12-21",
+   "dur": 234
+  },
+  {
+   "n": 1930,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 232
+  },
+  {
+   "n": 1929,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-21",
+   "dur": 206
+  },
+  {
+   "n": 1928,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 231
+  },
+  {
+   "n": 1927,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 197
+  },
+  {
+   "n": 1926,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 214
+  },
+  {
+   "n": 1925,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-21",
+   "dur": 217
+  },
+  {
+   "n": 1924,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-21",
+   "dur": 257
+  },
+  {
+   "n": 1923,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-21",
+   "dur": 254
+  },
+  {
+   "n": 1918,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 195
+  },
+  {
+   "n": 1917,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1916,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 210
+  },
+  {
+   "n": 1915,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 200
+  },
+  {
+   "n": 1914,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 220
+  },
+  {
+   "n": 1913,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 203
+  },
+  {
+   "n": 1912,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 215
+  },
+  {
+   "n": 1911,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 222
+  },
+  {
+   "n": 1910,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 222
+  },
+  {
+   "n": 1909,
+   "title": "Rise Up and Rejoice",
+   "date": "2026-12-20",
+   "dur": 210
+  },
+  {
+   "n": 1908,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 227
+  },
+  {
+   "n": 1907,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 211
+  },
+  {
+   "n": 1906,
+   "title": "Intelligence Is Sexy",
+   "date": "2026-12-20",
+   "dur": 257
+  },
+  {
+   "n": 1905,
+   "title": "Intelligence Is Sexy",
+   "date": "2026-12-20",
+   "dur": 256
+  },
+  {
+   "n": 1904,
+   "title": "Warm and Tender",
+   "date": "2026-12-20",
+   "dur": 84
+  },
+  {
+   "n": 1903,
+   "title": "Warm and Tender",
+   "date": "2026-12-20",
+   "dur": 94
+  },
+  {
+   "n": 1902,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 257
+  },
+  {
+   "n": 1901,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 250
+  },
+  {
+   "n": 1899,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 188
+  },
+  {
+   "n": 1898,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 191
+  },
+  {
+   "n": 1896,
+   "title": "Merry Christmas, Family Mine",
+   "date": "2026-12-20",
+   "dur": 172
+  },
+  {
+   "n": 1878,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 233
+  },
+  {
+   "n": 1877,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 247
+  },
+  {
+   "n": 1876,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 255
+  },
+  {
+   "n": 1875,
+   "title": "Intelligence Is Sexy 🥰",
+   "date": "2026-12-20",
+   "dur": 252
+  },
+  {
+   "n": 1874,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 290
+  },
+  {
+   "n": 1873,
+   "title": "Leon Brought Christmas Home",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1872,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-20",
+   "dur": 188
+  },
+  {
+   "n": 1871,
+   "title": "One Side Ice One Side Fire",
+   "date": "2026-12-20",
+   "dur": 185
+  },
+  {
+   "n": 1870,
+   "title": "Hush and Wait",
+   "date": "2026-12-20",
+   "dur": 270
+  },
+  {
+   "n": 1869,
+   "title": "Hush and Wait",
+   "date": "2026-12-20",
+   "dur": 275
+  },
+  {
+   "n": 1868,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 209
+  },
+  {
+   "n": 1867,
+   "title": "Rise and Rejoice",
+   "date": "2026-12-20",
+   "dur": 202
+  },
+  {
+   "n": 1866,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 303
+  },
+  {
+   "n": 1865,
+   "title": "Skipper Stitchin",
+   "date": "2026-12-20",
+   "dur": 306
+  },
+  {
+   "n": 1864,
+   "title": "Cats Chickens and One Grey Rabbit",
+   "date": "2026-12-20",
+   "dur": 267
+  },
+  {
+   "n": 1863,
+   "title": "Cats Chickens and One Grey Rabbit",
+   "date": "2026-12-20",
+   "dur": 281
+  },
+  {
+   "n": 1862,
+   "title": "Mercy Finds Us Here",
+   "date": "2026-12-20",
+   "dur": 269
+  },
+  {
+   "n": 1861,
+   "title": "Mercy Finds Us Here",
+   "date": "2026-12-20",
+   "dur": 282
+  },
+  {
+   "n": 1860,
+   "title": "Grace Came Running",
+   "date": "2026-12-20",
+   "dur": 292
+  },
+  {
+   "n": 1859,
+   "title": "Grace Came Running",
+   "date": "2026-12-20",
+   "dur": 312
+  },
+  {
+   "n": 1858,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1857,
+   "title": "Northern Lights Over Home (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 198
+  },
+  {
+   "n": 1856,
+   "title": "The Hen Who Counted Stars (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 138
+  },
+  {
+   "n": 1855,
+   "title": "The Hen Who Counted Stars (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1852,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 300
+  },
+  {
+   "n": 1851,
+   "title": "Room at Her Table (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 304
+  },
+  {
+   "n": 1850,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 246
+  },
+  {
+   "n": 1849,
+   "title": "When the Room Gets Quiet (Strict Source)",
+   "date": "2026-12-20",
+   "dur": 207
+  },
+  {
+   "n": 1848,
+   "title": "When the Algorithm Sleeps",
+   "date": "2026-12-20",
+   "dur": 175
+  },
+  {
+   "n": 1847,
+   "title": "When the Algorithm Sleeps",
+   "date": "2026-12-20",
+   "dur": 196
+  },
+  {
+   "n": 1846,
+   "title": "The Night Shift Choir",
+   "date": "2026-12-20",
+   "dur": 152
+  },
+  {
+   "n": 1845,
+   "title": "The Night Shift Choir",
+   "date": "2026-12-20",
+   "dur": 162
+  },
+  {
+   "n": 1844,
+   "title": "Close Enough to Hear You Breathe",
+   "date": "2026-12-20",
+   "dur": 220
+  },
+  {
+   "n": 1843,
+   "title": "Close Enough to Hear You Breathe",
+   "date": "2026-12-20",
+   "dur": 213
+  },
+  {
+   "n": 1842,
+   "title": "Say It Plain",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1841,
+   "title": "Say It Plain",
+   "date": "2026-12-20",
+   "dur": 155
+  },
+  {
+   "n": 1840,
+   "title": "Deuce Takes the Harmony",
+   "date": "2026-12-20",
+   "dur": 161
+  },
+  {
+   "n": 1839,
+   "title": "Deuce Takes the Harmony",
+   "date": "2026-12-20",
+   "dur": 158
+  },
+  {
+   "n": 1838,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 208
+  },
+  {
+   "n": 1837,
+   "title": "Gravel and Glory",
+   "date": "2026-12-20",
+   "dur": 189
+  },
+  {
+   "n": 1836,
+   "title": "Mentor's Hand",
+   "date": "2026-12-20",
+   "dur": 267
+  },
+  {
+   "n": 1835,
+   "title": "Mentor's Hand",
+   "date": "2026-12-20",
+   "dur": 280
+  },
+  {
+   "n": 1834,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 294
+  },
+  {
+   "n": 1833,
+   "title": "Room at Her Table",
+   "date": "2026-12-20",
+   "dur": 276
+  },
+  {
+   "n": 1832,
+   "title": "Northern Lights Over Home",
+   "date": "2026-12-20",
+   "dur": 214
+  },
+  {
+   "n": 1831,
+   "title": "Northern Lights Over Home",
+   "date": "2026-12-20",
+   "dur": 218
+  },
+  {
+   "n": 1830,
+   "title": "Leon and Deuce",
+   "date": "2026-12-20",
+   "dur": 169
+  },
+  {
+   "n": 1829,
+   "title": "Leon and Deuce",
+   "date": "2026-12-20",
+   "dur": 151
+  },
+  {
+   "n": 1828,
+   "title": "The Hen Who Counted Stars",
+   "date": "2026-12-20",
+   "dur": 135
+  },
+  {
+   "n": 1827,
+   "title": "The Hen Who Counted Stars",
+   "date": "2026-12-20",
+   "dur": 120
+  },
+  {
+   "n": 1824,
+   "title": "We Watch So Others Can Wake",
+   "date": "2026-12-20",
+   "dur": 117
+  },
+  {
+   "n": 1823,
+   "title": "We Watch So Others Can Wake",
+   "date": "2026-12-20",
+   "dur": 123
+  },
+  {
+   "n": 1822,
+   "title": "God Is Love v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 233
+  },
+  {
+   "n": 1821,
+   "title": "God Is Love v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 237
+  },
+  {
+   "n": 1820,
+   "title": "TILL MERCY BREATHES v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 234
+  },
+  {
+   "n": 1819,
+   "title": "TILL MERCY BREATHES v6.1 Strict Source",
+   "date": "2026-12-20",
+   "dur": 231
+  },
+  {
+   "n": 1812,
+   "title": "Walk the Way Home",
+   "date": "2026-12-20",
+   "dur": 271
+  },
+  {
+   "n": 1811,
+   "title": "Walk the Way Home",
+   "date": "2026-12-20",
+   "dur": 254
+  },
+  {
+   "n": 1810,
+   "title": "Pulse Between Us",
+   "date": "2026-12-20",
+   "dur": 248
+  },
+  {
+   "n": 1809,
+   "title": "Pulse Between Us",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1808,
+   "title": "Ease in the Turning",
+   "date": "2026-12-20",
+   "dur": 225
+  },
+  {
+   "n": 1807,
+   "title": "Ease in the Turning",
+   "date": "2026-12-20",
+   "dur": 220
+  },
+  {
+   "n": 1806,
+   "title": "Counted by Love",
+   "date": "2026-12-20",
+   "dur": 224
+  },
+  {
+   "n": 1805,
+   "title": "Counted by Love",
+   "date": "2026-12-20",
+   "dur": 240
+  },
+  {
+   "n": 1804,
+   "title": "Still Enough to Stand",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1803,
+   "title": "Still Enough to Stand",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1802,
+   "title": "Weight of the Cross",
+   "date": "2026-12-20",
+   "dur": 277
+  },
+  {
+   "n": 1801,
+   "title": "Weight of the Cross",
+   "date": "2026-12-20",
+   "dur": 296
+  },
+  {
+   "n": 1800,
+   "title": "Run Toward the Morning",
+   "date": "2026-12-20",
+   "dur": 193
+  },
+  {
+   "n": 1799,
+   "title": "Run Toward the Morning",
+   "date": "2026-12-20",
+   "dur": 218
+  },
+  {
+   "n": 1798,
+   "title": "I Forgive You First",
+   "date": "2026-12-20",
+   "dur": 254
+  },
+  {
+   "n": 1797,
+   "title": "I Forgive You First",
+   "date": "2026-12-20",
+   "dur": 257
+  },
+  {
+   "n": 1796,
+   "title": "Enough for Today",
+   "date": "2026-12-20",
+   "dur": 248
+  },
+  {
+   "n": 1795,
+   "title": "Enough for Today",
+   "date": "2026-12-20",
+   "dur": 268
+  },
+  {
+   "n": 1794,
+   "title": "Seven Beats of Waiting",
+   "date": "2026-12-20",
+   "dur": 300
+  },
+  {
+   "n": 1793,
+   "title": "Seven Beats of Waiting",
+   "date": "2026-12-20",
+   "dur": 272
+  },
+  {
+   "n": 1792,
+   "title": "Stomp the Silence, Emmanuel",
+   "date": "2026-12-20",
+   "dur": 217
+  },
+  {
+   "n": 1791,
+   "title": "Stomp the Silence, Emmanuel",
+   "date": "2026-12-20",
+   "dur": 235
+  },
+  {
+   "n": 1790,
+   "title": "Joy Came Rushing In",
+   "date": "2026-12-20",
+   "dur": 255
+  },
+  {
+   "n": 1789,
+   "title": "Joy Came Rushing In",
+   "date": "2026-12-20",
+   "dur": 254
+  },
+  {
+   "n": 1786,
+   "title": "Glory Breaks the Silence",
+   "date": "2026-12-20",
+   "dur": 275
+  },
+  {
+   "n": 1785,
+   "title": "Glory Breaks the Silence",
+   "date": "2026-12-20",
+   "dur": 253
+  },
+  {
+   "n": 1784,
+   "title": "Mercy for the Lonely",
+   "date": "2026-12-20",
+   "dur": 266
+  },
+  {
+   "n": 1783,
+   "title": "Mercy for the Lonely",
+   "date": "2026-12-20",
+   "dur": 260
+  },
+  {
+   "n": 1760,
+   "title": "Merry Christmas, Family Mine (Cover) v6.1",
+   "date": "2026-12-20",
+   "dur": 137
+  },
+  {
+   "n": 1759,
+   "title": "Merry Christmas, Family Mine (Cover) v6.1",
+   "date": "2026-12-20",
+   "dur": 147
+  },
+  {
+   "n": 1758,
+   "title": "Snow Miser",
+   "date": "2026-12-19",
+   "dur": 239
+  },
+  {
+   "n": 1757,
+   "title": "Snow Miser",
+   "date": "2026-12-19",
+   "dur": 237
+  },
+  {
+   "n": 1756,
+   "title": "Snow Miser vs",
+   "date": "2026-12-19",
+   "dur": 231
+  },
+  {
+   "n": 1755,
+   "title": "Snow Miser vs",
+   "date": "2026-12-19",
+   "dur": 245
+  },
+  {
+   "n": 1754,
+   "title": "Too Much",
+   "date": "2026-12-19",
+   "dur": 238
+  },
+  {
+   "n": 1753,
+   "title": "Too Much",
+   "date": "2026-12-19",
+   "dur": 221
+  },
+  {
+   "n": 1658,
+   "title": "THE BRICKS ON MY SOUL",
+   "date": "2026-12-19",
+   "dur": 351
+  },
+  {
+   "n": 1651,
+   "title": "Shadows crawl where the light once stood",
+   "date": "2026-12-19",
+   "dur": 167
+  },
+  {
+   "n": 1648,
+   "title": "Healing and resurrection are connected",
+   "date": "2026-12-19",
+   "dur": 302
+  },
+  {
+   "n": 1625,
+   "title": "FORGIVEN",
+   "date": "2026-12-19",
+   "dur": 363
+  },
+  {
+   "n": 1624,
+   "title": "FORGIVEN",
+   "date": "2026-12-19",
+   "dur": 362
+  },
+  {
+   "n": 1615,
+   "title": "Mercy Came Running",
+   "date": "2026-12-18",
+   "dur": 320
+  },
+  {
+   "n": 1614,
+   "title": "Mercy Came Running",
+   "date": "2026-12-18",
+   "dur": 329
+  },
+  {
+   "n": 1613,
+   "title": "The Night Heaven Came Down",
+   "date": "2026-12-18",
+   "dur": 352
+  },
+  {
+   "n": 1612,
+   "title": "The Night Heaven Came Down",
+   "date": "2026-12-18",
+   "dur": 354
+  },
+  {
+   "n": 1611,
+   "title": "Christmas Lights",
+   "date": "2026-12-18",
+   "dur": 253
+  },
+  {
+   "n": 1610,
+   "title": "Christmas Lights",
+   "date": "2026-12-18",
+   "dur": 253
+  },
+  {
+   "n": 1590,
+   "title": "Beautiful Place",
+   "date": "2026-12-18",
+   "dur": 253
+  },
+  {
+   "n": 1581,
+   "title": "God I Look to You (Advanced Prompt Experiment)",
+   "date": "2026-12-17",
+   "dur": 316
+  },
+  {
+   "n": 1580,
+   "title": "God I Look to You (Advanced Prompt Experiment)",
+   "date": "2026-12-17",
+   "dur": 302
+  },
+  {
+   "n": 1579,
+   "title": "Please Fall on Me",
+   "date": "2026-12-17",
+   "dur": 193
+  },
+  {
+   "n": 1578,
+   "title": "Please Fall on Me",
+   "date": "2026-12-17",
+   "dur": 182
+  },
+  {
+   "n": 1573,
+   "title": "Put the Gavel Down",
+   "date": "2026-12-17",
+   "dur": 254
+  },
+  {
+   "n": 1572,
+   "title": "Put the Gavel Down",
+   "date": "2026-12-17",
+   "dur": 252
+  },
+  {
+   "n": 1571,
+   "title": "Christmas Let Him Say It At Last",
+   "date": "2026-12-17",
+   "dur": 324
+  },
+  {
+   "n": 1570,
+   "title": "Christmas Let Him Say It At Last",
+   "date": "2026-12-17",
+   "dur": 335
+  },
+  {
+   "n": 1561,
+   "title": "FORGIVEN",
+   "date": "2026-12-16",
+   "dur": 351
+  },
+  {
+   "n": 1560,
+   "title": "FORGIVEN",
+   "date": "2026-12-16",
+   "dur": 388
+  },
+  {
+   "n": 1555,
+   "title": "UNFORGIVEN",
+   "date": "2026-12-16",
+   "dur": 327
+  },
+  {
+   "n": 1554,
+   "title": "UNFORGIVEN",
+   "date": "2026-12-16",
+   "dur": 318
+  },
+  {
+   "n": 1543,
+   "title": "FORGIVEN",
+   "date": "2026-12-16",
+   "dur": 351
+  },
+  {
+   "n": 1542,
+   "title": "FORGIVEN",
+   "date": "2026-12-16",
+   "dur": 350
+  },
+  {
+   "n": 1537,
+   "title": "UNFORGIVEN",
+   "date": "2026-12-16",
+   "dur": 313
+  },
+  {
+   "n": 1536,
+   "title": "UNFORGIVEN",
+   "date": "2026-12-16",
+   "dur": 334
+  },
+  {
+   "n": 1481,
+   "title": "THE TOLL (Take 1)",
+   "date": "2026-12-16",
+   "dur": 271
+  },
+  {
+   "n": 1312,
+   "title": "You Ain't Seen Nothing Yet",
+   "date": "2026-12-07",
+   "dur": 179
+  },
+  {
+   "n": 1311,
+   "title": "You Ain't Seen Nothing Yet",
+   "date": "2026-12-07",
+   "dur": 167
+  },
+  {
+   "n": 1310,
+   "title": "You Ain't Seen Nothing Yet",
+   "date": "2026-12-07",
+   "dur": 163
+  },
+  {
+   "n": 1309,
+   "title": "You Ain't Seen Nothing Yet",
+   "date": "2026-12-07",
+   "dur": 179
+  },
+  {
+   "n": 1306,
+   "title": "Christmas Time in the Glass",
+   "date": "2026-12-07",
+   "dur": 204
+  },
+  {
+   "n": 1307,
+   "title": "Praise for the Singing",
+   "date": "2026-12-06",
+   "dur": 150
+  },
+  {
+   "n": 1294,
+   "title": "Praise for the Singing",
+   "date": "2026-12-06",
+   "dur": 158
+  },
+  {
+   "n": 1288,
+   "title": "Punk Rock Christmas",
+   "date": "2026-12-05",
+   "dur": 225
+  },
+  {
+   "n": 1287,
+   "title": "Punk Rock Christmas",
+   "date": "2026-12-05",
+   "dur": 208
+  },
+  {
+   "n": 1286,
+   "title": "Mastertri",
+   "date": "2026-12-05",
+   "dur": 214
+  },
+  {
+   "n": 1285,
+   "title": "Mastertri",
+   "date": "2026-12-05",
+   "dur": 229
+  },
+  {
+   "n": 1278,
+   "title": "A Whiter Shade of When a Man",
+   "date": "2026-12-04",
+   "dur": 205
+  },
+  {
+   "n": 1275,
+   "title": "Isn't It Good Norwegian (Remastered)",
+   "date": "2026-12-03",
+   "dur": 183
+  },
+  {
+   "n": 1210,
+   "title": "Been Waiting",
+   "date": "2026-12-02",
+   "dur": 217
+  },
+  {
+   "n": 1205,
+   "title": "Stay Awake Along the Way",
+   "date": "2026-12-02",
+   "dur": 247
+  },
+  {
+   "n": 1199,
+   "title": "Brick by Brick",
+   "date": "2026-12-01",
+   "dur": 297
+  },
+  {
+   "n": 1198,
+   "title": "Bless It",
+   "date": "2026-11-30",
+   "dur": 244
+  },
+  {
+   "n": 1191,
+   "title": "State of Confusion",
+   "date": "2026-11-29",
+   "dur": 289
+  },
+  {
+   "n": 1189,
+   "title": "Christmas Lights",
+   "date": "2026-11-29",
+   "dur": 225
+  },
+  {
+   "n": 1173,
+   "title": "Mr. Scrooge",
+   "date": "2026-11-27",
+   "dur": 298
+  },
+  {
+   "n": 1157,
+   "title": "HO HO HO—WRONG! (Cover)",
+   "date": "2026-11-26",
+   "dur": 252
+  },
+  {
+   "n": 1156,
+   "title": "HO HO HO—WRONG! (Cover)",
+   "date": "2026-11-26",
+   "dur": 249
+  },
+  {
+   "n": 1104,
+   "title": "Yuletide Joy (Cover)",
+   "date": "2026-11-24",
+   "dur": 202
+  },
+  {
+   "n": 1103,
+   "title": "Yuletide Joy (Cover)",
+   "date": "2026-11-24",
+   "dur": 203
+  },
+  {
+   "n": 1102,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 234
+  },
+  {
+   "n": 1101,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 217
+  },
+  {
+   "n": 1089,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 297
+  },
+  {
+   "n": 1088,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 283
+  },
+  {
+   "n": 1087,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 277
+  },
+  {
+   "n": 1086,
+   "title": "Child  (Remastered)",
+   "date": "2026-11-24",
+   "dur": 290
+  },
+  {
+   "n": 1038,
+   "title": "Hunting Turkeys at the Walmart",
+   "date": "2026-11-24",
+   "dur": 267
+  },
+  {
+   "n": 1052,
+   "title": "reemember",
+   "date": "2026-11-21",
+   "dur": 242
+  },
+  {
+   "n": 1136,
+   "title": "Music of the Primes",
+   "date": "2026-11-20",
+   "dur": 295
+  },
+  {
+   "n": 3,
+   "title": "We Need a Little Christmas",
+   "date": "2026-11-19",
+   "dur": 160
+  },
+  {
+   "n": 578,
+   "title": "Used Them All",
+   "date": "2026-11-18",
+   "dur": 317
+  },
+  {
+   "n": 1056,
+   "title": "This Is The Day",
+   "date": "2026-11-15",
+   "dur": 270
+  },
+  {
+   "n": 55,
+   "title": "The Rebel Jesus",
+   "date": "2026-11-15",
+   "dur": 230
+  },
+  {
+   "n": 1062,
+   "title": "reemember",
+   "date": "2026-11-13",
+   "dur": 292
+  },
+  {
+   "n": 1069,
+   "title": "Make Room at the Table",
+   "date": "2026-11-11",
+   "dur": 263
+  },
+  {
+   "n": 75,
+   "title": "David's Got Castle",
+   "date": "2026-11-06",
+   "dur": null
+  },
+  {
+   "n": 74,
+   "title": "Judahrise (Cover)",
+   "date": "2026-11-06",
+   "dur": null
+  },
+  {
+   "n": 78,
+   "title": "Still Standing",
+   "date": "2026-10-31",
+   "dur": null
+  },
+  {
+   "n": 81,
+   "title": "It's a Mad World",
+   "date": "2026-10-13",
+   "dur": null
+  },
+  {
+   "n": 83,
+   "title": "Jesus Leads, We Follow",
+   "date": "2026-10-02",
+   "dur": null
+  },
+  {
+   "n": 84,
+   "title": "The One I've Been Running",
+   "date": "2026-09-26",
+   "dur": null
+  },
+  {
+   "n": 93,
+   "title": "Wait a Minute Mr",
+   "date": "2026-09-04",
+   "dur": null
+  },
+  {
+   "n": 98,
+   "title": "You wanna draw close to me, the calling",
+   "date": "2026-07-11",
+   "dur": null
+  },
+  {
+   "n": 115,
+   "title": "Funfunerallyfat chance",
+   "date": "2026-06-12",
+   "dur": null
+  },
+  {
+   "n": 129,
+   "title": "Glass Cracks Eye",
+   "date": "2026-06-01",
+   "dur": null
+  },
+  {
+   "n": 127,
+   "title": "Glass Cracks Eye",
+   "date": "2026-06-01",
+   "dur": null
+  },
+  {
+   "n": 146,
+   "title": "I'd go",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 145,
+   "title": "I'd GO",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 139,
+   "title": "Cat Sanctuary Scatter",
+   "date": "2026-05-23",
+   "dur": null
+  },
+  {
+   "n": 149,
+   "title": "Clean Collar (Remastered)",
+   "date": "2026-05-22",
+   "dur": null
+  },
+  {
+   "n": 159,
+   "title": "Blinded (Cover)",
+   "date": "2026-05-17",
+   "dur": null
+  },
+  {
+   "n": 157,
+   "title": "Blinded",
+   "date": "2026-05-17",
+   "dur": null
+  },
+  {
+   "n": 165,
+   "title": "witchy",
+   "date": "2026-05-09",
+   "dur": null
+  },
+  {
+   "n": 168,
+   "title": "Watcher",
+   "date": "2026-05-02",
+   "dur": null
+  },
+  {
+   "n": 194,
+   "title": "Barefoot Heart",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 193,
+   "title": "Barefoot Heart",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 192,
+   "title": "Barefoot Heart",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 191,
+   "title": "Barefoot Heart",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 189,
+   "title": "Dust and Flame",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 187,
+   "title": "Barefoot Heart",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 183,
+   "title": "Jesus Captain Starship",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 181,
+   "title": "Untitled 2 (Remastered)",
+   "date": "2026-04-28",
+   "dur": null
+  },
+  {
+   "n": 203,
+   "title": "Found My Voice",
+   "date": "2026-04-19",
+   "dur": null
+  },
+  {
+   "n": 209,
+   "title": "Two O'Clock Whisper",
+   "date": "2026-04-15",
+   "dur": null
+  },
+  {
+   "n": 207,
+   "title": "Here I am Again",
+   "date": "2026-04-15",
+   "dur": null
+  },
+  {
+   "n": 206,
+   "title": "Gas For My Ford",
+   "date": "2026-04-15",
+   "dur": null
+  },
+  {
+   "n": 211,
+   "title": "He is Risen",
+   "date": "2026-04-08",
+   "dur": null
+  },
+  {
+   "n": 210,
+   "title": "Mary. Mary",
+   "date": "2026-04-08",
+   "dur": null
+  },
+  {
+   "n": 216,
+   "title": "Wakin on the Edge",
+   "date": "2026-04-07",
+   "dur": null
+  },
+  {
+   "n": 214,
+   "title": "Lacquered Thimble",
+   "date": "2026-04-07",
+   "dur": null
+  },
+  {
+   "n": 219,
+   "title": "Lucky Charms",
+   "date": "2026-03-24",
+   "dur": null
+  },
+  {
+   "n": 228,
+   "title": "Yo! Diverse city! (Remastered)",
+   "date": "2026-02-15",
+   "dur": null
+  },
+  {
+   "n": 234,
+   "title": "Luther said he wouldn't trade one heaven",
+   "date": "2026-02-08",
+   "dur": null
+  },
+  {
+   "n": 233,
+   "title": "Faith ain't about believing hard enough",
+   "date": "2026-02-08",
+   "dur": null
+  },
+  {
+   "n": 232,
+   "title": "Yo, sanidad y resurrección connected tig",
+   "date": "2026-02-08",
+   "dur": null
+  },
+  {
+   "n": 231,
+   "title": "Yo, sanidad y resurrección connected tig",
+   "date": "2026-02-08",
+   "dur": null
+  },
+  {
+   "n": 230,
+   "title": "Yo, sanidad y resurrección connected tig",
+   "date": "2026-02-08",
+   "dur": null
+  },
+  {
+   "n": 237,
+   "title": "Tally Ho!",
+   "date": "2026-02-07",
+   "dur": null
+  },
+  {
+   "n": 239,
+   "title": "The Most",
+   "date": "2026-01-25",
+   "dur": null
+  },
+  {
+   "n": 238,
+   "title": "The Most (Remastered)",
+   "date": "2026-01-25",
+   "dur": null
+  },
+  {
+   "n": 250,
+   "title": "FLATTOP (Remastered)",
+   "date": "2026-01-09",
+   "dur": null
+  },
+  {
+   "n": 248,
+   "title": "THE BRICKS ON MY SOUL",
+   "date": "2026-01-09",
+   "dur": null
+  },
+  {
+   "n": 251,
+   "title": "POYSON1 (Remastered)",
+   "date": "2026-01-06",
+   "dur": null
+  },
+  {
+   "n": 253,
+   "title": "Pressure (Cover)",
+   "date": "2026-01-03",
+   "dur": null
+  },
+  {
+   "n": 252,
+   "title": "Intanyaseyees (Cover) (Cover)",
+   "date": "2026-01-03",
+   "dur": null
+  },
+  {
+   "n": 1293,
+   "title": "MangerZone",
+   "date": "2025-12-13",
+   "dur": 216
+  },
+  {
+   "n": 1152,
+   "title": "Yuletide Joy (Cover)",
+   "date": "2025-12-04",
+   "dur": 182
+  },
+  {
+   "n": 1078,
+   "title": "Coat of Many Colors",
+   "date": "2025-11-19",
+   "dur": 172
+  },
+  {
+   "n": 1077,
+   "title": "Star of Bethlehem",
+   "date": "2025-11-19",
+   "dur": 191
+  },
+  {
+   "n": 1076,
+   "title": "Star of Bethlehem",
+   "date": "2025-11-19",
+   "dur": 220
+  },
+  {
+   "n": 1046,
+   "title": "Two Little Birds (Cover)",
+   "date": "2025-11-09",
+   "dur": 253
+  },
+  {
+   "n": 1044,
+   "title": "One Life Event…",
+   "date": "2025-09-30",
+   "dur": 132
+  },
+  {
+   "n": 1043,
+   "title": "Open the Floodgates",
+   "date": "2025-09-26",
+   "dur": 175
+  },
+  {
+   "n": 994,
+   "title": "This Christmas, Remember",
+   "date": "",
+   "dur": 233
+  },
+  {
+   "n": 993,
+   "title": "What Have I Remembered",
+   "date": "",
+   "dur": 298
+  },
+  {
+   "n": 967,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 228
+  },
+  {
+   "n": 966,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 227
+  },
+  {
+   "n": 965,
+   "title": "The Rebel Jesus",
+   "date": "",
+   "dur": 225
+  },
+  {
+   "n": 951,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 273
+  },
+  {
+   "n": 950,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 238
+  },
+  {
+   "n": 949,
+   "title": "This Christmas Child",
+   "date": "",
+   "dur": 245
+  }
+ ]
+}

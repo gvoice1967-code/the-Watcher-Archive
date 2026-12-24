@@ -1,10 +1,14 @@
 {
- "name": "One Version \u2014 Set 2",
+ "name": "One Version — Set 2",
  "id": "one-version-2",
  "default": true,
- "sort": "catalog-order",
- "updated": "2026-12-24T07:52:07.793024+00:00",
- "count": 206,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 199,
+ "rule": "one_version:2",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
   {
    "n": 2026,
@@ -86,7 +90,7 @@
   },
   {
    "n": 1981,
-   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "title": "Nôdzeja sã ùrodzëła",
    "date": "2026-12-21",
    "dur": 262
   },
@@ -163,12 +167,6 @@
    "dur": 203
   },
   {
-   "n": 1911,
-   "title": "Rise Up and Rejoice",
-   "date": "2026-12-20",
-   "dur": 222
-  },
-  {
    "n": 1905,
    "title": "Intelligence Is Sexy",
    "date": "2026-12-20",
@@ -185,12 +183,6 @@
    "title": "The Christmas Rose",
    "date": "2026-12-20",
    "dur": 271
-  },
-  {
-   "n": 1890,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 148
   },
   {
    "n": 1884,
@@ -421,46 +413,16 @@
    "dur": 260
   },
   {
-   "n": 1773,
-   "title": "Little Blackbird Carol",
-   "date": "2026-12-20",
-   "dur": 218
-  },
-  {
    "n": 1767,
    "title": "Carol of the Bells (Fused and Funked) (Remastered) v6.1",
    "date": "2026-12-20",
    "dur": 242
   },
   {
-   "n": 1765,
-   "title": "Blackbird v6.1",
-   "date": "2026-12-20",
-   "dur": 158
-  },
-  {
    "n": 1757,
    "title": "Snow Miser",
    "date": "2026-12-19",
    "dur": 237
-  },
-  {
-   "n": 1755,
-   "title": "Snow Miser vs",
-   "date": "2026-12-19",
-   "dur": 245
-  },
-  {
-   "n": 1753,
-   "title": "Too Much",
-   "date": "2026-12-19",
-   "dur": 221
-  },
-  {
-   "n": 1751,
-   "title": "I'm Too Much",
-   "date": "2026-12-19",
-   "dur": 232
   },
   {
    "n": 1743,
@@ -662,7 +624,7 @@
   },
   {
    "n": 1568,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 296
   },
@@ -739,10 +701,10 @@
    "dur": 167
   },
   {
-   "n": 1304,
+   "n": 1305,
    "title": "Christmastime in the Glass",
    "date": "2026-12-07",
-   "dur": 226
+   "dur": 192
   },
   {
    "n": 1302,
@@ -830,7 +792,7 @@
   },
   {
    "n": 1156,
-   "title": "HO HO HO\u2014WRONG! (Cover)",
+   "title": "HO HO HO—WRONG! (Cover)",
    "date": "2026-11-26",
    "dur": 249
   },
@@ -1046,7 +1008,7 @@
   },
   {
    "n": 220,
-   "title": "No label\u2026 no system\u2026",
+   "title": "No label… no system…",
    "date": "2026-03-23",
    "dur": null
   },
@@ -1058,7 +1020,7 @@
   },
   {
    "n": 231,
-   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "title": "Yo, sanidad y resurrección connected tig",
    "date": "2026-02-08",
    "dur": null
   },
@@ -1093,16 +1055,16 @@
    "dur": 300
   },
   {
+   "n": 1148,
+   "title": "odetomeep (Cover)",
+   "date": "2025-11-27",
+   "dur": 176
+  },
+  {
    "n": 1076,
    "title": "Star of Bethlehem",
    "date": "2025-11-19",
    "dur": 220
-  },
-  {
-   "n": 1145,
-   "title": "odetomeep (Cover)",
-   "date": "2024-12-17",
-   "dur": 99
   },
   {
    "n": 1146,
@@ -1220,7 +1182,7 @@
   },
   {
    "n": 911,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн хаанчлал",
    "date": "",
    "dur": 317
   },

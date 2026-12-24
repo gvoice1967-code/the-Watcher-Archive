@@ -1,0 +1,32 @@
+{
+ "name": "One Version — Set 17",
+ "id": "one-version-17",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 3,
+ "rule": "one_version:17",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1886,
+   "title": "Little Blackbird",
+   "date": "2026-12-20",
+   "dur": 233
+  },
+  {
+   "n": 1728,
+   "title": "Wexford Carol v6.1",
+   "date": "2026-12-19",
+   "dur": 155
+  },
+  {
+   "n": 1511,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 267
+  }
+ ]
+}

@@ -2,19 +2,23 @@
  "name": "World",
  "id": "world",
  "default": true,
- "sort": "catalog-order",
- "updated": "2026-12-24T07:52:07.793024+00:00",
+ "category": "genre",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
  "count": 27,
+ "rule": "world_keep",
+ "description": "Foreign-language lyrics incl. mixed/bilingual; foreign-styled English excluded.",
  "songs": [
   {
    "n": 1982,
-   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "title": "Nôdzeja sã ùrodzëła",
    "date": "2026-12-21",
    "dur": 256
   },
   {
    "n": 1981,
-   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "title": "Nôdzeja sã ùrodzëła",
    "date": "2026-12-21",
    "dur": 262
   },
@@ -68,13 +72,13 @@
   },
   {
    "n": 1569,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 293
   },
   {
    "n": 1568,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 296
   },
@@ -116,19 +120,19 @@
   },
   {
    "n": 232,
-   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "title": "Yo, sanidad y resurrección connected tig",
    "date": "2026-02-08",
    "dur": null
   },
   {
    "n": 231,
-   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "title": "Yo, sanidad y resurrección connected tig",
    "date": "2026-02-08",
    "dur": null
   },
   {
    "n": 230,
-   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "title": "Yo, sanidad y resurrección connected tig",
    "date": "2026-02-08",
    "dur": null
   },
@@ -146,25 +150,25 @@
   },
   {
    "n": 912,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн хаанчлал",
    "date": "",
    "dur": 305
   },
   {
    "n": 911,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн хаанчлал",
    "date": "",
    "dur": 317
   },
   {
    "n": 910,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн Хаанчлал",
    "date": "",
    "dur": 302
   },
   {
    "n": 909,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн Хаанчлал",
    "date": "",
    "dur": 260
   }

@@ -1,0 +1,26 @@
+{
+ "name": "One Version — Set 28",
+ "id": "one-version-28",
+ "default": true,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 2,
+ "rule": "one_version:28",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
+ "songs": [
+  {
+   "n": 1772,
+   "title": "Little Blackbird Carol",
+   "date": "2026-12-20",
+   "dur": 222
+  },
+  {
+   "n": 1490,
+   "title": "Up on the Housetop",
+   "date": "2026-12-16",
+   "dur": 274
+  }
+ ]
+}

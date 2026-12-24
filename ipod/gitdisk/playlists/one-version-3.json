@@ -1,10 +1,14 @@
 {
- "name": "One Version \u2014 Set 3",
+ "name": "One Version — Set 3",
  "id": "one-version-3",
  "default": true,
- "sort": "catalog-order",
- "updated": "2026-12-24T07:52:07.793024+00:00",
- "count": 97,
+ "category": "versions",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
+ "count": 94,
+ "rule": "one_version:3",
+ "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
   {
    "n": 2011,
@@ -91,28 +95,16 @@
    "dur": 210
   },
   {
-   "n": 1910,
+   "n": 1912,
    "title": "Rise Up and Rejoice",
    "date": "2026-12-20",
-   "dur": 222
-  },
-  {
-   "n": 1908,
-   "title": "Rise and Rejoice",
-   "date": "2026-12-20",
-   "dur": 227
+   "dur": 215
   },
   {
    "n": 1902,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 257
-  },
-  {
-   "n": 1889,
-   "title": "Little Blackbird",
-   "date": "2026-12-20",
-   "dur": 150
   },
   {
    "n": 1883,
@@ -145,22 +137,10 @@
    "dur": 135
   },
   {
-   "n": 1772,
-   "title": "Little Blackbird Carol",
-   "date": "2026-12-20",
-   "dur": 222
-  },
-  {
-   "n": 1764,
-   "title": "Blackbird v6.1",
-   "date": "2026-12-20",
-   "dur": 160
-  },
-  {
-   "n": 1750,
-   "title": "I'm Too Much",
+   "n": 1756,
+   "title": "Snow Miser vs",
    "date": "2026-12-19",
-   "dur": 158
+   "dur": 231
   },
   {
    "n": 1742,
@@ -230,7 +210,7 @@
   },
   {
    "n": 1567,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 244
   },
@@ -305,6 +285,12 @@
    "title": "You Ain't Seen Nothing Yet",
    "date": "2026-12-07",
    "dur": 163
+  },
+  {
+   "n": 1304,
+   "title": "Christmastime in the Glass",
+   "date": "2026-12-07",
+   "dur": 226
   },
   {
    "n": 1301,
@@ -458,7 +444,7 @@
   },
   {
    "n": 230,
-   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "title": "Yo, sanidad y resurrección connected tig",
    "date": "2026-02-08",
    "dur": null
   },
@@ -481,10 +467,10 @@
    "dur": 182
   },
   {
-   "n": 1144,
+   "n": 1145,
    "title": "odetomeep (Cover)",
    "date": "2024-12-17",
-   "dur": 105
+   "dur": 99
   },
   {
    "n": 1022,
@@ -566,7 +552,7 @@
   },
   {
    "n": 910,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн Хаанчлал",
    "date": "",
    "dur": 302
   },

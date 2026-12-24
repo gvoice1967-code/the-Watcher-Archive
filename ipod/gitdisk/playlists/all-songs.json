@@ -2,9 +2,13 @@
  "name": "All Songs",
  "id": "all-songs",
  "default": true,
- "sort": "catalog-order",
- "updated": "2026-12-24T07:52:07.793024+00:00",
+ "category": "library",
+ "sort": "sortable",
+ "searchable": true,
+ "updated": "2026-12-24T23:35:35.699127+00:00",
  "count": 1005,
+ "rule": "all",
+ "description": "Sortable complete catalog: newest, oldest, title A-Z/Z-A, duration.",
  "songs": [
   {
    "n": 2027,
@@ -50,7 +54,7 @@
   },
   {
    "n": 2020,
-   "title": "\u65e0\u6807\u9898\u66f2",
+   "title": "无标题曲",
    "date": "2026-12-22",
    "dur": 199
   },
@@ -290,13 +294,13 @@
   },
   {
    "n": 1982,
-   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "title": "Nôdzeja sã ùrodzëła",
    "date": "2026-12-21",
    "dur": 256
   },
   {
    "n": 1981,
-   "title": "N\u00f4dzeja s\u00e3 \u00f9rodz\u00eb\u0142a",
+   "title": "Nôdzeja sã ùrodzëła",
    "date": "2026-12-21",
    "dur": 262
   },
@@ -698,13 +702,13 @@
   },
   {
    "n": 1902,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 257
   },
   {
    "n": 1901,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 250
   },
@@ -842,25 +846,25 @@
   },
   {
    "n": 1878,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 233
   },
   {
    "n": 1877,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 247
   },
   {
    "n": 1876,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 255
   },
   {
    "n": 1875,
-   "title": "Intelligence Is Sexy \ud83e\udd70",
+   "title": "Intelligence Is Sexy 🥰",
    "date": "2026-12-20",
    "dur": 252
   },
@@ -2240,7 +2244,7 @@
   },
   {
    "n": 1645,
-   "title": "(Scatter\u2026 scatter\u2026) x Home in the\u2026 x rHowse (Mashup)",
+   "title": "(Scatter… scatter…) x Home in the… x rHowse (Mashup)",
    "date": "2026-12-19",
    "dur": 156
   },
@@ -2690,49 +2694,49 @@
   },
   {
    "n": 1569,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 293
   },
   {
    "n": 1568,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 296
   },
   {
    "n": 1567,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 244
   },
   {
    "n": 1566,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 286
   },
   {
    "n": 1565,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 237
   },
   {
    "n": 1564,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 252
   },
   {
    "n": 1563,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 275
   },
   {
    "n": 1562,
-   "title": "Ges\u00f9 Bambino",
+   "title": "Gesù Bambino",
    "date": "2026-12-17",
    "dur": 292
   },
@@ -3662,13 +3666,13 @@
   },
   {
    "n": 1157,
-   "title": "HO HO HO\u2014WRONG! (Cover)",
+   "title": "HO HO HO—WRONG! (Cover)",
    "date": "2026-11-26",
    "dur": 252
   },
   {
    "n": 1156,
-   "title": "HO HO HO\u2014WRONG! (Cover)",
+   "title": "HO HO HO—WRONG! (Cover)",
    "date": "2026-11-26",
    "dur": 249
   },
@@ -4202,7 +4206,7 @@
   },
   {
    "n": 82,
-   "title": "When September Ends \u2026",
+   "title": "When September Ends …",
    "date": "2026-10-02",
    "dur": null
   },
@@ -4940,13 +4944,13 @@
   },
   {
    "n": 221,
-   "title": "No label\u2026 no system\u2026",
+   "title": "No label… no system…",
    "date": "2026-03-23",
    "dur": null
   },
   {
    "n": 220,
-   "title": "No label\u2026 no system\u2026",
+   "title": "No label… no system…",
    "date": "2026-03-23",
    "dur": null
   },
@@ -5012,19 +5016,19 @@
   },
   {
    "n": 232,
-   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "title": "Yo, sanidad y resurrección connected tig",
    "date": "2026-02-08",
    "dur": null
   },
   {
    "n": 231,
-   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "title": "Yo, sanidad y resurrección connected tig",
    "date": "2026-02-08",
    "dur": null
   },
   {
    "n": 230,
-   "title": "Yo, sanidad y resurrecci\u00f3n connected tig",
+   "title": "Yo, sanidad y resurrección connected tig",
    "date": "2026-02-08",
    "dur": null
   },
@@ -5264,7 +5268,7 @@
   },
   {
    "n": 1044,
-   "title": "One Life Event\u2026",
+   "title": "One Life Event…",
    "date": "2025-09-30",
    "dur": 132
   },
@@ -5942,25 +5946,25 @@
   },
   {
    "n": 912,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн хаанчлал",
    "date": "",
    "dur": 305
   },
   {
    "n": 911,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0445\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн хаанчлал",
    "date": "",
    "dur": 317
   },
   {
    "n": 910,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн Хаанчлал",
    "date": "",
    "dur": 302
   },
   {
    "n": 909,
-   "title": "\u0425\u0430\u0440\u0430\u043d\u0445\u0443\u0439\u043d \u0425\u0430\u0430\u043d\u0447\u043b\u0430\u043b",
+   "title": "Харанхуйн Хаанчлал",
    "date": "",
    "dur": 260
   },
