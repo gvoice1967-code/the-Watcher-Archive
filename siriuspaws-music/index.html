@@ -149,7 +149,7 @@ body.tv button:focus{outline:4px solid var(--accent);background:var(--panel2)}
 </div>
 <nav id="tabs" aria-label="Tabs"></nav>
 <section id="np" aria-label="Now Playing"><div class="wrap">
- <button id="npClose">⌄ &nbsp;Now Playing</button>
+ <div style="display:flex;justify-content:space-between;align-items:center"><button id="npClose">⌄ &nbsp;Now Playing</button><button class="ctl" id="btnPower" aria-label="Power off and exit" title="Power off / exit" style="color:var(--accent)">⏻</button></div>
  <img id="npArt" alt="Cover art">
  <div id="npTitle"></div><div id="npSub"></div>
  <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek">
@@ -188,6 +188,12 @@ body.tv button:focus{outline:4px solid var(--accent);background:var(--panel2)}
  <div class="panel"><h3>About</h3><p id="aboutText">SiriusPAWS Music · FLOGGING MARS · Demo — all songs unlocked. One master catalog and base playlists, shared with PawPod1000.</p></div>
 </div></section>
 <div id="toast" role="status"></div>
+<div id="exitScreen" hidden style="position:fixed;inset:0;z-index:90;background:#000;color:var(--text);display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:28px">
+ <div style="font-size:54px;color:var(--accent)">⏻</div>
+ <h1 style="font-size:30px">SiriusPAWS Music is off</h1>
+ <p style="color:var(--muted);max-width:420px;line-height:1.55">Audio, EQ, timers, and prefetch are stopped and released. iOS does not let a web app quit itself, so swipe up to close it, or close this tab. That is the honest Apple limit.</p>
+ <button class="bigbtn" id="btnRestart">Restart SiriusPAWS Music</button>
+</div>
 <audio id="au" preload="metadata"></audio>
 <script>
 'use strict';
@@ -695,6 +701,21 @@ document.addEventListener('visibilitychange',()=>{
  if(document.hidden)return; // hidden: keep playing, media session owns lock controls
  if(activeDeck&&!activeDeck.el.paused&&AC&&AC.state==='suspended')AC.resume();
  lastSyncKey='';syncPlayer()});
+async function powerOff(){
+ pauseAll();playSeq++;preloaded=null;blobCache={};
+ decks.forEach(d=>{try{d.el.removeAttribute('src');d.el.load()}catch(e){}d.song=null;d.url=null});
+ if('mediaSession'in navigator){try{navigator.mediaSession.metadata=null;
+  ['play','pause','nexttrack','previoustrack'].forEach(a=>navigator.mediaSession.setActionHandler(a,null));
+  navigator.mediaSession.playbackState='none'}catch(e){}}
+ if(AC&&AC.state!=='closed'){try{await AC.close()}catch(e){}AC=null;master=comp=analyser=null;
+  decks.forEach(d=>{d.graphed=false;d.filters=[];d.gain=null})}
+ document.title='SiriusPAWS Music — Off';
+ const ex=$('#exitScreen');ex.hidden=false;ex.style.display='flex';
+ try{window.close()}catch(e){}
+ setTimeout(()=>{if(!document.hidden)toast('Off. Swipe up or close the tab to quit on iOS.')},350);
+}
+$('#btnPower').onclick=powerOff;
+$('#btnRestart').onclick=()=>location.reload();
 buildSoundUI();
 window.__sp={get decks(){return decks},get AC(){return AC},get analyser(){return analyser},
  get queue(){return queue},get qi(){return qi},eqState:()=>({preset:eqPreset,gains:currentGains(),soundCheck,xfade,
