@@ -193,7 +193,7 @@ button,input{touch-action:manipulation}
    </div>
    <div class="howto">
     <h2>Driving the handset</h2>
-    <p>Turn the click wheel by dragging around its rim, or tap <kbd>MENU</kbd>, <kbd>⏮</kbd>, <kbd>⏭</kbd> and <kbd>▶❚❚</kbd>. The center button selects. On a keyboard: <kbd>↑</kbd> <kbd>↓</kbd> move, <kbd>Enter</kbd> selects, <kbd>Backspace</kbd> goes back, <kbd>Space</kbd> plays or pauses. Every list item on the screen is also tappable. Tap a video (or <kbd>SELECT</kbd> it) and you first see its title, speaker and description, with Play pinned at the foot of the display — no video loads until you press Play, <kbd>SELECT</kbd> or <kbd>▶❚❚</kbd>. Pressing the wheel's <kbd>▶❚❚</kbd> on a video row plays that video straight away. Either way the video plays on the handset display itself, and then the display holds the video alone, with nothing else in it: the wheel's <kbd>▶❚❚</kbd> and center button pause and resume, <kbd>⏮</kbd> and <kbd>⏭</kbd> step through the 11 videos, and <kbd>MENU</kbd> returns to that video's info, then to the list. The <kbd>⏻</kbd> button powers the handset off and stops everything; your place is kept in the page address, so a reload returns to the info screen — never autoplaying.</p>
+    <p>Turn the click wheel by dragging around its rim, or tap <kbd>MENU</kbd>, <kbd>⏮</kbd>, <kbd>⏭</kbd> and <kbd>▶❚❚</kbd>. The center button selects. On a keyboard: <kbd>↑</kbd> <kbd>↓</kbd> move, <kbd>Enter</kbd> selects, <kbd>Backspace</kbd> goes back, <kbd>Space</kbd> plays or pauses. Every list item on the screen is also tappable. Tap a video (or <kbd>SELECT</kbd> it) and it autoplays straight away on the handset display itself — no video loads before that tap, and then the display holds the video alone, with nothing else in it. If the browser holds the sound back, the video starts muted and the line under the handset tells you to tap the speaker in the video for sound; if the browser holds playback itself, YouTube's own play button fills the display and one tap plays it there. The wheel's <kbd>▶❚❚</kbd> and center button pause and resume, <kbd>⏮</kbd> and <kbd>⏭</kbd> step through the 11 videos, and <kbd>MENU</kbd> returns to that video's retained title, speaker and description, then to the list. The <kbd>⏻</kbd> button powers the handset off and stops everything; your place is kept in the page address, so a reload returns to the info screen — never autoplaying.</p>
    </div>
    <section class="contents" aria-label="Complete contents">
     <h2>Everything inside, named</h2>
@@ -293,7 +293,7 @@ button,input{touch-action:manipulation}
      </div>
     </div>
    </div>
-   <p class="caption">Angel & Paul Crites — a legacy player. Video information first; Play shows the video alone on the handset display.</p>
+   <p class="caption" id="caption">Angel &amp; Paul Crites — a legacy player. Select a video and it autoplays alone on the handset display; MENU shows its information.</p>
   </div>
  </div>
 </div>
@@ -685,6 +685,9 @@ aboutSources: page("About & Sources","Accuracy",
 
 var stack=[{id:"home",sel:0}];
 var powered=true, playing=false, frameLoaded=false;
+var userPaused=false, ytState=-2, mutedFallback=false, unmuteTried=false;
+var autoplayTimer=null, playToken=0;
+var CAPTION_DEFAULT="Angel & Paul Crites — a legacy player. Select a video and it autoplays alone on the handset display; MENU shows its information.";
 /* The player has two states. "info": title, speaker and description are shown
    and the iframe stays blank -- no video loads. "video": the iframe is the
    sole content of the display, with nothing else in it. */
@@ -775,7 +778,8 @@ function activate(){
     if(it.go==="player"){
       if(typeof it.vid==="number") vidIdx=it.vid;
       stack.push({id:"player",sel:0});
-      renderInfo(); /* info first; no video loads until Play / SELECT */
+      playVideo(); /* selecting a video autoplays it in the LCD, in this tap;
+                      its info is retained behind MENU */
       return;
     }
     stack.push({id:it.go,sel:0}); render();
@@ -800,20 +804,29 @@ function stepMedia(d){
   else renderInfo(); /* on the info screen, step through the info only */
 }
 
-/* ---------- video: info first, then the iframe alone in the LCD ----------
+/* ---------- video: select autoplays, iframe alone in the LCD ----------
    Concept, exactly: the video information is retained, no video loads
-   until Play / SELECT, then the handset display itself switches to the
-   embedded iframe only -- no extras in the display, nothing outside the
-   handset -- and MENU returns to the info, then to the list.
+   until a video is selected (or Play / SELECT on its info screen), then
+   the handset display itself switches to the embedded iframe only and
+   the video autoplays there -- no extras in the display, nothing
+   outside the handset -- and MENU returns to the info, then to the list.
    Redesigned mechanism after repeated iPhone proof failures of both
    earlier switches (navigating a hidden about:blank frame, and creating
    a fresh frame inside the tap):
    1. One permanent iframe is declared in the markup, resident in the
-      LCD, with no src at all, so nothing loads before Play. On Play /
-      SELECT the LCD switches to it first and the embed src is assigned
-      synchronously inside that same tap, the user gesture Safari needs
-      for unmuted inline playback (playsinline=1, autoplay=1). If a
-      browser still holds autoplay, YouTube's own play button is what
+      LCD, with no src at all, so nothing loads before selection. On
+      select / Play / SELECT the LCD switches to it first and the embed
+      src is assigned synchronously inside that same tap, the user
+      gesture Safari needs for unmuted inline playback (playsinline=1,
+      autoplay=1, unmuted first). The YouTube API handshake then
+      re-issues unMute + setVolume + playVideo when the frame reports
+      ready, in case the browser held the first attempt. Only if the
+      player still has not reached the playing state a couple of
+      seconds later (and the user has not paused) does it fall back to
+      a muted start -- the one autoplay iOS always allows -- unmuting
+      as soon as playing is confirmed and naming the speaker tap in
+      the caption under the handset if sound is still held. If a
+      browser holds playback itself, YouTube's own play button is what
       fills the display, and one tap on it plays -- still in the LCD.
    2. The frame absolutely fills the LCD (position:absolute; inset:0).
       A percentage-height child of a flex item can collapse in iOS
@@ -844,12 +857,45 @@ function stepMedia(d){
    The info screen keeps title, speaker, description and the Watch on
    YouTube link as the retained layer, with Play pinned at the foot of
    the LCD so it is always in view. */
+function setCaption(t){
+  var c=document.getElementById("caption");
+  if(c)c.textContent=t||CAPTION_DEFAULT;
+}
+function ytCommand(func,args){
+  try{
+    frameEl.contentWindow.postMessage(JSON.stringify({
+      event:"command", func:func, args:args||[]
+    }), "https://www.youtube.com");
+  }catch(e){}
+}
+function clearAutoplayTimer(){
+  if(autoplayTimer){ clearTimeout(autoplayTimer); autoplayTimer=null; }
+}
+function scheduleMutedFallback(token){
+  clearAutoplayTimer();
+  autoplayTimer=setTimeout(function(){
+    autoplayTimer=null;
+    if(token!==playToken||playerMode!=="video"||userPaused)return;
+    if(ytState===1||mutedFallback)return; /* already playing, or already fell back */
+    /* Unmuted autoplay was held. Start muted (always allowed), then
+       unmute the moment playing is confirmed; the caption under the
+       handset says plainly how to get sound if it is still held. */
+    mutedFallback=true;
+    ytCommand("mute"); ytCommand("playVideo");
+    setCaption("Starting muted so it can autoplay — tap the speaker in the video for sound.");
+    announce(curVideo().title+", starting muted. Tap the speaker in the video for sound.");
+  },2200);
+}
 function unloadFrame(){
+  clearAutoplayTimer();
   var src=frameEl.getAttribute("src");
   if(src&&src!=="about:blank") frameEl.src="about:blank";
 }
 function renderInfo(){
   playerMode="info"; playing=false; frameLoaded=false;
+  userPaused=false; ytState=-2; mutedFallback=false; unmuteTried=false;
+  playToken++;
+  setCaption();
   unloadFrame();
   var v=curVideo();
   crumbEl.textContent="Video · "+(vidIdx+1)+" of "+VIDEOS.length;
@@ -878,15 +924,24 @@ function embedSrc(v){
 function playVideo(){
   var v=curVideo();
   playing=true; frameLoaded=true; playerMode="video";
+  userPaused=false; ytState=-2; mutedFallback=false; unmuteTried=false;
+  var token=++playToken;
+  setCaption();
   frameEl.title=v.title;
   showOnly("video"); /* LCD switches first; the frame is visible before it loads */
-  frameEl.src=embedSrc(v); /* assigned in the tap, so autoplay has its gesture */
+  frameEl.src=embedSrc(v); /* assigned synchronously in the tap, unmuted
+                              autoplay=1 + playsinline=1, so the gesture
+                              carries into the embed */
+  scheduleMutedFallback(token);
   setMediaSession(v);
-  announce(v.title+", playing on the handset display.");
+  announce(v.title+", autoplaying on the handset display.");
   saveState();
 }
 function stopVideo(){
   playing=false; frameLoaded=false; playerMode="info";
+  userPaused=false; ytState=-2; mutedFallback=false; unmuteTried=false;
+  playToken++;
+  setCaption();
   unloadFrame();
 }
 function togglePlay(){
@@ -896,9 +951,9 @@ function togglePlay(){
     if(s&&s.type==="menu"){
       var it=s.items[getSel()];
       if(it.go==="player"){
-        /* The wheel's Play on a video row plays it on the display at
-           once; SELECT / tap on the row shows its info first. Either
-           way MENU returns to that info, then to the list. */
+        /* The wheel's Play on a video row autoplays it on the display
+           at once, same as SELECT / tap on the row. Either way MENU
+           returns to that video's retained info, then to the list. */
         if(typeof it.vid==="number") vidIdx=it.vid;
         stack.push({id:"player",sel:0});
         playVideo();
@@ -908,13 +963,58 @@ function togglePlay(){
   }
   if(playerMode==="info"){ playVideo(); return; }
   playing=!playing;
-  try{
-    frameEl.contentWindow.postMessage(JSON.stringify({
-      event:"command", func: playing ? "playVideo" : "pauseVideo", args:[]
-    }), "https://www.youtube.com");
-  }catch(e){}
+  userPaused=!playing; /* a user pause cancels any autoplay fallback */
+  if(userPaused)clearAutoplayTimer();
+  if(playing){ ytCommand("unMute"); ytCommand("setVolume",[100]); }
+  ytCommand(playing ? "playVideo" : "pauseVideo");
   announce(curVideo().title+(playing?", playing":", paused"));
 }
+/* YouTube API handshake: when the frame loads, subscribe to its events;
+   on ready, re-issue unmuted play (the src already carries autoplay=1
+   from the tap). State reports drive the muted fallback and caption. */
+frameEl.addEventListener("load",function(){
+  if(playerMode!=="video")return;
+  try{
+    frameEl.contentWindow.postMessage(JSON.stringify({
+      event:"listening", id:"crites-player", channel:"widget"
+    }), "https://www.youtube.com");
+  }catch(e){}
+});
+window.addEventListener("message",function(e){
+  if(e.origin!=="https://www.youtube.com")return;
+  if(playerMode!=="video")return;
+  var data;
+  try{ data=typeof e.data==="string"?JSON.parse(e.data):e.data; }catch(err){ return; }
+  if(!data||typeof data!=="object")return;
+  if(data.event==="onReady"){
+    if(!userPaused&&!mutedFallback){
+      ytCommand("unMute"); ytCommand("setVolume",[100]); ytCommand("playVideo");
+    }
+    return;
+  }
+  var state=null;
+  if(data.event==="onStateChange"&&typeof data.info==="number")state=data.info;
+  else if(data.event==="infoDelivery"&&data.info&&typeof data.info.playerState==="number")
+    state=data.info.playerState;
+  if(state===null)return;
+  ytState=state;
+  if(state===1){ /* playing */
+    playing=true;
+    clearAutoplayTimer();
+    if(mutedFallback&&!unmuteTried){
+      unmuteTried=true;
+      ytCommand("unMute"); ytCommand("setVolume",[100]);
+      setCaption("Playing — if it started muted, tap the speaker in the video for sound.");
+    } else if(!mutedFallback) setCaption();
+  } else if(state===2){ /* paused */
+    playing=false;
+    if(mutedFallback&&unmuteTried&&!userPaused)
+      setCaption("Paused when sound was restored — tap play in the video, then the speaker for sound.");
+  } else if(state===0){ /* ended */
+    playing=false; clearAutoplayTimer(); setCaption();
+    announce(curVideo().title+", ended. MENU returns to its information.");
+  }
+});
 function setMediaSession(v){
   if("mediaSession" in navigator){
     try{ navigator.mediaSession.metadata=new MediaMetadata({
