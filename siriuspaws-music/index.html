@@ -463,10 +463,9 @@ async function probeCors(s){
 }
 async function songUrl(s){
  if(s.chunks&&s.chunks.length){if(blobCache[s.n])return blobCache[s.n];
-  window.FM_BUNDLED=window.FM_BUNDLED||{};delete window.FM_BUNDLED[s.n];
-  for(const ch of s.chunks)await new Promise((res,rej)=>{const sc=document.createElement('script');
-   sc.src=BASE+'public/'+ch;sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)});
-  const data=window.FM_BUNDLED[s.n];if(!data)throw new Error('bundled audio missing');
+  const parts=await Promise.all(s.chunks.map(ch=>fetch(BASE+'public/'+ch).then(r=>r.text())
+   .then(t=>{const m=t.match(/\+"([^"]*)"\s*;?\s*$/);return m?m[1]:''})));
+  const data=parts.join('');if(!data)throw new Error('bundled audio missing');
   const bin=atob(data.split(',')[1]||'');const bytes=new Uint8Array(bin.length);
   for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
   return blobCache[s.n]=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}))}
@@ -504,7 +503,7 @@ function playList(list,i,useShuffle){
 let fading=false;
 async function playAt(i,opts={}){
  if(!queue.length)return;qi=(i+queue.length)%queue.length;const s=queue[qi];const seq=++playSeq;
- syncPlayer();$('#err').textContent='Loading…';
+ syncPlayer();$('#err').textContent='Loading…';$('#miniPlay').textContent='⏸';$('#npPlay').textContent='⏸';lastSyncKey='';
  const wantEq=eqOn()&&(corsKnown(s)||await probeCors(s));
  if(seq!==playSeq)return;
  const d=pickDeck(s,wantEq,!!opts.fade);const prev=activeDeck;
