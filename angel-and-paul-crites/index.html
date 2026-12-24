@@ -108,7 +108,7 @@ h1 .amp{color:var(--gold);font-style:italic}
    positioned to fill the LCD: a percentage-height child of a flex item
    can collapse in iOS Safari even when Chromium sizes it correctly. */
 #videoScreen{position:relative;flex:1;min-height:0;background:#000}
-#videoScreen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000}
+#videoScreen iframe,#videoScreen video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000}
 /* Info screen: words scroll, Play stays pinned in view at the foot of
    the LCD so it is never below the fold of the little display. */
 #videoInfo{display:flex;flex-direction:column;overflow:hidden;padding-bottom:12px}
@@ -193,7 +193,7 @@ button,input{touch-action:manipulation}
    </div>
    <div class="howto">
     <h2>Driving the handset</h2>
-    <p>Turn the click wheel by dragging around its rim, or tap <kbd>MENU</kbd>, <kbd>⏮</kbd>, <kbd>⏭</kbd> and <kbd>▶❚❚</kbd>. The center button selects. On a keyboard: <kbd>↑</kbd> <kbd>↓</kbd> move, <kbd>Enter</kbd> selects, <kbd>Backspace</kbd> goes back, <kbd>Space</kbd> plays or pauses. Every list item on the screen is also tappable. Tap a video (or <kbd>SELECT</kbd> it) and it autoplays straight away on the handset display itself — no video loads before that tap, and then the display holds the video alone, with nothing else in it. If the browser holds the sound back, the video starts muted and the line under the handset tells you to tap the speaker in the video for sound; if the browser holds playback itself, YouTube's own play button fills the display and one tap plays it there. The wheel's <kbd>▶❚❚</kbd> and center button pause and resume, <kbd>⏮</kbd> and <kbd>⏭</kbd> step through the 11 videos, and <kbd>MENU</kbd> returns to that video's retained title, speaker and description, then to the list. The <kbd>⏻</kbd> button powers the handset off and stops everything; your place is kept in the page address, so a reload returns to the info screen — never autoplaying.</p>
+    <p>Turn the click wheel by dragging around its rim, or tap <kbd>MENU</kbd>, <kbd>⏮</kbd>, <kbd>⏭</kbd> and <kbd>▶❚❚</kbd>. The center button selects. On a keyboard: <kbd>↑</kbd> <kbd>↓</kbd> move, <kbd>Enter</kbd> selects, <kbd>Backspace</kbd> goes back, <kbd>Space</kbd> plays or pauses. Every list item on the screen is also tappable. Tap a video (or <kbd>SELECT</kbd> it) and it autoplays straight away on the handset display itself — no video loads before that tap, and then the display holds the video alone, with nothing else in it. If the browser holds the sound back, the video starts muted and the line under the handset tells you to tap the speaker in the video for sound; if the browser holds playback itself, YouTube's own play button fills the display and one tap plays it there. The wheel's <kbd>▶❚❚</kbd> and center button pause and resume, <kbd>⏮</kbd> and <kbd>⏭</kbd> step through the 14 videos, and <kbd>MENU</kbd> returns to that video's retained title, speaker and description, then to the list. The <kbd>⏻</kbd> button powers the handset off and stops everything; your place is kept in the page address, so a reload returns to the info screen — never autoplaying.</p>
    </div>
    <section class="contents" aria-label="Complete contents">
     <h2>Everything inside, named</h2>
@@ -204,7 +204,7 @@ button,input{touch-action:manipulation}
     <p>In Memoriam, October 10, 1958 – December 2, 2021, born in Cumberland, Maryland · Founder of NCU, 1987, from the School of Purpose (Purpose International 1998, consecrated bishop 2003) · the TCT tribute video, playing in the display · his eleven NCU store books, each named · his two audiobooks · all twelve <em>Mentoring Moments</em> episodes.</p>
     <h3>3 · Shared Legacy · NCU since 1987</h3>
     <p>The university and its founding principle · five fields (Leadership, Education, Theology, Ministry, Counseling) and four degree levels (Associate, Bachelor, Master, Doctorate) · four locations as NCU spells them (Fremont, Ohio; Ormand Beach, Florida; Springfield, Tennessee; Nasau, Bahamas) · six named student voices · the NCU store, where books are gifts for donations of $15 or more toward student scholarships · NCU's own pages: About, Schedule, Apply, Donate, Store.</p>
-    <h3>4 · Teachings &amp; Media — 11 videos play in the display</h3>
+    <h3>4 · Teachings &amp; Media — 14 videos play in the display</h3>
     <ol>
      <li>Celebrating the Life of Paul Crites - A Tribute — TCT Network memorial</li>
      <li>Understanding Your Purpose 2 — speaker not named in NCU's description</li>
@@ -280,6 +280,7 @@ button,input{touch-action:manipulation}
      <div id="videoScreen" aria-label="Video display" hidden>
       <!-- One permanent frame resident in the LCD, declared in markup with
            no src: nothing loads until Play / SELECT assigns the embed. -->
+      <video id="nativePlayer" playsinline preload="none" controls hidden></video>
       <iframe id="player" title="Video player" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
      </div>
     </div>
@@ -351,7 +352,19 @@ var VIDEOS = [
   blurb:"Part 2 of the 2025 NCU Orientation with Dr. Angel Crites — the president welcoming her students."},
  {id:"5EKsafbqTJE", title:"How to Write A Book", short:"How to Write A Book",
   kicker:"NCU Course · Speaker not named in description", meta:"▶ Play · NCU",
-  blurb:"A book can go where you can't go and stay where you can't stay. NCU\'s popular course on writing your own book; its description names no speaker."}
+  blurb:"A book can go where you can't go and stay where you can't stay. NCU\'s popular course on writing your own book; its description names no speaker."},
+ {fb:"https://facebook.com/reel/1839301553654716/", title:"Good Times for a Change", short:"Good Times for a Change",
+  kicker:"Ralph Koschnitzke · Posted to Dr. Angel's Facebook wall · Dec 7, 2026", meta:"▶ Play · Ralph",
+  blurb:"Ralph posted this song video to Dr. Angel's Facebook wall on December 7, 2026. It now plays here in the display.",
+  watch:"https://facebook.com/reel/1839301553654716/", watchLabel:"Open on Facebook ↗"},
+ {fb:"https://facebook.com/reel/2096875381032357/", title:"One Night in December (Take 2)", short:"One Night in December",
+  kicker:"Ralph Koschnitzke · Posted to Dr. Angel's Facebook wall · Dec 7, 2026", meta:"▶ Play · Ralph",
+  blurb:"Ralph posted One Night in December, Take 2, to Dr. Angel's Facebook wall on December 7, 2026. It now plays here in the display.",
+  watch:"https://facebook.com/reel/2096875381032357/", watchLabel:"Open on Facebook ↗"},
+ {fb:"https://facebook.com/100000878360903/posts/29725828247029728/", title:"Rock You Like A Hurricane", short:"Rock You Like A Hurricane",
+  kicker:"Ralph Koschnitzke · Posted to Dr. Angel's Facebook wall · Dec 22, 2026", meta:"▶ Play · Ralph",
+  blurb:"Ralph posted this video to Dr. Angel's Facebook wall on December 22, 2026 under \u201clet's go to church...\u201d It now plays here in the display.",
+  watch:"https://facebook.com/100000878360903/posts/29725828247029728/", watchLabel:"Open on Facebook ↗"}
 ];
 var TRIBUTE = VIDEOS[0];
 var vidIdx = 0;
@@ -362,7 +375,7 @@ home: menu("Legacy Player","Menu",[
   {label:"Dr. Angel Crites", meta:"Living honor", go:"angel"},
   {label:"Dr. Paul Crites", meta:"Memorial", go:"paul"},
   {label:"Shared Legacy · NCU", meta:"Since 1987", go:"ncu"},
-  {label:"Teachings & Media", meta:"11 play · 12 pod", go:"media"},
+  {label:"Teachings & Media", meta:"14 play · 12 pod", go:"media"},
   {label:"Books", meta:"12 titles named", go:"books"},
   {label:"Timeline", meta:"12 entries", go:"timeline"},
   {label:"Angels & Seasons", meta:"The motif", go:"angels"},
@@ -496,7 +509,7 @@ ncuVoices: page("Student Voices","Shared Legacy · Six",
   +'<p>Students describe a family-oriented, Spirit-led, purpose-driven school. One thanks the president by name — “Thank you Dr. Angel!” — and another calls the leadership under Dr. Angel Crites outstanding, guided with wisdom, humility, and divine purpose.</p>'
   +'<p>Those are the students\' published words, paraphrased in part; read them in full at NCU.</p>'
   +'<a class="extlink" href="https://www.ncu.education/about" target="_blank" rel="noopener">Read the testimonials ↗</a>'),
-media: menu("Teachings & Media","Playlist · 11 In-Display",[
+media: menu("Teachings & Media","Playlist · 14 In-Display",[
   {label:"TCT Tribute to Dr. Paul", meta:"▶ Play", go:"player", vid:0},
   {label:"Understanding Your Purpose 2", meta:"▶ NCU", go:"player", vid:1},
   {label:"Understanding Your Purpose 3", meta:"▶ Dr. Angel", go:"player", vid:2},
@@ -508,11 +521,14 @@ media: menu("Teachings & Media","Playlist · 11 In-Display",[
   {label:"Intro to Leadership 5 · Prayer", meta:"▶ NCU", go:"player", vid:8},
   {label:"2025 NCU Orientation Part 2", meta:"▶ Dr. Angel", go:"player", vid:9},
   {label:"How to Write A Book", meta:"▶ NCU", go:"player", vid:10},
+  {label:"Good Times for a Change", meta:"▶ Ralph · Her wall", go:"player", vid:11},
+  {label:"One Night in December (Take 2)", meta:"▶ Ralph · Her wall", go:"player", vid:12},
+  {label:"Rock You Like A Hurricane", meta:"▶ Ralph · Her wall", go:"player", vid:13},
   {label:"Dr. Angel on Facebook", meta:"4 reels ↗", go:"mediaFb"},
   {label:"Mentoring Moments", meta:"12 episodes ↗", go:"mediaPod"},
   {label:"Dr. Paul\'s Audiobooks", meta:"2 · Store ↗", go:"mediaAudio"},
   {label:"Dr. Angel, Recorded", meta:"NCU channel", go:"mediaAngel"},
-  {label:"The 11-Video Queue", meta:"At a glance", go:"mediaQueue"},
+  {label:"The 14-Video Queue", meta:"At a glance", go:"mediaQueue"},
   {label:"Held & Unverified", meta:"Honest list", go:"mediaHeld"},
   {label:"NCU on YouTube", meta:"Channel ↗", href:"https://www.youtube.com/channel/UC_yfh83eIGXNKlXc0Ktmnlg"}
 ]),
@@ -555,7 +571,7 @@ mediaPod: page("Mentoring Moments","Teachings & Media",
   +'<li><strong>The Miracle of a Made Up Mind</strong><span class="epmeta">21:00</span></li>'
   +'</ol>'
   +'<a class="extlink" href="https://castbox.fm/channel/id267618" target="_blank" rel="noopener">Listen to all 12 on Castbox ↗</a>'),
-mediaQueue: page("The 11-Video Queue","Teachings & Media · At a Glance",
+mediaQueue: page("The 14-Video Queue","Teachings & Media · At a Glance",
   '<p class="kicker">Every video, in queue order</p><ol>'
   +'<li><strong>Celebrating the Life of Paul Crites - A Tribute</strong><span class="epmeta">TCT Network memorial</span></li>'
   +'<li><strong>Understanding Your Purpose 2</strong><span class="epmeta">Speaker not named in description</span></li>'
@@ -665,13 +681,13 @@ dedicationHeld: page("Dedication","From Ralph",
 about: menu("About & Sources","Accuracy",[
   {label:"Sources & Differences", meta:"Named", go:"aboutSources"},
   {label:"Held & Broken Tally", meta:"0 broken", go:"mediaHeld"},
-  {label:"The 11-Video Queue", meta:"Verified", go:"mediaQueue"},
+  {label:"The 14-Video Queue", meta:"Verified", go:"mediaQueue"},
   {label:"All 12 Store Titles", meta:"Verified", go:"booksAll"}
 ]),
 aboutSources: page("About & Sources","Accuracy",
   '<p class="kicker">Verified, with differences named</p><ul>'
   +'<li>NCU official site (ncu.education): About, Home, Schedule, Apply, Donate — founding 1987, five fields, four degree levels, six testimonials, Dr. Angel\'s profile and credentials.</li>'
-  +'<li>11 videos play in the display: the TCT tribute plus 10 NCU teachings. NCU\'s channel feed was re-verified Dec 24, 2026 — all 15 latest videos embeddable; 5 are held out of this queue (see Held &amp; Unverified). Facebook reels, the memorial post, Castbox, and the audiobook store are link-out only; the Facebook embed is held unverified.</li>'
+  +'<li>14 videos play in the display: the TCT tribute plus 10 NCU teachings. NCU\'s channel feed was re-verified Dec 24, 2026 — all 15 latest videos embeddable; 5 are held out of this queue (see Held &amp; Unverified). Facebook reels, the memorial post, Castbox, and the audiobook store are link-out only; the Facebook embed is held unverified.</li>'
   +'<li>Style: 140 Facebook posts reviewed for color and motif only; no interaction made.</li></ul>'
   +'<p class="kicker">Where sources differ</p><ul>'
   +'<li>Founding year: NCU says <strong>1987</strong>; some mirrors say 1988, and a seal reading suggests 1967. This player follows NCU.</li>'
@@ -705,7 +721,8 @@ var screenEl=document.getElementById("screen"), crumbEl=document.getElementById(
     lcdEl=document.getElementById("lcd"), infoEl=document.getElementById("videoInfo"),
     vScrollEl=document.getElementById("vScroll"),
     videoEl=document.getElementById("videoScreen"),
-    frameEl=document.getElementById("player");
+    frameEl=document.getElementById("player"),
+    nativeEl=document.getElementById("nativePlayer");
 
 function cur(){ return stack[stack.length-1].id; }
 function getSel(){ return stack[stack.length-1].sel; }
@@ -941,6 +958,7 @@ function scheduleMutedFallback(token){
   },2200);
 }
 function unloadFrame(){
+  if(nativeEl){ try{nativeEl.pause(); nativeEl.removeAttribute("src"); nativeEl.load(); nativeEl.hidden=true;}catch(e){} }
   clearAutoplayTimer(); clearReadyTimers(); stopListening(); intendPlay=false;
   var src=frameEl.getAttribute("src");
   if(src&&src!=="about:blank") frameEl.src="about:blank";
@@ -958,7 +976,7 @@ function renderInfo(){
   document.getElementById("vKicker").textContent=v.kicker;
   document.getElementById("vTitle").textContent=v.title;
   document.getElementById("vBlurb").textContent=v.blurb;
-  document.getElementById("vWatch").href="https://www.youtube.com/watch?v="+v.id;
+  var vw=document.getElementById("vWatch"); vw.href=v.watch||("https://www.youtube.com/watch?v="+v.id); vw.textContent=v.watchLabel||"Watch on YouTube \u2197";
   frameEl.title=v.title;
   showOnly("info"); vScrollEl.scrollTop=0;
   setMediaSession(v);
@@ -985,6 +1003,12 @@ function playVideo(){
   setCaption();
   frameEl.title=v.title;
   showOnly("video"); /* LCD switches first; the frame is visible before it loads */
+  if(v.fb){
+    nativeEl.hidden=true; frameEl.hidden=false;
+    frameEl.src="https://www.facebook.com/plugins/video.php?href="+encodeURIComponent(v.fb)+"&show_text=false&autoplay=true&width=500";
+    setMediaSession(v); announce(v.title+", playing on the handset display from Facebook."); saveState(); return;
+  }
+  nativeEl.hidden=true; frameEl.hidden=false;
   frameEl.src=embedSrc(v); /* assigned synchronously in the tap, unmuted
                               autoplay=1 + playsinline=1, so the gesture
                               carries into the embed */
@@ -1024,6 +1048,7 @@ function togglePlay(){
   userPaused=!playing; /* a user pause cancels any autoplay fallback */
   intendPlay=playing;
   if(userPaused){ clearAutoplayTimer(); clearReadyTimers(); }
+  if(curVideo().fb){ announce(curVideo().title+" \u2014 use the video controls in the display."); return; } if(false){ if(playing){nativeEl.muted=false; nativeEl.play();} else nativeEl.pause(); announce(curVideo().title+(playing?", playing":", paused")); return; }
   if(playing){ pauseRetries=0; ytCommand("unMute"); ytCommand("setVolume",[100]); }
   ytCommand(playing ? "playVideo" : "pauseVideo");
   announce(curVideo().title+(playing?", playing":", paused"));
