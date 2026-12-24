@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
 <title>Ann Bell OS — Happy Birthday</title>
-<!-- Ann Bell OS save-state clean-resume v2 -->
+<!-- Ann Bell OS save-state clean-resume v2; universal social display update 2026-12-24 (Ralph): info retained, LCD-only playback, ready-event autoplay -->
 <meta name="description" content="A birthday iPod for Ann Bell, Queen of the Tulsa Sound: her videos, interviews, story, and songs from Ralph's Ann project, all inside the display.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -112,7 +112,14 @@ figure{margin:0}
 .list-head p{margin:2px 0 0;font-size:11.5px;color:#7a5a61;line-height:1.4}
 
 /* video inside the LCD */
-.video-frame{flex:none;width:100%;aspect-ratio:16/9;background:#000}
+.video-frame{flex:1;min-height:0;width:100%;background:#000}
+.lcd{transition:box-shadow .35s}
+.lcd.loading{box-shadow:inset 0 0 0 1px rgba(255,255,255,.5),0 0 18px rgba(224,170,78,.75)}
+.lcd.playing{box-shadow:inset 0 0 0 1px rgba(255,255,255,.5),0 0 18px rgba(46,204,160,.65)}
+.lcd.paused{box-shadow:inset 0 0 0 1px rgba(255,255,255,.5),0 0 10px rgba(150,130,140,.45)}
+@media (prefers-reduced-motion:reduce){.lcd{transition:none}}
+.info-play{display:inline-block;margin-top:12px;padding:11px 22px;border:0;border-radius:999px;background:linear-gradient(#d81f42,#a30d29);color:#fff;font-weight:800;font-size:14px}
+.sound-note{margin-top:6px;font-size:11px;color:#c9a9b2;text-align:center;min-height:14px}
 .video-frame iframe{width:100%;height:100%;border:0;display:block}
 .now{flex:1;min-height:0;overflow-y:auto;padding:11px 13px}
 .now .label{font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#a9761c}
@@ -221,20 +228,25 @@ figure{margin:0}
       <div class="rows" id="listRows" role="listbox"></div>
     </section>
 
-    <!-- VIDEO -->
+    <!-- VIDEO INFO: retained before/after playback; no provider loads here -->
+    <section class="screen" id="screen-info" aria-label="Video information">
+      <div class="now">
+        <div class="label" id="nowLabel">Now playing</div>
+        <div class="title" id="nowTitle"></div>
+        <div class="sub" id="nowSub"></div>
+        <button class="info-play" id="btnInfoPlay" type="button">▶ Play in display</button><br>
+        <a id="nowLink" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+        <p class="hint">SELECT or ▶❚❚ plays it right here, filling the display. ◀◀ ▶▶ step through the playlist · MENU goes back to the list. While playing: center or ▶❚❚ pauses, MENU returns here, drag the wheel or use , . to seek 10 seconds, M mutes, S shuffle, L loop.</p>
+      </div>
+    </section>
+
+    <!-- VIDEO: provider display alone in the LCD, no extras -->
     <section class="screen" id="screen-video" aria-label="Video player">
       <div class="video-frame">
         <iframe id="player" title="Ann Bell video player" src="about:blank"
           referrerpolicy="strict-origin-when-cross-origin"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
         <video id="playerMp4" title="Ann Bell video player" controls playsinline preload="none" style="display:none;width:100%;height:100%;background:#000"></video>
-      </div>
-      <div class="now">
-        <div class="label" id="nowLabel">Now playing</div>
-        <div class="title" id="nowTitle"></div>
-        <div class="sub" id="nowSub"></div>
-        <a id="nowLink" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-        <p class="hint">◀◀ ▶▶ skip through the playlist · center or ▶❚❚ pauses · MENU goes back to the list.</p>
       </div>
     </section>
 
@@ -253,6 +265,7 @@ figure{margin:0}
       <button class="center" id="btnCenter" type="button" aria-label="Select">SELECT</button>
     </div>
     <div class="engraving"><b>Ann Bell OS</b> · Happy Birthday</div>
+    <div class="sound-note" id="soundNote" role="status" aria-live="polite"></div>
   </div>
 </main>
 
@@ -372,13 +385,17 @@ var playing = false;
 var ytTime = 0;               // last known YouTube position (seconds)
 var ytState = -1;             // last known YouTube playerState (1 = playing)
 var playerStale = false;      // audio route may be dead; refresh player on resume
+var playIntention = false;    // selection = play intention until pause/MENU/end
+var userPaused = false, mutedFallback = false, unmuteTried = false, soundHeld = false;
+var playToken = 0, handshakeTimer = null, retryTimers = [], volume = 100, muted = false;
+var shuffle = false, loopOne = false;
 var wasPlayingBeforeHide = false;
 var textKind = null;          // story | about | interview | project
 var textIdx = 0;
 var STATE_KEY = "ann-bell-os-state-v1";
 
 var $ = function (id) { return document.getElementById(id); };
-var screens = { home:$("screen-home"), list:$("screen-list"), video:$("screen-video"), text:$("screen-text") };
+var screens = { home:$("screen-home"), list:$("screen-list"), info:$("screen-info"), video:$("screen-video"), text:$("screen-text") };
 
 function show(name, status, count) {
   view = name;
@@ -434,11 +451,9 @@ function restoreState() {
     });
     return true;
   };
-  if (s.view === "video" && validIdx(s.videoIdx)) {
-    /* Reopen paused at the saved position; first Play refreshes the
-       player clean, so a robbed audio route cannot leave it silent. */
-    playVideo(s.videoIdx, queue, { start: s.time || 0, autoplay: false });
-    playerStale = true;
+  if ((s.view === "video" || s.view === "info") && validIdx(s.videoIdx)) {
+    /* Reopen on retained info, never autoplaying; Play starts clean. */
+    showVideoInfo(s.videoIdx, queue);
     return done();
   }
   if (s.view === "text" && textKind) {
@@ -545,6 +560,91 @@ function openProjectText(i) {
   tb.querySelector(".body").textContent = p.body;
 }
 
+/* ---------- universal social display adapters ----------
+   Universal contract, every provider: information retained, nothing
+   third-party loads until selection, selection is play intention
+   mounted synchronously in the tap, provider display alone in the
+   LCD, real HTTPS origin + Referer, autoplay ladder unmuted first,
+   MENU stops and returns to retained info then list. Class A true
+   players support ready/play commands; Class B social cards may
+   need a tap inside the card (labelled, never faked); unknown or
+   restricted items stay link-only on the info screen. */
+function httpsOrigin(){ return location.protocol === "https:" ? location.origin : ""; }
+var SOCIAL_ADAPTERS = {
+  youtube:   { kind:"player", src:function(v,start){ var o=httpsOrigin();
+    return "https://www.youtube.com/embed/" + v.id + "?rel=0&autoplay=1&enablejsapi=1&playsinline=1" +
+      (start>0 ? "&start="+start : "") + (o ? "&origin="+encodeURIComponent(o)+"&widget_referrer="+encodeURIComponent(o) : ""); } },
+  tiktok:    { kind:"player", src:function(v){ return "https://www.tiktok.com/player/v1/" + v.id + "?autoplay=1&muted=0&loop=0"; } },
+  vimeo:     { kind:"player", src:function(v){ return "https://player.vimeo.com/video/" + v.id + "?autoplay=1&muted=0&playsinline=1"; } },
+  dailymotion:{ kind:"player", src:function(v){ return "https://www.dailymotion.com/embed/video/" + v.id + "?autoplay=1"; } },
+  facebook:  { kind:"card",   src:function(v){ return "https://www.facebook.com/plugins/video.php?href=" + encodeURIComponent(v.url||"") + "&show_text=false&autoplay=true"; } },
+  instagram: { kind:"card",   src:function(v){ return "https://www.instagram.com/p/" + v.id + "/embed"; } },
+  threads:   { kind:"card",   src:function(v){ return v.url || ""; } },
+  x:         { kind:"card",   src:function(v){ return v.url || ""; } },
+  soundcloud:{ kind:"audio",  src:function(v){ return "https://w.soundcloud.com/player/?url=" + encodeURIComponent(v.url||"") + "&auto_play=true"; } },
+  spotify:   { kind:"audio",  src:function(v){ return "https://open.spotify.com/embed/" + (v.id||""); } }
+};
+function providerOf(v){ return v.provider || (v.src ? "mp4" : "youtube"); }
+function originalUrl(v){
+  if (v.url) return v.url;
+  if (v.src) return "https://annbellandthetulsasound.com/";
+  return "https://www.youtube.com/watch?v=" + v.id;
+}
+function setSoundNote(t){ var n=$("soundNote"); if(n) n.textContent = t || ""; }
+function setGlow(state){
+  var lcd=document.querySelector(".lcd"); if(!lcd) return;
+  lcd.classList.toggle("loading", state==="loading");
+  lcd.classList.toggle("playing", state==="playing");
+  lcd.classList.toggle("paused", state==="paused");
+}
+function ytCommand(func,args){
+  try { $("player").contentWindow.postMessage(JSON.stringify({event:"command",func:func,args:args||[]}),"*"); } catch(e){}
+}
+function clearPlayTimers(){
+  if(handshakeTimer){ clearInterval(handshakeTimer); handshakeTimer=null; }
+  retryTimers.forEach(clearTimeout); retryTimers=[];
+}
+function startWhenReady(){
+  if(!playIntention || userPaused) return;
+  if(mutedFallback){ ytCommand("playVideo"); return; }
+  ytCommand("unMute"); ytCommand("setVolume",[volume]); ytCommand("playVideo");
+}
+function armAutoplayLadder(token){
+  clearPlayTimers();
+  /* Repeat the API handshake until the player answers; one missed
+     "listening" post must not lose onReady/state events. */
+  var beats=0;
+  handshakeTimer=setInterval(function(){
+    if(token!==playToken || ytState===1 || ++beats>40){ clearInterval(handshakeTimer); handshakeTimer=null; return; }
+    try { $("player").contentWindow.postMessage(JSON.stringify({event:"listening",id:"ann-player",channel:"widget"}),"*"); } catch(e){}
+  },250);
+  [250,600,1100,1700].forEach(function(ms){
+    retryTimers.push(setTimeout(function(){ if(token===playToken) startWhenReady(); },ms));
+  });
+  retryTimers.push(setTimeout(function(){
+    if(token!==playToken || !playIntention || userPaused || ytState===1 || mutedFallback) return;
+    /* Unmuted autoplay held: muted start is the one iOS always
+       allows; unmute as soon as playing confirms. */
+    mutedFallback=true;
+    ytCommand("mute"); ytCommand("playVideo");
+    setSoundNote("Starting muted so it can autoplay — tap the speaker in the video for sound.");
+    retryTimers.push(setTimeout(function(){ if(token===playToken && ytState!==1) startWhenReady(); },900));
+  },2200));
+}
+function showVideoInfo(idx,q){
+  videoIdx=idx; if(q) queue=q.slice();
+  var v=VIDEOS[idx];
+  playing=false; playIntention=false; userPaused=false;
+  $("nowTitle").textContent=v.title;
+  $("nowSub").textContent=v.meta;
+  $("nowLabel").textContent=v.group==="ralph" ? "For Ann — from Ralph" : "Video";
+  var link=$("nowLink"); link.href=originalUrl(v);
+  link.textContent=(v.src ? "Visit annbellandthetulsasound.com ↗" : "Watch on YouTube ↗");
+  setGlow(""); setSoundNote("");
+  var pos=queue.indexOf(idx);
+  show("info","Video",(pos+1)+" of "+queue.length);
+}
+
 function playVideo(idx, q, opts) {
   opts = opts || {};
   var start = Math.max(0, Math.floor(opts.start || 0));
@@ -553,36 +653,52 @@ function playVideo(idx, q, opts) {
   var v = VIDEOS[idx];
   playing = autoplay;
   playerStale = false;
+  playIntention = autoplay; userPaused = !autoplay;
+  mutedFallback = false; unmuteTried = false; soundHeld = false;
+  var token = ++playToken;
   ytTime = start; ytState = autoplay ? 3 : 2;
+  setGlow(autoplay ? "loading" : "paused"); setSoundNote("");
   var mp4 = $("playerMp4");
   if (v.src) {
     $("player").src = "about:blank"; $("player").style.display = "none";
     mp4.style.display = "block"; mp4.src = v.src;
+    mp4.muted = muted;
+    var tryMp4 = function(){
+      if(!autoplay) return;
+      var pr = mp4.play();
+      if(pr && pr.catch) pr.catch(function(){
+        mp4.muted = true; mutedFallback = true;
+        setSoundNote("Starting muted so it can autoplay — tap the speaker in the video for sound.");
+        mp4.play().catch(function(){});
+      });
+    };
     mp4.onloadedmetadata = function () {
       try { if (start > 0) mp4.currentTime = start; } catch (e) {}
-      if (autoplay) mp4.play().catch(function(){});
+      tryMp4();
     };
-    if (autoplay) mp4.play().catch(function(){});
+    tryMp4();
   } else {
     mp4.pause(); mp4.removeAttribute("src"); mp4.load(); mp4.style.display = "none";
     $("player").style.display = "block";
+    var adapter = SOCIAL_ADAPTERS[providerOf(v)];
+    if (!adapter || !adapter.src(v,start)) { showVideoInfo(idx,queue); return; }
+    if (adapter.kind === "card") setSoundNote("Tap play inside the display if it asks — this platform keeps its own controls.");
     $("player").onload = function () {
-      try { $("player").contentWindow.postMessage(JSON.stringify({ event:"listening", id:"ann-player" }), "*"); } catch (e) {}
+      try { $("player").contentWindow.postMessage(JSON.stringify({ event:"listening", id:"ann-player", channel:"widget" }), "*"); } catch (e) {}
+      if (autoplay && providerOf(v)==="youtube") startWhenReady();
     };
-    $("player").src = "https://www.youtube.com/embed/" + v.id +
-      "?rel=0&autoplay=" + (autoplay ? 1 : 0) + "&start=" + start +
-      "&enablejsapi=1&playsinline=1&modestbranding=1&origin=" + encodeURIComponent(location.origin);
+    /* Assigned synchronously inside the selection tap, unmuted first,
+       on the real HTTPS origin — the right backend for the pod. */
+    $("player").src = adapter.src(v,start);
+    if (autoplay && providerOf(v)==="youtube") armAutoplayLadder(token);
   }
   $("player").title = v.title;
-  $("nowTitle").textContent = v.title;
-  $("nowSub").textContent = v.meta;
-  $("nowLabel").textContent = v.group === "ralph" ? "For Ann — from Ralph" : "Now playing";
-  $("nowLink").href = v.src ? "https://annbellandthetulsasound.com/" : "https://www.youtube.com/watch?v=" + v.id;
   var pos = queue.indexOf(idx);
   show("video", "Now Playing", (pos+1) + " of " + queue.length);
 }
 function stopVideo() {
-  playing = false;
+  playing = false; playIntention = false; userPaused = false; playToken++;
+  clearPlayTimers(); setGlow(""); setSoundNote("");
   $("player").src = "about:blank";
   var mp4 = $("playerMp4"); mp4.pause(); mp4.removeAttribute("src"); mp4.load();
   $("playState").textContent = "";
@@ -593,24 +709,33 @@ function refreshPlayer() {
   playVideo(videoIdx, queue, { start: currentTime(), autoplay: true });
 }
 function togglePlay() {
+  if (view === "info") { playVideo(videoIdx, queue); return; }
   if (view !== "video") { select(); return; }
   if (!playing && playerStale) { refreshPlayer(); return; }
   playing = !playing;
+  playIntention = playing; userPaused = !playing;
+  if (!playing) { clearPlayTimers(); setGlow("paused"); }
+  else { setGlow("loading"); if (!VIDEOS[videoIdx].src) armAutoplayLadder(playToken); }
   var mp4 = $("playerMp4");
   if (mp4.style.display !== "none" && mp4.src) { if (playing) mp4.play().catch(function(){}); else mp4.pause(); }
-  try {
-    $("player").contentWindow.postMessage(JSON.stringify({
-      event:"command", func: playing ? "playVideo" : "pauseVideo", args:[]
-    }), "*");
-  } catch (e) {}
+  if (playing) { ytCommand("unMute"); ytCommand("setVolume",[volume]); }
+  ytCommand(playing ? "playVideo" : "pauseVideo");
   $("playState").textContent = playing ? "▶" : "❚❚";
   saveState();
 }
+function nextIdx(dir) {
+  var pos = queue.indexOf(videoIdx);
+  if (shuffle && queue.length > 1) {
+    var n; do { n = queue[Math.floor(Math.random()*queue.length)]; } while (n === videoIdx);
+    return n;
+  }
+  return queue[(pos + dir + queue.length) % queue.length];
+}
 function skip(dir) {
   if (view === "video") {
-    var pos = queue.indexOf(videoIdx);
-    var next = queue[(pos + dir + queue.length) % queue.length];
-    playVideo(next, queue);
+    playVideo(nextIdx(dir), queue);
+  } else if (view === "info") {
+    showVideoInfo(nextIdx(dir), queue);
   } else if (view === "text") {
     $("textBody").scrollBy({ top: dir * 140, behavior:"smooth" });
   } else {
@@ -625,8 +750,22 @@ function move(dir) {
   saveState();
 }
 
+function seekBy(sec){
+  if(view!=="video") return;
+  var mp4=$("playerMp4");
+  if(mp4.style.display!=="none" && mp4.src){ try{ mp4.currentTime=Math.max(0,mp4.currentTime+sec); }catch(e){} }
+  else { ytTime=Math.max(0,(ytTime||0)+sec); ytCommand("seekTo",[ytTime,true]); }
+  saveState();
+}
+function toggleMute(){
+  muted=!muted;
+  var mp4=$("playerMp4"); mp4.muted=muted;
+  ytCommand(muted?"mute":"unMute"); if(!muted) ytCommand("setVolume",[volume]);
+  setSoundNote(muted ? "Muted — M brings the sound back." : "");
+}
 function select() {
   if (view === "video") { togglePlay(); return; }
+  if (view === "info") { playVideo(videoIdx, queue); return; }
   if (view === "text") return;
   if (view === "home") {
     var go = HOME[sel].go;
@@ -654,9 +793,9 @@ function select() {
 }
 
 function back() {
+  if (view === "video") { stopVideo(); showVideoInfo(videoIdx, queue); return; }
   if (!stack.length) { if (view !== "home") { stopVideo(); renderHome(false); } return; }
   var s = stack.pop();
-  if (view === "video") stopVideo();
   sel = s.sel; listKind = s.listKind; videoIdx = s.videoIdx; queue = s.queue;
   if (s.view === "home") renderHome(true);
   else if (s.view === "list") renderList(s.listKind, true);
@@ -669,6 +808,7 @@ $("btnCenter").addEventListener("click", select);
 $("btnPrev").addEventListener("click", function () { skip(-1); });
 $("btnNext").addEventListener("click", function () { skip(1); });
 $("btnPlay").addEventListener("click", togglePlay);
+$("btnInfoPlay").addEventListener("click", function(){ playVideo(videoIdx, queue); });
 
 /* drag around the wheel to scroll, like the real thing */
 (function () {
@@ -689,7 +829,8 @@ $("btnPlay").addEventListener("click", togglePlay);
       var dir = accum > 0 ? 1 : -1;
       accum = 0; moved = true;
       if (view === "text") $("textBody").scrollBy({ top: dir * 110 });
-      else if (view !== "video") move(dir);
+      else if (view === "video") seekBy(dir * 10);
+      else move(dir);
     }
   });
   function end() {
@@ -713,23 +854,53 @@ document.addEventListener("keydown", function (e) {
   else if (e.key === "Enter") select();
   else if (e.key === "Escape" || e.key === "Backspace") back();
   else if (e.key === " ") { e.preventDefault(); togglePlay(); }
+  else if (e.key === "," ) seekBy(-10);
+  else if (e.key === "." ) seekBy(10);
+  else if (e.key === "m" || e.key === "M") toggleMute();
+  else if (e.key === "s" || e.key === "S") { shuffle=!shuffle; setSoundNote(shuffle?"Shuffle on.":"Shuffle off."); }
+  else if (e.key === "l" || e.key === "L") { loopOne=!loopOne; setSoundNote(loopOne?"Loop this one on.":"Loop off."); }
+  else if (e.key === "+" || e.key === "=") { volume=Math.min(100,volume+10); ytCommand("setVolume",[volume]); $("playerMp4").volume=volume/100; }
+  else if (e.key === "-") { volume=Math.max(0,volume-10); ytCommand("setVolume",[volume]); $("playerMp4").volume=volume/100; }
 });
 
 /* ---------- save state / clean resume ---------- */
 window.addEventListener("message", function (e) {
-  if (!/youtube\.com$/.test(new URL(e.origin).hostname)) return;
+  var host=""; try { host=new URL(e.origin).hostname; } catch(err) { return; }
+  if (!/(^|\.)youtube\.com$/.test(host)) return;
   var d = null;
   try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (err) {}
-  if (!d || d.event !== "infoDelivery" || !d.info) return;
-  if (typeof d.info.currentTime === "number") ytTime = d.info.currentTime;
-  if (typeof d.info.playerState === "number") {
-    ytState = d.info.playerState;
-    if (view === "video" && $("player").style.display !== "none") {
-      playing = ytState === 1;
-      $("playState").textContent = playing ? "▶" : "❚❚";
-      if (ytState === 2) saveState();
+  if (!d) return;
+  if (d.event === "onReady") { startWhenReady(); return; }
+  var info = d.info || {};
+  if (typeof info.currentTime === "number") ytTime = info.currentTime;
+  var state = (d.event === "onStateChange") ? d.info : info.playerState;
+  if (typeof state !== "number") return;
+  ytState = state;
+  if (view !== "video" || $("player").style.display === "none") return;
+  if (ytState === 1) {
+    playing = true; setGlow("playing");
+    if (mutedFallback && !unmuteTried) {
+      unmuteTried = true;
+      ytCommand("unMute"); ytCommand("setVolume",[volume]);
+      setSoundNote("Playing — if it started muted, tap the speaker in the video for sound.");
+    } else if (!mutedFallback) setSoundNote("");
+  } else if (ytState === 0) {
+    /* Ended: loop this one, or advance the queue, intention intact. */
+    if (playIntention && !userPaused) playVideo(loopOne ? videoIdx : nextIdx(1), queue);
+    else { playing=false; setGlow("paused"); }
+  } else if (ytState === 2) {
+    playing = false; setGlow("paused"); saveState();
+    if (mutedFallback && unmuteTried && playIntention && !userPaused && !soundHeld) {
+      /* Restoring sound paused it: resume muted, name the speaker tap. */
+      soundHeld = true;
+      ytCommand("mute"); ytCommand("playVideo");
+      setSoundNote("Playing muted — tap the speaker in the video for sound.");
     }
+  } else if (ytState === 3 || ytState === 5 || ytState === -1) {
+    /* Buffering / cued / unstarted: ready enough — start it now. */
+    setGlow("loading"); startWhenReady();
   }
+  $("playState").textContent = playing ? "▶" : "❚❚";
 });
 (function () {
   var mp4 = $("playerMp4"), lastSave = 0;
@@ -738,10 +909,13 @@ window.addEventListener("message", function (e) {
     if (view === "video" && now - lastSave > 2000) { lastSave = now; saveState(); }
   });
   mp4.addEventListener("pause", function () {
-    if (view === "video" && mp4.style.display !== "none") { playing = false; $("playState").textContent = "❚❚"; saveState(); }
+    if (view === "video" && mp4.style.display !== "none") { playing = false; setGlow("paused"); $("playState").textContent = "❚❚"; saveState(); }
   });
   mp4.addEventListener("play", function () {
-    if (view === "video" && mp4.style.display !== "none") { playing = true; playerStale = false; $("playState").textContent = "▶"; saveState(); }
+    if (view === "video" && mp4.style.display !== "none") { playing = true; playerStale = false; setGlow("playing"); $("playState").textContent = "▶"; saveState(); }
+  });
+  mp4.addEventListener("ended", function(){
+    if(view==="video" && playIntention && !userPaused) playVideo(loopOne ? videoIdx : nextIdx(1), queue);
   });
 })();
 setInterval(function () { if (view === "video" && playing) saveState(); }, 2000);
