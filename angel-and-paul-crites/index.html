@@ -687,6 +687,11 @@ var stack=[{id:"home",sel:0}];
 var powered=true, playing=false, frameLoaded=false;
 var userPaused=false, ytState=-2, mutedFallback=false, unmuteTried=false;
 var autoplayTimer=null, playToken=0;
+/* Intention to play (Ralph, Dec 24): selecting a video is the play
+   intention; the moment YouTube reports the video ready -- onReady, or
+   cued / unstarted / buffering state -- the iPod starts it, unmuted,
+   with retries until it is actually playing. No second tap. */
+var intendPlay=false, readyTimers=[], pauseRetries=0, soundHeldResumed=false;
 var CAPTION_DEFAULT="Angel & Paul Crites — a legacy player. Select a video and it autoplays alone on the handset display; MENU shows its information.";
 /* The player has two states. "info": title, speaker and description are shown
    and the iframe stays blank -- no video loads. "video": the iframe is the
@@ -871,6 +876,28 @@ function ytCommand(func,args){
 function clearAutoplayTimer(){
   if(autoplayTimer){ clearTimeout(autoplayTimer); autoplayTimer=null; }
 }
+function clearReadyTimers(){
+  readyTimers.forEach(function(t){ clearTimeout(t); });
+  readyTimers=[];
+}
+/* Start it now: unmuted, full volume, play. Called the instant the
+   player reports ready and on every not-yet-playing state report
+   while the play intention stands. */
+function startWhenReady(){
+  if(!intendPlay||userPaused||playerMode!=="video")return;
+  if(ytState===1||ytState===0)return; /* already playing, or ended */
+  if(mutedFallback){ ytCommand("playVideo"); return; }
+  ytCommand("unMute"); ytCommand("setVolume",[100]); ytCommand("playVideo");
+}
+function scheduleReadyRetries(token){
+  clearReadyTimers();
+  [250,600,1100,1700].forEach(function(ms){
+    readyTimers.push(setTimeout(function(){
+      if(token!==playToken)return;
+      startWhenReady();
+    },ms));
+  });
+}
 function scheduleMutedFallback(token){
   clearAutoplayTimer();
   autoplayTimer=setTimeout(function(){
@@ -881,19 +908,27 @@ function scheduleMutedFallback(token){
        unmute the moment playing is confirmed; the caption under the
        handset says plainly how to get sound if it is still held. */
     mutedFallback=true;
+    clearReadyTimers();
     ytCommand("mute"); ytCommand("playVideo");
+    /* If even the muted start is held, keep asking while intention stands. */
+    [600,1400].forEach(function(ms){
+      readyTimers.push(setTimeout(function(){
+        if(token===playToken)startWhenReady();
+      },ms));
+    });
     setCaption("Starting muted so it can autoplay — tap the speaker in the video for sound.");
     announce(curVideo().title+", starting muted. Tap the speaker in the video for sound.");
   },2200);
 }
 function unloadFrame(){
-  clearAutoplayTimer();
+  clearAutoplayTimer(); clearReadyTimers(); intendPlay=false;
   var src=frameEl.getAttribute("src");
   if(src&&src!=="about:blank") frameEl.src="about:blank";
 }
 function renderInfo(){
   playerMode="info"; playing=false; frameLoaded=false;
   userPaused=false; ytState=-2; mutedFallback=false; unmuteTried=false;
+  intendPlay=false; pauseRetries=0; soundHeldResumed=false;
   playToken++;
   setCaption();
   unloadFrame();
@@ -925,6 +960,7 @@ function playVideo(){
   var v=curVideo();
   playing=true; frameLoaded=true; playerMode="video";
   userPaused=false; ytState=-2; mutedFallback=false; unmuteTried=false;
+  intendPlay=true; pauseRetries=0; soundHeldResumed=false;
   var token=++playToken;
   setCaption();
   frameEl.title=v.title;
@@ -932,6 +968,7 @@ function playVideo(){
   frameEl.src=embedSrc(v); /* assigned synchronously in the tap, unmuted
                               autoplay=1 + playsinline=1, so the gesture
                               carries into the embed */
+  scheduleReadyRetries(token);
   scheduleMutedFallback(token);
   setMediaSession(v);
   announce(v.title+", autoplaying on the handset display.");
@@ -940,6 +977,7 @@ function playVideo(){
 function stopVideo(){
   playing=false; frameLoaded=false; playerMode="info";
   userPaused=false; ytState=-2; mutedFallback=false; unmuteTried=false;
+  intendPlay=false; pauseRetries=0; soundHeldResumed=false;
   playToken++;
   setCaption();
   unloadFrame();
@@ -964,14 +1002,18 @@ function togglePlay(){
   if(playerMode==="info"){ playVideo(); return; }
   playing=!playing;
   userPaused=!playing; /* a user pause cancels any autoplay fallback */
-  if(userPaused)clearAutoplayTimer();
-  if(playing){ ytCommand("unMute"); ytCommand("setVolume",[100]); }
+  intendPlay=playing;
+  if(userPaused){ clearAutoplayTimer(); clearReadyTimers(); }
+  if(playing){ pauseRetries=0; ytCommand("unMute"); ytCommand("setVolume",[100]); }
   ytCommand(playing ? "playVideo" : "pauseVideo");
   announce(curVideo().title+(playing?", playing":", paused"));
 }
-/* YouTube API handshake: when the frame loads, subscribe to its events;
-   on ready, re-issue unmuted play (the src already carries autoplay=1
-   from the tap). State reports drive the muted fallback and caption. */
+/* YouTube API handshake: when the frame loads, subscribe to its events.
+   Intention to play: the selection already said play, so the instant
+   the player reports ready -- and on every cued / unstarted / buffering
+   report until it is playing -- the iPod starts it unmuted at full
+   volume, no second tap. Only a user pause, MENU, power-off, or the
+   video ending clears that intention. */
 frameEl.addEventListener("load",function(){
   if(playerMode!=="video")return;
   try{
@@ -979,6 +1021,10 @@ frameEl.addEventListener("load",function(){
       event:"listening", id:"crites-player", channel:"widget"
     }), "https://www.youtube.com");
   }catch(e){}
+  var token=playToken;
+  readyTimers.push(setTimeout(function(){
+    if(token===playToken)startWhenReady();
+  },350));
 });
 window.addEventListener("message",function(e){
   if(e.origin!=="https://www.youtube.com")return;
@@ -987,9 +1033,8 @@ window.addEventListener("message",function(e){
   try{ data=typeof e.data==="string"?JSON.parse(e.data):e.data; }catch(err){ return; }
   if(!data||typeof data!=="object")return;
   if(data.event==="onReady"){
-    if(!userPaused&&!mutedFallback){
-      ytCommand("unMute"); ytCommand("setVolume",[100]); ytCommand("playVideo");
-    }
+    /* Ready means start it: the play intention was already given. */
+    startWhenReady();
     return;
   }
   var state=null;
@@ -1000,18 +1045,37 @@ window.addEventListener("message",function(e){
   ytState=state;
   if(state===1){ /* playing */
     playing=true;
-    clearAutoplayTimer();
+    clearAutoplayTimer(); clearReadyTimers(); pauseRetries=0;
     if(mutedFallback&&!unmuteTried){
       unmuteTried=true;
       ytCommand("unMute"); ytCommand("setVolume",[100]);
       setCaption("Playing — if it started muted, tap the speaker in the video for sound.");
     } else if(!mutedFallback) setCaption();
+  } else if(state===5||state===-1||state===3){
+    /* cued / unstarted / buffering: ready or getting ready, and the
+       intention stands -- start it, unmuted, right now. */
+    startWhenReady();
   } else if(state===2){ /* paused */
     playing=false;
-    if(mutedFallback&&unmuteTried&&!userPaused)
-      setCaption("Paused when sound was restored — tap play in the video, then the speaker for sound.");
+    if(intendPlay&&!userPaused){
+      if(mutedFallback&&unmuteTried&&!soundHeldResumed){
+        /* Restoring sound made the browser pause it. Resume muted so
+           the video itself keeps playing; speaker tap restores sound. */
+        soundHeldResumed=true;
+        ytCommand("mute"); ytCommand("playVideo");
+        setCaption("Playing muted — tap the speaker in the video for sound.");
+      } else if(pauseRetries<4){
+        /* Held before it ever played: ask again, briefly spaced. */
+        pauseRetries++;
+        var token=playToken;
+        readyTimers.push(setTimeout(function(){
+          if(token===playToken)startWhenReady();
+        },300*pauseRetries));
+      }
+    }
   } else if(state===0){ /* ended */
-    playing=false; clearAutoplayTimer(); setCaption();
+    playing=false; intendPlay=false;
+    clearAutoplayTimer(); clearReadyTimers(); setCaption();
     announce(curVideo().title+", ended. MENU returns to its information.");
   }
 });
