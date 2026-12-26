@@ -738,17 +738,35 @@ async function load(){setLoading(true);try{
   playlistManifest=pm.playlists||[];playlists={};
   for(const pl of playlistManifest.filter(p=>!['genre','mood','versions'].includes(p.category))){const d=await (await fetchBoxed(SRC.base+'gitdisk/'+pl.file+'?v='+CFG.build)).json();
    playlists[pl.id]=d;}}catch(e){playlists=null;playlistManifest=null}
- if(!unlocked){try{const em=store.get('email',''),key=store.get('key','');
+ if(!unlocked&&sessionValid()){identity='supporter';unlocked=true;
+   if(CFG._disk)songs=CFG._disk;
+   /* background revalidation: revoked grant ends the session */
+   checkGrant(store.get('email',''),store.get('key','')).then(ok=>{if(!ok)signOut()}).catch(()=>{})}
+ else if(!unlocked){try{const em=store.get('email',''),key=store.get('key','');
    if(em&&key&&await checkGrant(em,key)){identity='supporter';unlock(false)}
   }catch(e){}}
  if(!(au.src||wantPlay||playing)){if(!restoreState()){queue=songs.slice();qi=0;activePl='All Songs'}}render();}finally{setLoading(false)}} /* rc21: index arriving late must not reset a song already started */
 async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));
  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
-async function checkGrant(em,key){const r=await fetchBoxed(SRC.base+'gitdisk/access.json?v='+CFG.build);
- const a=await r.json();const h=await sha(em.trim().toLowerCase()+':'+key.trim());
- return (a.grants||[]).includes(h)}
+/* Supporter keys: simple FM-XXXX-XXXX-XXXX-XXXX, hashed email:key in the
+   public registry (gitdisk/access.json) — raw keys never published.
+   Session approval: a verified sign-in stores a 30-day session on this
+   device so startup unlocks instantly; the registry is re-checked in the
+   background and a revoked grant signs the device out. Offline keeps the
+   session until it expires. */
+function canonKey(k){return String(k||'').toUpperCase().replace(/[^A-Z0-9]/g,'')}
+async function grantHash(em,key){return sha(em.trim().toLowerCase()+':'+canonKey(key))}
+let _grantsP=null;
+function fetchGrants(){if(!_grantsP)_grantsP=(async()=>{const r=await fetchBoxed(SRC.base+'gitdisk/access.json?v='+Date.now());
+ const a=await r.json();return a.grants||[]})().catch(e=>{_grantsP=null;throw e});return _grantsP}
+async function checkGrant(em,key){const h=await grantHash(em,key);
+ const ok=(await fetchGrants()).includes(h);
+ if(ok)store.set('session',{h,exp:Date.now()+30*864e5});
+ return ok}
+function sessionValid(){try{const s=store.get('session',null);
+ return !!(s&&s.h&&s.exp>Date.now()&&store.get('email','')&&store.get('key',''))}catch(e){return false}}
 function signOut(){if(CFG.demoUnlocked){identity='demo-unlocked';unlocked=true;tip('Demo — all songs unlocked');render();return}
- store.del('adminHash');store.del('adminEmail');store.del('email');store.del('key'); /* purge any legacy admin sign-in too */
+ store.del('adminHash');store.del('adminEmail');store.del('email');store.del('key');store.del('session'); /* purge any legacy admin sign-in too */
  identity='locked';unlocked=false;songs=CFG.demo.map(d=>({...d,demo:true,date:'Demo'}));
  queue=songs.slice();qi=0;activePl='Locked demos';const li=$('#lockIco');if(li)li.innerHTML=LOCK_SVG;tip('Signed out — locked demos');
  render()}
