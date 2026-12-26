@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b0b10">
 <title>SiriusPAWS Music</title>
 <meta property="og:title" content="SiriusPAWS Music">
-<meta property="og:description" content="FLOGGING MARS — 1,005 songs. Demo, all songs unlocked.">
+<meta property="og:description" content="FLOGGING MARS — 1,005 songs. Supporter key unlocks all songs.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gvoice1967-code.github.io/the-Watcher-Archive/siriuspaws-music/">
 <link rel="preconnect" href="https://cdn1.suno.ai"><link rel="preconnect" href="https://cdn2.suno.ai">
@@ -115,6 +115,9 @@ input[type=range]{width:100%;accent-color:var(--accent);height:34px;touch-action
 .consent{display:flex;gap:10px;flex-wrap:wrap}
 .consent button{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:11px 16px;font-weight:700}
 .consent button.on{border-color:var(--accent);color:var(--accent2)}
+.supporter{display:grid;gap:10px}.supporter input{width:100%;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:11px;padding:12px;font-size:16px}
+.supporter .rowbtns{display:flex;gap:10px;flex-wrap:wrap}.supporter button,.supporter a{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:11px 16px;font-weight:700;color:var(--text);text-decoration:none}
+.supporter button.primary{background:var(--accent);border-color:var(--accent);color:#fff}.lockedSong{opacity:.62}
 .eqrow{display:flex;align-items:center;gap:12px;margin:10px 0}
 .eqrow label{flex:0 0 118px;font-weight:600;font-size:14.5px}
 .eqrow select{flex:1;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;font-size:15px}
@@ -180,6 +183,12 @@ body.tv button:focus{outline:4px solid var(--accent);background:var(--panel2)}
  </div>
  <div id="err" role="status"></div>
  <div class="panel" id="queuePanel" hidden><h3>Playing Next</h3><div id="queueList"></div></div>
+ <div class="panel supporter"><h3>Supporter sign in</h3>
+  <p id="supporterState">Locked — demo songs play free. Enter the email and supporter key from your support email to unlock all songs.</p>
+  <input id="supporterEmail" type="email" placeholder="Email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false">
+  <input id="supporterKey" type="password" placeholder="Supporter key (FM-XXXX-XXXX-XXXX-XXXX)" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false">
+  <div class="rowbtns"><button id="btnSupporterSignIn" class="primary">Sign in and unlock</button><button id="btnSupporterSignOut" hidden>Sign out</button><a href="../support/" target="_blank" rel="noopener">Support FLOGGING MARS</a></div>
+ </div>
  <div class="panel"><h3>Sound</h3>
   <div class="eqrow"><label for="eqPreset">EQ</label><select id="eqPreset" aria-label="EQ preset"></select></div>
   <div class="bands" id="eqBands"></div>
@@ -194,7 +203,7 @@ body.tv button:focus{outline:4px solid var(--accent);background:var(--panel2)}
   <div class="consent"><button id="consentIn">Count me in</button><button id="consentDevice">Device only</button></div>
   <p id="consentState" style="margin-top:12px"></p>
  </div>
- <div class="panel"><h3>About</h3><p id="aboutText">SiriusPAWS Music · FLOGGING MARS · Demo — all songs unlocked. One master catalog and base playlists, shared with PawPod1000.</p></div>
+ <div class="panel"><h3>About</h3><p id="aboutText">SiriusPAWS Music · FLOGGING MARS · Supporter key unlocks all songs. One master catalog and base playlists, shared with PawPod1000.</p></div>
 </div></section>
 <div id="toast" role="status"></div>
 <div id="exitScreen" hidden style="position:fixed;inset:0;z-index:90;background:#000;color:var(--text);display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:28px">
@@ -213,6 +222,55 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const store={get(k,d){try{const v=localStorage.getItem('siriuspaws-'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('siriuspaws-'+k,JSON.stringify(v))}catch(e){}}};
 let songs=[],byN=new Map(),playlists=[],plCache={},plPending={},view={tab:'home'};
+/* Central supporter registry (Ralph 2026-12-25): same hashed registry and
+   same-origin session as PawPod1000. Raw keys are never published; only
+   SHA-256(email:canonical-key) hashes live in ../ipod/gitdisk/access.json.
+   A verified sign-in stores a 30-day device session, so startup decides
+   locked vs supporter instantly; the registry is re-checked in the
+   background and a revoked grant signs this device out. Offline keeps a
+   valid session until it expires. Catalog stays visible; locked songs
+   do not play until unlocked. Demo songs match PawPod1000 public demos. */
+const DEMO_SONGS=[
+ {n:1484,title:'Onthayday (Take 6)',dur:202,chunks:['bundled-1484a.js','bundled-1484b.js','bundled-1484c.js','bundled-1484d.js'],cover:'https://cdn2.suno.ai/image_large_116c4308-843a-4cfd-b565-de8de88c0ecc.jpeg',date:'Demo'},
+ {n:1452,title:'Streets of Laredo (Take 2)',dur:222,chunks:['bundled-1452a.js','bundled-1452b.js','bundled-1452c.js','bundled-1452d.js'],cover:'https://cdn2.suno.ai/image_large_a16e1eec-9245-4d7f-adb6-6928cb45a2f2.jpeg',date:'Demo'},
+ {n:1447,title:'Weer Marlee And Marlee (Take 4)',dur:192,chunks:['bundled-1447a.js','bundled-1447b.js','bundled-1447c.js'],cover:'https://cdn2.suno.ai/image_large_289cb482-f3bf-4007-96d4-2a612d3f7fb3.jpeg',date:'Demo'}];
+const DEMO_NS=new Set(DEMO_SONGS.map(s=>s.n));
+let unlocked=false,identity='locked';
+const fmStore={get(k,d){try{for(const e of ['one','public']){const v=localStorage.getItem('fm3-'+e+'-'+k);if(v!=null)return JSON.parse(v)}return d}catch(e){return d}},
+ set(k,v){try{localStorage.setItem('fm3-one-'+k,JSON.stringify(v))}catch(e){}},
+ del(k){try{for(const e of ['one','public'])localStorage.removeItem('fm3-'+e+'-'+k)}catch(e){}}};
+async function sha256(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));
+ return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+const canonKey=k=>String(k||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
+const grantHash=(em,key)=>sha256(String(em||'').trim().toLowerCase()+':'+canonKey(key));
+let _grantsP=null;
+function fetchGrants(){if(!_grantsP)_grantsP=fetch(GIT+'access.json?v='+Date.now(),{cache:'no-store'})
+ .then(r=>{if(!r.ok)throw new Error('registry '+r.status);return r.json()}).then(a=>a.grants||[])
+ .catch(e=>{_grantsP=null;throw e});return _grantsP}
+async function checkGrant(em,key){const h=await grantHash(em,key);
+ const ok=(await fetchGrants()).includes(h);
+ if(ok)fmStore.set('session',{h,exp:Date.now()+30*864e5});return ok}
+function sessionValid(){try{const s=fmStore.get('session',null);
+ return !!(s&&s.h&&s.exp>Date.now()&&fmStore.get('email','')&&fmStore.get('key',''))}catch(e){return false}}
+const canPlay=s=>!!s&&(unlocked||DEMO_NS.has(s.n));
+const identityLabel=()=>unlocked?'Supporter — all songs unlocked':'Locked — demo songs only';
+function paintSupporter(msg){const st=$('#supporterState');if(!st)return;
+ st.textContent=msg||(unlocked?'Supporter unlocked — all songs play on this device.':'Locked — demo songs play free. Enter the email and supporter key from your support email to unlock all songs.');
+ const em=$('#supporterEmail');if(em&&!em.value)em.value=fmStore.get('email','');
+ $('#btnSupporterSignOut').hidden=!unlocked;$('#btnSupporterSignIn').hidden=unlocked;
+ const about=$('#aboutText');if(about)about.textContent='SiriusPAWS Music · FLOGGING MARS · '+identityLabel()+'. One master catalog and base playlists, shared with PawPod1000.'}
+function setUnlocked(on,announce){unlocked=!!on;identity=unlocked?'supporter':'locked';navBuilt='';paintSupporter();
+ if(!unlocked&&queue[qi]&&!canPlay(queue[qi]))pauseAll();
+ if(songs.length)render();lastSyncKey='';syncPlayer();
+ if(announce)toast(unlocked?'Supporter unlocked — all songs':'Signed out — demo songs only')}
+function supporterSignOut(){fmStore.del('email');fmStore.del('key');fmStore.del('session');setUnlocked(false,true)}
+async function revalidateSupporter(){const em=fmStore.get('email',''),key=fmStore.get('key','');
+ if(!em||!key)return;
+ try{const ok=await checkGrant(em,key);
+  if(ok&&!unlocked)setUnlocked(true,false);
+  else if(!ok&&unlocked)supporterSignOut();
+ }catch(e){/* offline: valid stored session stands until expiry */}}
+if(sessionValid()){unlocked=true;identity='supporter'}
 let queue=[],qi=-1,shuffle=store.get('shuffle',false),loop=store.get('loop','off'),vol=store.get('vol',1);
 let toastT=null;
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600)}
@@ -259,10 +317,10 @@ async function load(){
   const [idx,man]=await Promise.all([fetch(GIT+'index.json').then(r=>r.json()),fetch(GIT+'playlists/playlists.json').then(r=>r.json())]);
   songs=idx.songs||[];
   for(const s of songs)s._h=(s.title+' '+(s.exactTitle||'')+' '+(s.date||'')+' '+(s.group||'')+' '+(s.tags||'')+' '+(s.christmas?'christmas':'year-round')).toLowerCase();
-  byN=new Map(songs.map(s=>[s.n,s]));playlists=man.playlists||[];
+  byN=new Map(songs.map(s=>[s.n,s]));for(const d of DEMO_SONGS)if(!byN.has(d.n))byN.set(d.n,d);playlists=man.playlists||[];
   plCache['all-songs']=songs;
-  queue=songs.slice();qi=queue.length?0:-1;
-  render();
+  queue=(unlocked?songs:DEMO_SONGS).slice();qi=queue.length?0:-1;
+  render();paintSupporter();revalidateSupporter();
   // warm the home shelves in idle time, never blocking paint
   const warm=()=>['new-releases','newest-25','christmas','not-christmas'].forEach(id=>ensurePlaylist(id));
   if('requestIdleCallback'in window)requestIdleCallback(warm,{timeout:2500});else setTimeout(warm,600);
@@ -287,10 +345,10 @@ function derived(id){ // instant shelves from the index while playlist files war
 }
 function sub(s){const bits=['FLOGGING MARS'];if(s.date)bits.push(s.date);if(s.christmas)bits.push('Christmas');return bits.join(' · ')}
 const img=(s,sz)=>s.cover?`<img loading="lazy" decoding="async" width="${sz}" height="${sz}" src="${esc(s.cover)}" alt="" onerror="this.style.visibility='hidden'">`:'<span class="ph"></span>';
-function card(s){const cur=queue[qi]&&queue[qi].n===s.n;return `<button class="card${cur?' current':''}" data-play="${s.n}" aria-label="Play ${esc(s.title)}">${img(s,172)}<div class="t">${esc(s.title)}</div><div class="s">${esc(sub(s))}</div></button>`}
+function card(s){const cur=queue[qi]&&queue[qi].n===s.n;return `<button class="card${cur?' current':''}${canPlay(s)?'':' lockedSong'}" data-play="${s.n}" aria-label="${canPlay(s)?'Play':'Locked'} ${esc(s.title)}">${img(s,172)}<div class="t">${canPlay(s)?'':'🔒 '}${esc(s.title)}</div><div class="s">${esc(sub(s))}</div></button>`}
 const ROWH=70;
 function rowHtml(s,i){const cur=queue[qi]&&queue[qi].n===s.n;
- return `<button class="row${cur?' playing':''}" data-play="${s.n}" data-i="${i}" style="transform:translateY(${i*ROWH}px)" aria-label="Play ${esc(s.title)}">${img(s,52)}<span class="meta"><span class="t">${esc(s.title)}</span><span class="s">${esc(sub(s))}</span></span>${cur?'<span class="eq">♪</span>':''}<span class="d">${fmt(s.dur)}</span></button>`}
+ return `<button class="row${cur?' playing':''}${canPlay(s)?'':' lockedSong'}" data-play="${s.n}" data-i="${i}" style="transform:translateY(${i*ROWH}px)" aria-label="${canPlay(s)?'Play':'Locked'} ${esc(s.title)}">${img(s,52)}<span class="meta"><span class="t">${canPlay(s)?'':'🔒 '}${esc(s.title)}</span><span class="s">${esc(sub(s))}</span></span>${cur?'<span class="eq">♪</span>':''}<span class="d">${fmt(s.dur)}</span></button>`}
 /* Windowed list: ~28 DOM rows regardless of 1,005 songs */
 let vlist=null;
 function mountVList(container,list){
@@ -326,7 +384,7 @@ let navBuilt='';
 function renderNav(){
  const key=songs.length+'|'+playlists.length;
  if(key!==navBuilt){navBuilt=key;
-  $('#side').innerHTML=`<div class="brand">Sirius<span>PAWS</span> Music</div><div class="sub">FLOGGING MARS · ${songs.length.toLocaleString()} songs<br>Demo — all songs unlocked</div>`+
+  $('#side').innerHTML=`<div class="brand">Sirius<span>PAWS</span> Music</div><div class="sub">FLOGGING MARS · ${songs.length.toLocaleString()} songs<br>${identityLabel()}</div>`+
    TABS.map(([id,ic,n])=>`<button class="nav" data-tab="${id}"><span class="ic">${ic}</span>${n}</button>`).join('')+
    '<div class="sidehead">Playlists</div>'+
    playlists.filter(p=>['home','library','season','provenance'].includes(p.category)).map(p=>`<button class="plnav" data-pl="${p.id}"><span>${esc(p.name)}</span><span class="c">${p.count.toLocaleString()}</span></button>`).join('')+'<div class="sub">Genres, moods & one-version sets in Library</div>';
@@ -349,8 +407,8 @@ async function render(){
   $('#plPlay').onclick=()=>playList(list,0,false);
   $('#plShuffle').onclick=()=>playList(list,0,true);
  }else if(view.tab==='home'){
-  el.innerHTML=`<h1>Home</h1><p class="lede">SiriusPAWS Music · ${songs.length.toLocaleString()} songs · Demo — all songs unlocked</p>`+
-   shelf('New Releases',derived('new-releases'),'new-releases')+shelf('Newest 25',derived('newest-25'),'newest-25')+
+  el.innerHTML=`<h1>Home</h1><p class="lede">SiriusPAWS Music · ${songs.length.toLocaleString()} songs · ${identityLabel()}</p>`+
+   (unlocked?'':shelf('Demo — free to play',DEMO_SONGS))+shelf('New Releases',derived('new-releases'),'new-releases')+shelf('Newest 25',derived('newest-25'),'newest-25')+
    shelf('Christmas',derived('christmas'),'christmas')+
    shelf('Year-Round',derived('not-christmas'),'not-christmas')+
    '<h2>Playlists</h2>'+plCardsGrouped();el.scrollTop=0;
@@ -390,7 +448,7 @@ document.addEventListener('click',e=>{
  else if(t.dataset.pl){view={tab:'library',pl:t.dataset.pl};render()}
  else if(t.dataset.play){const s=byN.get(Number(t.dataset.play));if(!s)return;
   const list=currentList();const i=list.findIndex(x=>x.n===s.n);
-  if(i>=0)playList(list,i,shuffle);else playList([s],0,false)}
+  if(DEMO_NS.has(s.n)&&!unlocked)playList(DEMO_SONGS,DEMO_SONGS.findIndex(x=>x.n===s.n),false);else if(i>=0)playList(list,i,shuffle);else playList([s],0,false)}
 });
 function currentList(){
  if(view.pl)return plCache[view.pl]||derived(view.pl)||songs;
@@ -521,14 +579,16 @@ function shuffled(list,start){
  return out;
 }
 function playList(list,i,useShuffle){
- if(!list.length)return;
- queue=useShuffle?shuffled(list,i):list.slice();qi=useShuffle?0:i;
+ const playable=list.filter(canPlay);
+ if(!playable.length){toast('Locked — supporter sign in unlocks all songs');openNP(true);paintSupporter();return}
+ const startSong=list[i];let start=playable.indexOf(startSong);if(start<0)start=0;
+ queue=useShuffle?shuffled(playable,start):playable.slice();qi=useShuffle?0:start;
  if(useShuffle&&!shuffle){shuffle=true;store.set('shuffle',true)}
  playAt(qi);openNP(false);
 }
 let fading=false,fadeToken=0;
 async function playAt(i,opts={}){
- if(!queue.length)return;qi=(i+queue.length)%queue.length;const s=queue[qi];const seq=++playSeq;
+ if(!queue.length)return;qi=(i+queue.length)%queue.length;const s=queue[qi];if(!canPlay(s)){toast('Locked — supporter sign in unlocks all songs');openNP(true);paintSupporter();return}const seq=++playSeq;
  setArtStatus('loading');syncPlayer();$('#err').textContent='Loading…';$('#miniPlay').textContent='⏸';$('#npPlay').textContent='⏸';lastSyncKey='';
  const wantEq=eqOn()&&(corsKnown(s)||await probeCors(s));
  if(seq!==playSeq)return;
@@ -754,9 +814,17 @@ async function powerOff(){setArtStatus('ready');
 }
 $('#btnPower').onclick=powerOff;
 $('#btnRestart').onclick=()=>location.reload();
+$('#btnSupporterSignIn').onclick=async()=>{const em=$('#supporterEmail').value.trim(),key=$('#supporterKey').value;
+ if(!em||!key){paintSupporter('Enter both the email and the supporter key from your support email.');return}
+ paintSupporter('Checking supporter key…');
+ try{if(await checkGrant(em,key)){fmStore.set('email',em);fmStore.set('key',key);$('#supporterKey').value='';setUnlocked(true,true)}
+  else paintSupporter('Supporter sign-in not recognized — check the email and key exactly as emailed.')}
+ catch(e){paintSupporter('Could not check the supporter registry — check connection and try again.')}};
+$('#btnSupporterSignOut').onclick=supporterSignOut;
+paintSupporter();
 buildSoundUI();
 window.__sp={get decks(){return decks},get AC(){return AC},get analyser(){return analyser},
- get queue(){return queue},get qi(){return qi},get artStatus(){return artStatus},setArtStatus,eqState:()=>({preset:eqPreset,gains:currentGains(),soundCheck,xfade,
+ get queue(){return queue},get qi(){return qi},get unlocked(){return unlocked},get identity(){return identity},canPlay,checkGrant,grantHash,sessionValid,setUnlocked,supporterSignOut,get artStatus(){return artStatus},setArtStatus,eqState:()=>({preset:eqPreset,gains:currentGains(),soundCheck,xfade,
   ctx:AC?AC.state:'none',graphed:decks.map(d=>d.graphed),
   filters:(decks.find(d=>d.graphed)||{filters:[]}).filters.map(f=>Math.round(f.gain.value*10)/10)})};
 load().then(()=>{lastSyncKey='';syncPlayer()});
