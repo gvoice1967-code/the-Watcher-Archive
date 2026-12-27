@@ -115,9 +115,9 @@ input[type=range]{width:100%;accent-color:var(--accent);height:34px;touch-action
 .consent{display:flex;gap:10px;flex-wrap:wrap}
 .consent button{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:11px 16px;font-weight:700}
 .consent button.on{border-color:var(--accent);color:var(--accent2)}
-.supporter{display:grid;gap:10px}.supporter input{width:100%;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:11px;padding:12px;font-size:16px}
-.supporter .rowbtns{display:flex;gap:10px;flex-wrap:wrap}.supporter button,.supporter a{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:11px 16px;font-weight:700;color:var(--text);text-decoration:none}
-.supporter button.primary{background:var(--accent);border-color:var(--accent);color:#fff}.lockedSong{opacity:.62}
+.supporter{margin-top:18px;text-align:center}.supporter summary{cursor:pointer;color:var(--muted);font-size:13px;font-weight:600;list-style:none;padding:6px}.supporter summary::-webkit-details-marker{display:none}.supporter .supporterBody{display:grid;gap:8px;margin-top:8px;text-align:left}.supporter input{width:100%;background:transparent;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:9px;font-size:16px}.supporter p{font-size:13px;margin:0}
+.supporter .rowbtns{display:flex;gap:14px;flex-wrap:wrap;align-items:center}.supporter button,.supporter a{background:none;border:0;padding:6px 2px;font-size:13px;font-weight:600;color:var(--muted);text-decoration:none;cursor:pointer}
+.lockedSong{opacity:.62}
 .eqrow{display:flex;align-items:center;gap:12px;margin:10px 0}
 .eqrow label{flex:0 0 118px;font-weight:600;font-size:14.5px}
 .eqrow select{flex:1;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;font-size:15px}
@@ -183,12 +183,12 @@ body.tv button:focus{outline:4px solid var(--accent);background:var(--panel2)}
  </div>
  <div id="err" role="status"></div>
  <div class="panel" id="queuePanel" hidden><h3>Playing Next</h3><div id="queueList"></div></div>
- <div class="panel supporter"><h3>Supporter sign in</h3>
+ <details class="supporter" id="supporterBox"><summary>Supporter sign in</summary><div class="supporterBody">
   <p id="supporterState">Locked — demo songs play free. Enter the email and supporter key from your support email to unlock all songs.</p>
   <input id="supporterEmail" type="email" placeholder="Email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false">
   <input id="supporterKey" type="password" placeholder="Supporter key (FM-XXXX-XXXX-XXXX-XXXX)" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false">
-  <div class="rowbtns"><button id="btnSupporterSignIn" class="primary">Sign in and unlock</button><button id="btnSupporterSignOut" hidden>Sign out</button><a href="../support/" target="_blank" rel="noopener">Support FLOGGING MARS</a></div>
- </div>
+  <div class="rowbtns"><button id="btnSupporterSignIn">Sign in and unlock</button><button id="btnSupporterSignOut" hidden>Sign out</button><a href="../support/" target="_blank" rel="noopener">Support FLOGGING MARS</a></div>
+ </div></details>
  <div class="panel"><h3>Sound</h3>
   <div class="eqrow"><label for="eqPreset">EQ</label><select id="eqPreset" aria-label="EQ preset"></select></div>
   <div class="bands" id="eqBands"></div>
@@ -254,7 +254,7 @@ function sessionValid(){try{const s=fmStore.get('session',null);
  return !!(s&&s.h&&s.exp>Date.now()&&fmStore.get('email','')&&fmStore.get('key',''))}catch(e){return false}}
 const canPlay=s=>!!s&&(unlocked||DEMO_NS.has(s.n));
 const identityLabel=()=>unlocked?'Supporter — all songs unlocked':'Locked — demo songs only';
-function paintSupporter(msg){const st=$('#supporterState');if(!st)return;
+function paintSupporter(msg){const st=$('#supporterState');if(!st)return;if(msg){const b=$('#supporterBox');if(b)b.open=true}
  st.textContent=msg||(unlocked?'Supporter unlocked — all songs play on this device.':'Locked — demo songs play free. Enter the email and supporter key from your support email to unlock all songs.');
  const em=$('#supporterEmail');if(em&&!em.value)em.value=fmStore.get('email','');
  $('#btnSupporterSignOut').hidden=!unlocked;$('#btnSupporterSignIn').hidden=unlocked;
