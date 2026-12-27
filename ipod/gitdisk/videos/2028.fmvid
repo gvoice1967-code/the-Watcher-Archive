@@ -1,0 +1,20 @@
+{
+ "n": 2028,
+ "title": "MERI MAKOS MADONNA",
+ "date": "2026-11-16",
+ "dur": 324,
+ "audio": "https://xtools.questloops.com/api/suno/audio/51b18317-0cbc-45ed-9a2a-f75aaf3168d9",
+ "cover": "https://cdn1.suno.ai/image_large_51b18317-0cbc-45ed-9a2a-f75aaf3168d9.jpeg",
+ "suno": "https://suno.com/song/51b18317-0cbc-45ed-9a2a-f75aaf3168d9",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

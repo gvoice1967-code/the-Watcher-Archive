@@ -5,11 +5,17 @@
  "category": "genre",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 214,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 220,
  "rule": "genre_evidence",
  "description": "Genre/style evidence from songs.db + title; multi-membership.",
  "songs": [
+  {
+   "n": 2039,
+   "title": "Christmas Mercy",
+   "date": "2026-12-25",
+   "dur": 357
+  },
   {
    "n": 2023,
    "title": "RebJ26",
@@ -833,6 +839,12 @@
    "dur": 242
   },
   {
+   "n": 2040,
+   "title": "Eternal Flame",
+   "date": "2026-11-20",
+   "dur": 194
+  },
+  {
    "n": 1138,
    "title": "You Finish What You Begin",
    "date": "2026-11-20",
@@ -881,6 +893,12 @@
    "dur": 216
   },
   {
+   "n": 2046,
+   "title": "Mercy Came Running",
+   "date": "2026-11-18",
+   "dur": 318
+  },
+  {
    "n": 620,
    "title": "Holy Spirit in the Manger",
    "date": "2026-11-18",
@@ -899,10 +917,22 @@
    "dur": 186
   },
   {
+   "n": 2042,
+   "title": "How We Love",
+   "date": "2026-11-16",
+   "dur": 286
+  },
+  {
    "n": 55,
    "title": "The Rebel Jesus",
    "date": "2026-11-15",
    "dur": 230
+  },
+  {
+   "n": 2059,
+   "title": "This Christmas Child",
+   "date": "2026-11-14",
+   "dur": 237
   },
   {
    "n": 1061,
@@ -927,6 +957,12 @@
    "title": "Holiness Meets Headstrong",
    "date": "2026-10-29",
    "dur": null
+  },
+  {
+   "n": 2061,
+   "title": "Whispers in the Wind",
+   "date": "2026-10-22",
+   "dur": 223
   },
   {
    "n": 83,

@@ -5,8 +5,8 @@
  "category": "versions",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 68,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 73,
  "rule": "one_version:4",
  "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
@@ -179,6 +179,12 @@
    "dur": 286
   },
   {
+   "n": 2044,
+   "title": "If I Could Grow Wings",
+   "date": "2026-12-16",
+   "dur": 189
+  },
+  {
    "n": 1560,
    "title": "FORGIVEN",
    "date": "2026-12-16",
@@ -317,6 +323,12 @@
    "dur": 200
   },
   {
+   "n": 2046,
+   "title": "Mercy Came Running",
+   "date": "2026-11-18",
+   "dur": 318
+  },
+  {
    "n": 558,
    "title": "We Need a Little Christmas",
    "date": "2026-11-18",
@@ -353,6 +365,24 @@
    "dur": 105
   },
   {
+   "n": 1010,
+   "title": "Eternal Flame",
+   "date": "",
+   "dur": 174
+  },
+  {
+   "n": 1004,
+   "title": "Jingle All the Way",
+   "date": "",
+   "dur": 222
+  },
+  {
+   "n": 1001,
+   "title": "Sleigh Bells",
+   "date": "",
+   "dur": 248
+  },
+  {
    "n": 982,
    "title": "The Rebel Jesus",
    "date": "",
@@ -365,10 +395,10 @@
    "dur": 273
   },
   {
-   "n": 961,
+   "n": 962,
    "title": "This Christmas Child",
    "date": "",
-   "dur": 212
+   "dur": 265
   },
   {
    "n": 944,

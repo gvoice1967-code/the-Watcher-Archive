@@ -5,11 +5,17 @@
  "category": "genre",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 155,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 165,
  "rule": "genre_evidence",
  "description": "Genre/style evidence from songs.db + title; multi-membership.",
  "songs": [
+  {
+   "n": 2039,
+   "title": "Christmas Mercy",
+   "date": "2026-12-25",
+   "dur": 357
+  },
   {
    "n": 2027,
    "title": "gby",
@@ -503,6 +509,36 @@
    "dur": 335
   },
   {
+   "n": 2051,
+   "title": "Peace on Earth",
+   "date": "2026-12-16",
+   "dur": 217
+  },
+  {
+   "n": 2033,
+   "title": "Our House",
+   "date": "2026-12-13",
+   "dur": 225
+  },
+  {
+   "n": 2045,
+   "title": "Life, Not Doctrine",
+   "date": "2026-12-11",
+   "dur": 337
+  },
+  {
+   "n": 2036,
+   "title": "Generations Rise",
+   "date": "2026-12-11",
+   "dur": 259
+  },
+  {
+   "n": 2041,
+   "title": "Every Name in Prayer",
+   "date": "2026-12-10",
+   "dur": 314
+  },
+  {
    "n": 1307,
    "title": "Praise for the Singing",
    "date": "2026-12-06",
@@ -647,6 +683,18 @@
    "dur": 185
   },
   {
+   "n": 2047,
+   "title": "MERCY CAME RUNNING",
+   "date": "2026-11-18",
+   "dur": 360
+  },
+  {
+   "n": 2046,
+   "title": "Mercy Came Running",
+   "date": "2026-11-18",
+   "dur": 318
+  },
+  {
    "n": 608,
    "title": "Christmas Chicks in the Coop",
    "date": "2026-11-18",
@@ -657,6 +705,12 @@
    "title": "Christmas Chicks in the Coop",
    "date": "2026-11-18",
    "dur": 186
+  },
+  {
+   "n": 2043,
+   "title": "I Got a Reason",
+   "date": "2026-11-16",
+   "dur": 347
   },
   {
    "n": 55,
@@ -675,6 +729,12 @@
    "title": "Holiness Meets Headstrong",
    "date": "2026-10-29",
    "dur": null
+  },
+  {
+   "n": 2061,
+   "title": "Whispers in the Wind",
+   "date": "2026-10-22",
+   "dur": 223
   },
   {
    "n": 81,

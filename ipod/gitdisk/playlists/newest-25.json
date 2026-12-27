@@ -5,11 +5,29 @@
  "category": "home",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
+ "updated": "2026-12-27T21:38:51.987146+00:00",
  "count": 25,
  "rule": "newest",
  "description": "Latest 25 by date.",
  "songs": [
+  {
+   "n": 2065,
+   "title": "Christmas Came Through the Line",
+   "date": "2026-12-25",
+   "dur": 275
+  },
+  {
+   "n": 2064,
+   "title": "Christmas Came Through the Line",
+   "date": "2026-12-25",
+   "dur": 270
+  },
+  {
+   "n": 2039,
+   "title": "Christmas Mercy",
+   "date": "2026-12-25",
+   "dur": 357
+  },
   {
    "n": 2027,
    "title": "gby",
@@ -141,24 +159,6 @@
    "title": "Rock You Like A Hurricane",
    "date": "2026-12-22",
    "dur": 199
-  },
-  {
-   "n": 2005,
-   "title": "Holy Ghost, Come On In",
-   "date": "2026-12-22",
-   "dur": 199
-  },
-  {
-   "n": 2004,
-   "title": "Holy Ghost, Come On In",
-   "date": "2026-12-22",
-   "dur": 199
-  },
-  {
-   "n": 2003,
-   "title": "Holy Ghost, Come On In",
-   "date": "2026-12-22",
-   "dur": 289
   }
  ]
 }

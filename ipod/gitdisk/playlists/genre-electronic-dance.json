@@ -5,11 +5,17 @@
  "category": "genre",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 149,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 158,
  "rule": "genre_evidence",
  "description": "Genre/style evidence from songs.db + title; multi-membership.",
  "songs": [
+  {
+   "n": 2039,
+   "title": "Christmas Mercy",
+   "date": "2026-12-25",
+   "dur": 357
+  },
   {
    "n": 2025,
    "title": "Wonderful Christmastime",
@@ -365,6 +371,18 @@
    "dur": 251
   },
   {
+   "n": 2044,
+   "title": "If I Could Grow Wings",
+   "date": "2026-12-16",
+   "dur": 189
+  },
+  {
+   "n": 2058,
+   "title": "The Clucking Dance 2 (Remastered)",
+   "date": "2026-12-14",
+   "dur": 261
+  },
+  {
    "n": 1290,
    "title": "One Night in December",
    "date": "2026-12-05",
@@ -599,6 +617,12 @@
    "dur": 263
   },
   {
+   "n": 2040,
+   "title": "Eternal Flame",
+   "date": "2026-11-20",
+   "dur": 194
+  },
+  {
    "n": 1136,
    "title": "Music of the Primes",
    "date": "2026-11-20",
@@ -635,10 +659,40 @@
    "dur": 317
   },
   {
+   "n": 2037,
+   "title": "Celebrate the King",
+   "date": "2026-11-17",
+   "dur": 250
+  },
+  {
+   "n": 2043,
+   "title": "I Got a Reason",
+   "date": "2026-11-16",
+   "dur": 347
+  },
+  {
+   "n": 2042,
+   "title": "How We Love",
+   "date": "2026-11-16",
+   "dur": 286
+  },
+  {
+   "n": 2028,
+   "title": "MERI MAKOS MADONNA",
+   "date": "2026-11-16",
+   "dur": 324
+  },
+  {
    "n": 1071,
    "title": "Crown of the Unwritten",
    "date": "2026-11-11",
    "dur": 368
+  },
+  {
+   "n": 2061,
+   "title": "Whispers in the Wind",
+   "date": "2026-10-22",
+   "dur": 223
   },
   {
    "n": 87,

@@ -5,8 +5,8 @@
  "category": "versions",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 27,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 28,
  "rule": "one_version:6",
  "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
@@ -137,6 +137,12 @@
    "dur": null
   },
   {
+   "n": 997,
+   "title": "Jingle All the Way",
+   "date": "",
+   "dur": 222
+  },
+  {
    "n": 980,
    "title": "The Rebel Jesus",
    "date": "",
@@ -149,10 +155,10 @@
    "dur": 257
   },
   {
-   "n": 959,
+   "n": 960,
    "title": "This Christmas Child",
    "date": "",
-   "dur": 260
+   "dur": 225
   },
   {
    "n": 942,

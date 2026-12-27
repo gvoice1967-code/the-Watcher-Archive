@@ -1,0 +1,20 @@
+{
+ "n": 2039,
+ "title": "Christmas Mercy",
+ "date": "2026-12-25",
+ "dur": 357,
+ "audio": "https://xtools.questloops.com/api/suno/audio/9be69bf6-af05-48ad-a332-7eea5b8b8672",
+ "cover": "https://cdn2.suno.ai/image_large_9be69bf6-af05-48ad-a332-7eea5b8b8672.jpeg",
+ "suno": "https://suno.com/song/9be69bf6-af05-48ad-a332-7eea5b8b8672",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

@@ -5,11 +5,17 @@
  "category": "mood",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 312,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 333,
  "rule": "mood_evidence",
  "description": "Mood evidence from title/style/lyrics; multi-membership.",
  "songs": [
+  {
+   "n": 2039,
+   "title": "Christmas Mercy",
+   "date": "2026-12-25",
+   "dur": 357
+  },
   {
    "n": 2027,
    "title": "gby",
@@ -1169,6 +1175,12 @@
    "dur": 252
   },
   {
+   "n": 2063,
+   "title": "Worship Is Released",
+   "date": "2026-12-16",
+   "dur": 268
+  },
+  {
    "n": 1561,
    "title": "FORGIVEN",
    "date": "2026-12-16",
@@ -1223,6 +1235,36 @@
    "dur": 271
   },
   {
+   "n": 2033,
+   "title": "Our House",
+   "date": "2026-12-13",
+   "dur": 225
+  },
+  {
+   "n": 2045,
+   "title": "Life, Not Doctrine",
+   "date": "2026-12-11",
+   "dur": 337
+  },
+  {
+   "n": 2036,
+   "title": "Generations Rise",
+   "date": "2026-12-11",
+   "dur": 259
+  },
+  {
+   "n": 2048,
+   "title": "Most Highly Favored Lady",
+   "date": "2026-12-10",
+   "dur": 182
+  },
+  {
+   "n": 2041,
+   "title": "Every Name in Prayer",
+   "date": "2026-12-10",
+   "dur": 314
+  },
+  {
    "n": 1290,
    "title": "One Night in December",
    "date": "2026-12-05",
@@ -1257,6 +1299,12 @@
    "title": "The Lights came up",
    "date": "2026-12-03",
    "dur": 230
+  },
+  {
+   "n": 2038,
+   "title": "Christ the Lord",
+   "date": "2026-11-30",
+   "dur": 249
   },
   {
    "n": 1197,
@@ -1301,10 +1349,22 @@
    "dur": 238
   },
   {
+   "n": 2049,
+   "title": "Mr. Scrooge",
+   "date": "2026-11-27",
+   "dur": 297
+  },
+  {
    "n": 1173,
    "title": "Mr. Scrooge",
    "date": "2026-11-27",
    "dur": 298
+  },
+  {
+   "n": 2056,
+   "title": "That night",
+   "date": "2026-11-26",
+   "dur": 205
   },
   {
    "n": 1157,
@@ -1457,6 +1517,12 @@
    "dur": 267
   },
   {
+   "n": 2031,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 217
+  },
+  {
    "n": 1138,
    "title": "You Finish What You Begin",
    "date": "2026-11-20",
@@ -1499,6 +1565,24 @@
    "dur": 216
   },
   {
+   "n": 2052,
+   "title": "Refuge and Strength",
+   "date": "2026-11-18",
+   "dur": 269
+  },
+  {
+   "n": 2047,
+   "title": "MERCY CAME RUNNING",
+   "date": "2026-11-18",
+   "dur": 360
+  },
+  {
+   "n": 2046,
+   "title": "Mercy Came Running",
+   "date": "2026-11-18",
+   "dur": 318
+  },
+  {
    "n": 620,
    "title": "Holy Spirit in the Manger",
    "date": "2026-11-18",
@@ -1509,6 +1593,12 @@
    "title": "Used Them All",
    "date": "2026-11-18",
    "dur": 317
+  },
+  {
+   "n": 2037,
+   "title": "Celebrate the King",
+   "date": "2026-11-17",
+   "dur": 250
   },
   {
    "n": 682,
@@ -1523,6 +1613,18 @@
    "dur": 249
   },
   {
+   "n": 2042,
+   "title": "How We Love",
+   "date": "2026-11-16",
+   "dur": 286
+  },
+  {
+   "n": 2028,
+   "title": "MERI MAKOS MADONNA",
+   "date": "2026-11-16",
+   "dur": 324
+  },
+  {
    "n": 1057,
    "title": "This Is The Day",
    "date": "2026-11-15",
@@ -1533,6 +1635,18 @@
    "title": "The Rebel Jesus",
    "date": "2026-11-15",
    "dur": 230
+  },
+  {
+   "n": 2060,
+   "title": "Very Mary Christmas",
+   "date": "2026-11-14",
+   "dur": 298
+  },
+  {
+   "n": 2032,
+   "title": "Are You Chasing Colored Balloons, Drifting Out of Sight?",
+   "date": "2026-11-14",
+   "dur": 305
   },
   {
    "n": 1063,
@@ -1563,6 +1677,18 @@
    "title": "Holiness Meets Headstrong",
    "date": "2026-10-29",
    "dur": null
+  },
+  {
+   "n": 2057,
+   "title": "That's All I Wanted",
+   "date": "2026-10-25",
+   "dur": 250
+  },
+  {
+   "n": 2061,
+   "title": "Whispers in the Wind",
+   "date": "2026-10-22",
+   "dur": 223
   },
   {
    "n": 82,

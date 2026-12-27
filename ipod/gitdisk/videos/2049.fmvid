@@ -1,0 +1,20 @@
+{
+ "n": 2049,
+ "title": "Mr. Scrooge",
+ "date": "2026-11-27",
+ "dur": 297,
+ "audio": "https://xtools.questloops.com/api/suno/audio/7b7e125b-e86d-4962-8a3a-27716da820df",
+ "cover": "https://cdn1.suno.ai/image_large_7b7e125b-e86d-4962-8a3a-27716da820df.jpeg",
+ "suno": "https://suno.com/song/7b7e125b-e86d-4962-8a3a-27716da820df",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

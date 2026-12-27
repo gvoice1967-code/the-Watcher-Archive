@@ -1,0 +1,20 @@
+{
+ "n": 2062,
+ "title": "Without love",
+ "date": "2026-11-27",
+ "dur": 117,
+ "audio": "https://xtools.questloops.com/api/suno/audio/b96930fd-6e61-4625-9e54-25ffddcde624",
+ "cover": "https://cdn1.suno.ai/image_large_b96930fd-6e61-4625-9e54-25ffddcde624.jpeg",
+ "suno": "https://suno.com/song/b96930fd-6e61-4625-9e54-25ffddcde624",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

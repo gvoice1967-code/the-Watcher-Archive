@@ -5,8 +5,8 @@
  "category": "genre",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 148,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 158,
  "rule": "genre_evidence",
  "description": "Genre/style evidence from songs.db + title; multi-membership.",
  "songs": [
@@ -221,6 +221,24 @@
    "dur": 362
   },
   {
+   "n": 2063,
+   "title": "Worship Is Released",
+   "date": "2026-12-16",
+   "dur": 268
+  },
+  {
+   "n": 2051,
+   "title": "Peace on Earth",
+   "date": "2026-12-16",
+   "dur": 217
+  },
+  {
+   "n": 2055,
+   "title": "Sugar Shark",
+   "date": "2026-12-09",
+   "dur": 172
+  },
+  {
    "n": 1307,
    "title": "Praise for the Singing",
    "date": "2026-12-06",
@@ -273,6 +291,18 @@
    "title": "Isn't It Good Norwegian (Remastered)",
    "date": "2026-12-03",
    "dur": 124
+  },
+  {
+   "n": 2038,
+   "title": "Christ the Lord",
+   "date": "2026-11-30",
+   "dur": 249
+  },
+  {
+   "n": 2049,
+   "title": "Mr. Scrooge",
+   "date": "2026-11-27",
+   "dur": 297
   },
   {
    "n": 1173,
@@ -413,10 +443,34 @@
    "dur": 232
   },
   {
+   "n": 2043,
+   "title": "I Got a Reason",
+   "date": "2026-11-16",
+   "dur": 347
+  },
+  {
+   "n": 2042,
+   "title": "How We Love",
+   "date": "2026-11-16",
+   "dur": 286
+  },
+  {
+   "n": 2028,
+   "title": "MERI MAKOS MADONNA",
+   "date": "2026-11-16",
+   "dur": 324
+  },
+  {
    "n": 1057,
    "title": "This Is The Day",
    "date": "2026-11-15",
    "dur": 195
+  },
+  {
+   "n": 2060,
+   "title": "Very Mary Christmas",
+   "date": "2026-11-14",
+   "dur": 298
   },
   {
    "n": 1063,
@@ -453,6 +507,12 @@
    "title": "Bumbulls Bounce",
    "date": "2026-11-12",
    "dur": 215
+  },
+  {
+   "n": 2057,
+   "title": "That's All I Wanted",
+   "date": "2026-10-25",
+   "dur": 250
   },
   {
    "n": 84,

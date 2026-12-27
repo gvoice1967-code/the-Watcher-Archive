@@ -1,0 +1,20 @@
+{
+ "n": 2058,
+ "title": "The Clucking Dance 2 (Remastered)",
+ "date": "2026-12-14",
+ "dur": 261,
+ "audio": "https://xtools.questloops.com/api/suno/audio/74d4fa7e-3113-48ec-bb9a-e549cbc72fb7",
+ "cover": "https://cdn1.suno.ai/image_large_74d4fa7e-3113-48ec-bb9a-e549cbc72fb7.jpeg",
+ "suno": "https://suno.com/song/74d4fa7e-3113-48ec-bb9a-e549cbc72fb7",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

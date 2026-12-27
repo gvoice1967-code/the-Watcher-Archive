@@ -1,0 +1,20 @@
+{
+ "n": 2044,
+ "title": "If I Could Grow Wings",
+ "date": "2026-12-16",
+ "dur": 189,
+ "audio": "https://xtools.questloops.com/api/suno/audio/21ad7814-781b-4561-b9e2-784250b8af56",
+ "cover": "https://cdn1.suno.ai/image_large_21ad7814-781b-4561-b9e2-784250b8af56.jpeg",
+ "suno": "https://suno.com/song/21ad7814-781b-4561-b9e2-784250b8af56",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

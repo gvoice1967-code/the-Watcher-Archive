@@ -1,0 +1,20 @@
+{
+ "n": 2050,
+ "title": "Paper Moon 3",
+ "date": "2026-11-27",
+ "dur": 270,
+ "audio": "https://xtools.questloops.com/api/suno/audio/1195b05e-9eea-4e7e-9a14-f9ba21be3718",
+ "cover": "https://cdn1.suno.ai/image_large_1195b05e-9eea-4e7e-9a14-f9ba21be3718.jpeg",
+ "suno": "https://suno.com/song/1195b05e-9eea-4e7e-9a14-f9ba21be3718",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

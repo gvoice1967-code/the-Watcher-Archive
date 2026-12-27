@@ -5,11 +5,17 @@
  "category": "versions",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 199,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 202,
  "rule": "one_version:2",
  "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
+  {
+   "n": 2064,
+   "title": "Christmas Came Through the Line",
+   "date": "2026-12-25",
+   "dur": 270
+  },
   {
    "n": 2026,
    "title": "gby",
@@ -119,10 +125,10 @@
    "dur": 254
   },
   {
-   "n": 1943,
+   "n": 1944,
    "title": "Christmas Mercy",
    "date": "2026-12-21",
-   "dur": 238
+   "dur": 240
   },
   {
    "n": 1941,
@@ -689,6 +695,12 @@
    "dur": 315
   },
   {
+   "n": 2034,
+   "title": "The Air That I Breathe",
+   "date": "2026-12-09",
+   "dur": 161
+  },
+  {
    "n": 1313,
    "title": "The Yellow Rose of Texas",
    "date": "2026-12-07",
@@ -785,10 +797,16 @@
    "dur": 292
   },
   {
-   "n": 1195,
+   "n": 1196,
    "title": "Christ the Lord",
    "date": "2026-11-30",
-   "dur": 226
+   "dur": 220
+  },
+  {
+   "n": 1173,
+   "title": "Mr. Scrooge",
+   "date": "2026-11-27",
+   "dur": 298
   },
   {
    "n": 1156,
@@ -855,6 +873,18 @@
    "title": "Hunting Turkeys at the Walmart",
    "date": "2026-11-24",
    "dur": 267
+  },
+  {
+   "n": 2030,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 259
+  },
+  {
+   "n": 2053,
+   "title": "Sleigh Bells",
+   "date": "2026-11-21",
+   "dur": 247
   },
   {
    "n": 1137,
@@ -1049,10 +1079,10 @@
    "dur": 15
   },
   {
-   "n": 1150,
+   "n": 1151,
    "title": "Celebrate the King (early) (Cover)",
    "date": "2025-11-27",
-   "dur": 300
+   "dur": 282
   },
   {
    "n": 1148,
@@ -1085,28 +1115,16 @@
    "dur": 233
   },
   {
-   "n": 1011,
+   "n": 1012,
    "title": "Eternal Flame",
    "date": "",
-   "dur": 239
-  },
-  {
-   "n": 1001,
-   "title": "Sleigh Bells",
-   "date": "",
-   "dur": 248
+   "dur": 245
   },
   {
    "n": 999,
    "title": "I Am He",
    "date": "",
    "dur": 112
-  },
-  {
-   "n": 998,
-   "title": "Jingle All the Way",
-   "date": "",
-   "dur": 202
   },
   {
    "n": 995,
@@ -1145,10 +1163,10 @@
    "dur": 256
   },
   {
-   "n": 963,
+   "n": 964,
    "title": "This Christmas Child",
    "date": "",
-   "dur": 259
+   "dur": 314
   },
   {
    "n": 946,

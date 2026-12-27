@@ -1,0 +1,20 @@
+{
+ "n": 2045,
+ "title": "Life, Not Doctrine",
+ "date": "2026-12-11",
+ "dur": 337,
+ "audio": "https://xtools.questloops.com/api/suno/audio/cfdf2b8f-968a-47a4-b08d-3e7feec3b224",
+ "cover": "https://cdn1.suno.ai/video_upload_55c316e7-ea72-4c89-bf4b-98a60fed4310_video_upload_55c316e7-ea72-4c89-bf4b-98a60fed4310_cover_snapshot_0s_1796947786_image.jpeg",
+ "suno": "https://suno.com/song/cfdf2b8f-968a-47a4-b08d-3e7feec3b224",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

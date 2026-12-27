@@ -5,11 +5,17 @@
  "category": "mood",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 265,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 284,
  "rule": "mood_evidence",
  "description": "Mood evidence from title/style/lyrics; multi-membership.",
  "songs": [
+  {
+   "n": 2039,
+   "title": "Christmas Mercy",
+   "date": "2026-12-25",
+   "dur": 357
+  },
   {
    "n": 2023,
    "title": "RebJ26",
@@ -821,6 +827,30 @@
    "dur": 252
   },
   {
+   "n": 2051,
+   "title": "Peace on Earth",
+   "date": "2026-12-16",
+   "dur": 217
+  },
+  {
+   "n": 2044,
+   "title": "If I Could Grow Wings",
+   "date": "2026-12-16",
+   "dur": 189
+  },
+  {
+   "n": 2058,
+   "title": "The Clucking Dance 2 (Remastered)",
+   "date": "2026-12-14",
+   "dur": 261
+  },
+  {
+   "n": 2055,
+   "title": "Sugar Shark",
+   "date": "2026-12-09",
+   "dur": 172
+  },
+  {
    "n": 1306,
    "title": "Christmas Time in the Glass",
    "date": "2026-12-07",
@@ -989,6 +1019,12 @@
    "dur": 250
   },
   {
+   "n": 2038,
+   "title": "Christ the Lord",
+   "date": "2026-11-30",
+   "dur": 249
+  },
+  {
    "n": 1191,
    "title": "State of Confusion",
    "date": "2026-11-29",
@@ -1005,6 +1041,12 @@
    "title": "Christmas Lights",
    "date": "2026-11-29",
    "dur": 238
+  },
+  {
+   "n": 2049,
+   "title": "Mr. Scrooge",
+   "date": "2026-11-27",
+   "dur": 297
   },
   {
    "n": 1173,
@@ -1193,10 +1235,34 @@
    "dur": 232
   },
   {
+   "n": 2030,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 259
+  },
+  {
+   "n": 2029,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 302
+  },
+  {
+   "n": 2053,
+   "title": "Sleigh Bells",
+   "date": "2026-11-21",
+   "dur": 247
+  },
+  {
    "n": 1096,
    "title": "Global Disclosure Project",
    "date": "2026-11-21",
    "dur": 242
+  },
+  {
+   "n": 2040,
+   "title": "Eternal Flame",
+   "date": "2026-11-20",
+   "dur": 194
   },
   {
    "n": 1138,
@@ -1235,6 +1301,24 @@
    "dur": 216
   },
   {
+   "n": 2052,
+   "title": "Refuge and Strength",
+   "date": "2026-11-18",
+   "dur": 269
+  },
+  {
+   "n": 2047,
+   "title": "MERCY CAME RUNNING",
+   "date": "2026-11-18",
+   "dur": 360
+  },
+  {
+   "n": 2046,
+   "title": "Mercy Came Running",
+   "date": "2026-11-18",
+   "dur": 318
+  },
+  {
    "n": 608,
    "title": "Christmas Chicks in the Coop",
    "date": "2026-11-18",
@@ -1265,6 +1349,30 @@
    "dur": 249
   },
   {
+   "n": 2043,
+   "title": "I Got a Reason",
+   "date": "2026-11-16",
+   "dur": 347
+  },
+  {
+   "n": 2042,
+   "title": "How We Love",
+   "date": "2026-11-16",
+   "dur": 286
+  },
+  {
+   "n": 2028,
+   "title": "MERI MAKOS MADONNA",
+   "date": "2026-11-16",
+   "dur": 324
+  },
+  {
+   "n": 2032,
+   "title": "Are You Chasing Colored Balloons, Drifting Out of Sight?",
+   "date": "2026-11-14",
+   "dur": 305
+  },
+  {
    "n": 1061,
    "title": "reemember",
    "date": "2026-11-13",
@@ -1287,6 +1395,12 @@
    "title": "Holiness Meets Headstrong",
    "date": "2026-10-29",
    "dur": null
+  },
+  {
+   "n": 2061,
+   "title": "Whispers in the Wind",
+   "date": "2026-10-22",
+   "dur": 223
   },
   {
    "n": 83,

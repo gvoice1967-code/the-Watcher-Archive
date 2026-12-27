@@ -1,0 +1,20 @@
+{
+ "n": 2041,
+ "title": "Every Name in Prayer",
+ "date": "2026-12-10",
+ "dur": 314,
+ "audio": "https://xtools.questloops.com/api/suno/audio/b1ad3b5e-b72c-4265-9f0f-433cfd18cac3",
+ "cover": "https://cdn1.suno.ai/image_large_b1ad3b5e-b72c-4265-9f0f-433cfd18cac3.jpeg",
+ "suno": "https://suno.com/song/b1ad3b5e-b72c-4265-9f0f-433cfd18cac3",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

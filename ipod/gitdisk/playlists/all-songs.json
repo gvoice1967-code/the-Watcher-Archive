@@ -5,11 +5,29 @@
  "category": "library",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 1005,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 1043,
  "rule": "all",
  "description": "Sortable complete catalog: newest, oldest, title A-Z/Z-A, duration.",
  "songs": [
+  {
+   "n": 2065,
+   "title": "Christmas Came Through the Line",
+   "date": "2026-12-25",
+   "dur": 275
+  },
+  {
+   "n": 2064,
+   "title": "Christmas Came Through the Line",
+   "date": "2026-12-25",
+   "dur": 270
+  },
+  {
+   "n": 2039,
+   "title": "Christmas Mercy",
+   "date": "2026-12-25",
+   "dur": 357
+  },
   {
    "n": 2027,
    "title": "gby",
@@ -2741,6 +2759,24 @@
    "dur": 292
   },
   {
+   "n": 2063,
+   "title": "Worship Is Released",
+   "date": "2026-12-16",
+   "dur": 268
+  },
+  {
+   "n": 2051,
+   "title": "Peace on Earth",
+   "date": "2026-12-16",
+   "dur": 217
+  },
+  {
+   "n": 2044,
+   "title": "If I Could Grow Wings",
+   "date": "2026-12-16",
+   "dur": 189
+  },
+  {
    "n": 1561,
    "title": "FORGIVEN",
    "date": "2026-12-16",
@@ -3215,6 +3251,60 @@
    "dur": 271
   },
   {
+   "n": 2058,
+   "title": "The Clucking Dance 2 (Remastered)",
+   "date": "2026-12-14",
+   "dur": 261
+  },
+  {
+   "n": 2033,
+   "title": "Our House",
+   "date": "2026-12-13",
+   "dur": 225
+  },
+  {
+   "n": 2045,
+   "title": "Life, Not Doctrine",
+   "date": "2026-12-11",
+   "dur": 337
+  },
+  {
+   "n": 2036,
+   "title": "Generations Rise",
+   "date": "2026-12-11",
+   "dur": 259
+  },
+  {
+   "n": 2048,
+   "title": "Most Highly Favored Lady",
+   "date": "2026-12-10",
+   "dur": 182
+  },
+  {
+   "n": 2041,
+   "title": "Every Name in Prayer",
+   "date": "2026-12-10",
+   "dur": 314
+  },
+  {
+   "n": 2055,
+   "title": "Sugar Shark",
+   "date": "2026-12-09",
+   "dur": 172
+  },
+  {
+   "n": 2035,
+   "title": "The Air That I Breathe",
+   "date": "2026-12-09",
+   "dur": 210
+  },
+  {
+   "n": 2034,
+   "title": "The Air That I Breathe",
+   "date": "2026-12-09",
+   "dur": 161
+  },
+  {
    "n": 1314,
    "title": "The Yellow Rose of Texas",
    "date": "2026-12-07",
@@ -3605,6 +3695,12 @@
    "dur": 297
   },
   {
+   "n": 2038,
+   "title": "Christ the Lord",
+   "date": "2026-11-30",
+   "dur": 249
+  },
+  {
    "n": 1198,
    "title": "Bless It",
    "date": "2026-11-30",
@@ -3659,10 +3755,34 @@
    "dur": 238
   },
   {
+   "n": 2062,
+   "title": "Without love",
+   "date": "2026-11-27",
+   "dur": 117
+  },
+  {
+   "n": 2050,
+   "title": "Paper Moon 3",
+   "date": "2026-11-27",
+   "dur": 270
+  },
+  {
+   "n": 2049,
+   "title": "Mr. Scrooge",
+   "date": "2026-11-27",
+   "dur": 297
+  },
+  {
    "n": 1173,
    "title": "Mr. Scrooge",
    "date": "2026-11-27",
    "dur": 298
+  },
+  {
+   "n": 2056,
+   "title": "That night",
+   "date": "2026-11-26",
+   "dur": 205
   },
   {
    "n": 1157,
@@ -3923,6 +4043,36 @@
    "dur": 232
   },
   {
+   "n": 2031,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 217
+  },
+  {
+   "n": 2030,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 259
+  },
+  {
+   "n": 2029,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 302
+  },
+  {
+   "n": 2054,
+   "title": "Sleigh Bells (Remastered)",
+   "date": "2026-11-21",
+   "dur": 247
+  },
+  {
+   "n": 2053,
+   "title": "Sleigh Bells",
+   "date": "2026-11-21",
+   "dur": 247
+  },
+  {
    "n": 1096,
    "title": "Global Disclosure Project",
    "date": "2026-11-21",
@@ -3933,6 +4083,12 @@
    "title": "reemember",
    "date": "2026-11-21",
    "dur": 242
+  },
+  {
+   "n": 2040,
+   "title": "Eternal Flame",
+   "date": "2026-11-20",
+   "dur": 194
   },
   {
    "n": 1138,
@@ -3995,6 +4151,24 @@
    "dur": 216
   },
   {
+   "n": 2052,
+   "title": "Refuge and Strength",
+   "date": "2026-11-18",
+   "dur": 269
+  },
+  {
+   "n": 2047,
+   "title": "MERCY CAME RUNNING",
+   "date": "2026-11-18",
+   "dur": 360
+  },
+  {
+   "n": 2046,
+   "title": "Mercy Came Running",
+   "date": "2026-11-18",
+   "dur": 318
+  },
+  {
    "n": 620,
    "title": "Holy Spirit in the Manger",
    "date": "2026-11-18",
@@ -4025,6 +4199,12 @@
    "dur": 164
   },
   {
+   "n": 2037,
+   "title": "Celebrate the King",
+   "date": "2026-11-17",
+   "dur": 250
+  },
+  {
    "n": 682,
    "title": "Nativity (Kenya)",
    "date": "2026-11-17",
@@ -4035,6 +4215,24 @@
    "title": "Nativity (Kenya)",
    "date": "2026-11-17",
    "dur": 249
+  },
+  {
+   "n": 2043,
+   "title": "I Got a Reason",
+   "date": "2026-11-16",
+   "dur": 347
+  },
+  {
+   "n": 2042,
+   "title": "How We Love",
+   "date": "2026-11-16",
+   "dur": 286
+  },
+  {
+   "n": 2028,
+   "title": "MERI MAKOS MADONNA",
+   "date": "2026-11-16",
+   "dur": 324
   },
   {
    "n": 1057,
@@ -4065,6 +4263,24 @@
    "title": "The Rebel Jesus",
    "date": "2026-11-15",
    "dur": 230
+  },
+  {
+   "n": 2060,
+   "title": "Very Mary Christmas",
+   "date": "2026-11-14",
+   "dur": 298
+  },
+  {
+   "n": 2059,
+   "title": "This Christmas Child",
+   "date": "2026-11-14",
+   "dur": 237
+  },
+  {
+   "n": 2032,
+   "title": "Are You Chasing Colored Balloons, Drifting Out of Sight?",
+   "date": "2026-11-14",
+   "dur": 305
   },
   {
    "n": 1063,
@@ -4191,6 +4407,18 @@
    "title": "Tune Me Like a Piano",
    "date": "2026-10-29",
    "dur": null
+  },
+  {
+   "n": 2057,
+   "title": "That's All I Wanted",
+   "date": "2026-10-25",
+   "dur": 250
+  },
+  {
+   "n": 2061,
+   "title": "Whispers in the Wind",
+   "date": "2026-10-22",
+   "dur": 223
   },
   {
    "n": 81,

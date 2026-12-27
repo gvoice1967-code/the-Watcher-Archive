@@ -5,8 +5,8 @@
  "category": "genre",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 274,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 299,
  "rule": "genre_evidence",
  "description": "Genre/style evidence from songs.db + title; multi-membership.",
  "songs": [
@@ -713,6 +713,66 @@
    "dur": 252
   },
   {
+   "n": 2063,
+   "title": "Worship Is Released",
+   "date": "2026-12-16",
+   "dur": 268
+  },
+  {
+   "n": 2051,
+   "title": "Peace on Earth",
+   "date": "2026-12-16",
+   "dur": 217
+  },
+  {
+   "n": 2058,
+   "title": "The Clucking Dance 2 (Remastered)",
+   "date": "2026-12-14",
+   "dur": 261
+  },
+  {
+   "n": 2033,
+   "title": "Our House",
+   "date": "2026-12-13",
+   "dur": 225
+  },
+  {
+   "n": 2045,
+   "title": "Life, Not Doctrine",
+   "date": "2026-12-11",
+   "dur": 337
+  },
+  {
+   "n": 2036,
+   "title": "Generations Rise",
+   "date": "2026-12-11",
+   "dur": 259
+  },
+  {
+   "n": 2048,
+   "title": "Most Highly Favored Lady",
+   "date": "2026-12-10",
+   "dur": 182
+  },
+  {
+   "n": 2055,
+   "title": "Sugar Shark",
+   "date": "2026-12-09",
+   "dur": 172
+  },
+  {
+   "n": 2035,
+   "title": "The Air That I Breathe",
+   "date": "2026-12-09",
+   "dur": 210
+  },
+  {
+   "n": 2034,
+   "title": "The Air That I Breathe",
+   "date": "2026-12-09",
+   "dur": 161
+  },
+  {
    "n": 1314,
    "title": "The Yellow Rose of Texas",
    "date": "2026-12-07",
@@ -1001,6 +1061,12 @@
    "dur": 297
   },
   {
+   "n": 2038,
+   "title": "Christ the Lord",
+   "date": "2026-11-30",
+   "dur": 249
+  },
+  {
    "n": 1197,
    "title": "Let Us Adore Him",
    "date": "2026-11-30",
@@ -1037,10 +1103,22 @@
    "dur": 238
   },
   {
+   "n": 2049,
+   "title": "Mr. Scrooge",
+   "date": "2026-11-27",
+   "dur": 297
+  },
+  {
    "n": 1173,
    "title": "Mr. Scrooge",
    "date": "2026-11-27",
    "dur": 298
+  },
+  {
+   "n": 2056,
+   "title": "That night",
+   "date": "2026-11-26",
+   "dur": 205
   },
   {
    "n": 1142,
@@ -1253,6 +1331,30 @@
    "dur": 232
   },
   {
+   "n": 2030,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 259
+  },
+  {
+   "n": 2029,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 302
+  },
+  {
+   "n": 2054,
+   "title": "Sleigh Bells (Remastered)",
+   "date": "2026-11-21",
+   "dur": 247
+  },
+  {
+   "n": 2053,
+   "title": "Sleigh Bells",
+   "date": "2026-11-21",
+   "dur": 247
+  },
+  {
    "n": 1096,
    "title": "Global Disclosure Project",
    "date": "2026-11-21",
@@ -1263,6 +1365,12 @@
    "title": "reemember",
    "date": "2026-11-21",
    "dur": 242
+  },
+  {
+   "n": 2040,
+   "title": "Eternal Flame",
+   "date": "2026-11-20",
+   "dur": 194
   },
   {
    "n": 1138,
@@ -1301,6 +1409,12 @@
    "dur": 160
   },
   {
+   "n": 2052,
+   "title": "Refuge and Strength",
+   "date": "2026-11-18",
+   "dur": 269
+  },
+  {
    "n": 608,
    "title": "Christmas Chicks in the Coop",
    "date": "2026-11-18",
@@ -1319,10 +1433,40 @@
    "dur": 317
   },
   {
+   "n": 2037,
+   "title": "Celebrate the King",
+   "date": "2026-11-17",
+   "dur": 250
+  },
+  {
+   "n": 2043,
+   "title": "I Got a Reason",
+   "date": "2026-11-16",
+   "dur": 347
+  },
+  {
+   "n": 2042,
+   "title": "How We Love",
+   "date": "2026-11-16",
+   "dur": 286
+  },
+  {
+   "n": 2028,
+   "title": "MERI MAKOS MADONNA",
+   "date": "2026-11-16",
+   "dur": 324
+  },
+  {
    "n": 1057,
    "title": "This Is The Day",
    "date": "2026-11-15",
    "dur": 195
+  },
+  {
+   "n": 2060,
+   "title": "Very Mary Christmas",
+   "date": "2026-11-14",
+   "dur": 298
   },
   {
    "n": 1063,
@@ -1359,6 +1503,12 @@
    "title": "Bumbulls Bounce",
    "date": "2026-11-12",
    "dur": 215
+  },
+  {
+   "n": 2061,
+   "title": "Whispers in the Wind",
+   "date": "2026-10-22",
+   "dur": 223
   },
   {
    "n": 85,

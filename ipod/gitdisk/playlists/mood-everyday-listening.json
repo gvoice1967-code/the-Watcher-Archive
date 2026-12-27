@@ -5,8 +5,8 @@
  "category": "mood",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 127,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 128,
  "rule": "mood_fallback",
  "description": "No stronger mood evidence yet; every song reachable.",
  "songs": [
@@ -423,6 +423,12 @@
    "title": "Paradise Without the Love",
    "date": "2026-11-25",
    "dur": 188
+  },
+  {
+   "n": 2054,
+   "title": "Sleigh Bells (Remastered)",
+   "date": "2026-11-21",
+   "dur": 247
   },
   {
    "n": 89,

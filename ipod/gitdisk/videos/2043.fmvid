@@ -1,0 +1,20 @@
+{
+ "n": 2043,
+ "title": "I Got a Reason",
+ "date": "2026-11-16",
+ "dur": 347,
+ "audio": "https://xtools.questloops.com/api/suno/audio/367ce9ab-ebf0-47e2-89ff-7458c13ac898",
+ "cover": "https://cdn1.suno.ai/image_large_367ce9ab-ebf0-47e2-89ff-7458c13ac898.jpeg",
+ "suno": "https://suno.com/song/367ce9ab-ebf0-47e2-89ff-7458c13ac898",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

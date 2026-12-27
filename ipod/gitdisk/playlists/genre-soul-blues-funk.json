@@ -5,11 +5,17 @@
  "category": "genre",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 249,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 270,
  "rule": "genre_evidence",
  "description": "Genre/style evidence from songs.db + title; multi-membership.",
  "songs": [
+  {
+   "n": 2039,
+   "title": "Christmas Mercy",
+   "date": "2026-12-25",
+   "dur": 357
+  },
   {
    "n": 2019,
    "title": "Come Home Anyway",
@@ -839,6 +845,48 @@
    "dur": 252
   },
   {
+   "n": 2063,
+   "title": "Worship Is Released",
+   "date": "2026-12-16",
+   "dur": 268
+  },
+  {
+   "n": 2051,
+   "title": "Peace on Earth",
+   "date": "2026-12-16",
+   "dur": 217
+  },
+  {
+   "n": 2058,
+   "title": "The Clucking Dance 2 (Remastered)",
+   "date": "2026-12-14",
+   "dur": 261
+  },
+  {
+   "n": 2033,
+   "title": "Our House",
+   "date": "2026-12-13",
+   "dur": 225
+  },
+  {
+   "n": 2045,
+   "title": "Life, Not Doctrine",
+   "date": "2026-12-11",
+   "dur": 337
+  },
+  {
+   "n": 2035,
+   "title": "The Air That I Breathe",
+   "date": "2026-12-09",
+   "dur": 210
+  },
+  {
+   "n": 2034,
+   "title": "The Air That I Breathe",
+   "date": "2026-12-09",
+   "dur": 161
+  },
+  {
    "n": 1314,
    "title": "The Yellow Rose of Texas",
    "date": "2026-12-07",
@@ -1139,6 +1187,24 @@
    "dur": 225
   },
   {
+   "n": 2062,
+   "title": "Without love",
+   "date": "2026-11-27",
+   "dur": 117
+  },
+  {
+   "n": 2050,
+   "title": "Paper Moon 3",
+   "date": "2026-11-27",
+   "dur": 270
+  },
+  {
+   "n": 2056,
+   "title": "That night",
+   "date": "2026-11-26",
+   "dur": 205
+  },
+  {
    "n": 1157,
    "title": "HO HO HO—WRONG! (Cover)",
    "date": "2026-11-26",
@@ -1211,16 +1277,76 @@
    "dur": 267
   },
   {
+   "n": 2030,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 259
+  },
+  {
+   "n": 2029,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 302
+  },
+  {
+   "n": 2053,
+   "title": "Sleigh Bells",
+   "date": "2026-11-21",
+   "dur": 247
+  },
+  {
    "n": 1096,
    "title": "Global Disclosure Project",
    "date": "2026-11-21",
    "dur": 242
   },
   {
+   "n": 2047,
+   "title": "MERCY CAME RUNNING",
+   "date": "2026-11-18",
+   "dur": 360
+  },
+  {
+   "n": 2046,
+   "title": "Mercy Came Running",
+   "date": "2026-11-18",
+   "dur": 318
+  },
+  {
+   "n": 2037,
+   "title": "Celebrate the King",
+   "date": "2026-11-17",
+   "dur": 250
+  },
+  {
+   "n": 2042,
+   "title": "How We Love",
+   "date": "2026-11-16",
+   "dur": 286
+  },
+  {
+   "n": 2028,
+   "title": "MERI MAKOS MADONNA",
+   "date": "2026-11-16",
+   "dur": 324
+  },
+  {
    "n": 1056,
    "title": "This Is The Day",
    "date": "2026-11-15",
    "dur": 270
+  },
+  {
+   "n": 2060,
+   "title": "Very Mary Christmas",
+   "date": "2026-11-14",
+   "dur": 298
+  },
+  {
+   "n": 2059,
+   "title": "This Christmas Child",
+   "date": "2026-11-14",
+   "dur": 237
   },
   {
    "n": 1062,

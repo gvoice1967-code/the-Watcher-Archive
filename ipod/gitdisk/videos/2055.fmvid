@@ -1,0 +1,20 @@
+{
+ "n": 2055,
+ "title": "Sugar Shark",
+ "date": "2026-12-09",
+ "dur": 172,
+ "audio": "https://xtools.questloops.com/api/suno/audio/bc14c93c-5cd8-4ce5-a0f3-3865d69733d2",
+ "cover": "https://cdn1.suno.ai/image_large_bc14c93c-5cd8-4ce5-a0f3-3865d69733d2.jpeg",
+ "suno": "https://suno.com/song/bc14c93c-5cd8-4ce5-a0f3-3865d69733d2",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

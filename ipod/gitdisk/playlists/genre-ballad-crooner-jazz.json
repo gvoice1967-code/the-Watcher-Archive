@@ -5,8 +5,8 @@
  "category": "genre",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-24T23:35:35.699127+00:00",
- "count": 96,
+ "updated": "2026-12-27T21:38:51.987146+00:00",
+ "count": 103,
  "rule": "genre_evidence",
  "description": "Genre/style evidence from songs.db + title; multi-membership.",
  "songs": [
@@ -287,6 +287,18 @@
    "dur": 335
   },
   {
+   "n": 2035,
+   "title": "The Air That I Breathe",
+   "date": "2026-12-09",
+   "dur": 210
+  },
+  {
+   "n": 2034,
+   "title": "The Air That I Breathe",
+   "date": "2026-12-09",
+   "dur": 161
+  },
+  {
    "n": 1314,
    "title": "The Yellow Rose of Texas",
    "date": "2026-12-07",
@@ -371,6 +383,24 @@
    "dur": 188
   },
   {
+   "n": 2031,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 217
+  },
+  {
+   "n": 2030,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 259
+  },
+  {
+   "n": 2029,
+   "title": "Jingle All The Way",
+   "date": "2026-11-22",
+   "dur": 302
+  },
+  {
    "n": 565,
    "title": "We Need a Little Christmas",
    "date": "2026-11-19",
@@ -381,6 +411,18 @@
    "title": "Nativity (Kenya)",
    "date": "2026-11-17",
    "dur": 249
+  },
+  {
+   "n": 2059,
+   "title": "This Christmas Child",
+   "date": "2026-11-14",
+   "dur": 237
+  },
+  {
+   "n": 2032,
+   "title": "Are You Chasing Colored Balloons, Drifting Out of Sight?",
+   "date": "2026-11-14",
+   "dur": 305
   },
   {
    "n": 1067,
