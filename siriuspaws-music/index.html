@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b0b10">
 <title>SiriusPAWS Music</title>
 <meta property="og:title" content="SiriusPAWS Music">
-<meta property="og:description" content="FLOGGING MARS — 1,005 songs. Supporter key unlocks all songs.">
+<meta property="og:description" content="FLOGGING MARS — 1,043 songs. Supporter key unlocks all songs.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gvoice1967-code.github.io/the-Watcher-Archive/siriuspaws-music/">
 <link rel="preconnect" href="https://cdn1.suno.ai"><link rel="preconnect" href="https://cdn2.suno.ai">
@@ -349,7 +349,7 @@ function card(s){const cur=queue[qi]&&queue[qi].n===s.n;return `<button class="c
 const ROWH=70;
 function rowHtml(s,i){const cur=queue[qi]&&queue[qi].n===s.n;
  return `<button class="row${cur?' playing':''}${canPlay(s)?'':' lockedSong'}" data-play="${s.n}" data-i="${i}" style="transform:translateY(${i*ROWH}px)" aria-label="${canPlay(s)?'Play':'Locked'} ${esc(s.title)}">${img(s,52)}<span class="meta"><span class="t">${canPlay(s)?'':'🔒 '}${esc(s.title)}</span><span class="s">${esc(sub(s))}</span></span>${cur?'<span class="eq">♪</span>':''}<span class="d">${fmt(s.dur)}</span></button>`}
-/* Windowed list: ~28 DOM rows regardless of 1,005 songs */
+/* Windowed list: ~28 DOM rows regardless of 1,043 songs */
 let vlist=null;
 function mountVList(container,list){
  const wrap=document.createElement('div');wrap.className='vlist';
