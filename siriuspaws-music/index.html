@@ -636,7 +636,7 @@ const au=()=>activeDeck?activeDeck.el:decks[0].el;
 let artStatus='ready';function setArtStatus(v){artStatus=v;document.body.dataset.artStatus=v;const label={loading:'Loading song',playing:'Playing',paused:'Paused',error:'Audio error',ready:'Ready'}[v]||v;$('#miniArt').title=label;$('#npArt').title=label;$('#miniArt').setAttribute('aria-label',label);$('#npArt').setAttribute('aria-label','Cover art — '+label)}
 function pauseAll(){fadeToken++;fading=false;clearTimeout(scrubT);
  decks.forEach(d=>{if(!d.el.paused)d.el.pause();setDeckLevel(d,1)})}
-function toggle(){if(qi<0||!activeDeck){playList(songs,0,shuffle);return}
+function toggle(){if(qi<0||!activeDeck){if(queue.length&&qi>=0)playAt(qi);else playList(unlocked?songs:DEMO_SONGS,0,shuffle);return}
  const el=au();if(el.paused){if(AC&&AC.state==='suspended')AC.resume();
   el.play().catch(()=>playAt(qi))}else{pauseAll();setArtStatus('paused')}syncPlayer()}
 function next(auto){
@@ -657,7 +657,8 @@ function syncPlayer(){
  if(s){if($('#miniArt').dataset.n!=s.n){$('#miniArt').src=s.cover||'';$('#miniArt').dataset.n=s.n;$('#npArt').src=s.cover||''}
   $('#miniTitle').textContent=s.title;$('#miniSub').textContent=sub(s);
   $('#npTitle').textContent=s.title;
-  $('#npSub').textContent=sub(s)+' · '+fmt(s.dur)+(HC.localPlays(s.n)?' · '+HC.localPlays(s.n)+' plays here':'')}
+  $('#npSub').textContent=sub(s)+' · '+fmt(s.dur)+(HC.localPlays(s.n)?' · '+HC.localPlays(s.n)+' plays here':'');
+  if(!activeDeck){$('#tCur').textContent='0:00';$('#tLeft').textContent='-'+fmt(s.dur||0);$('#seek').value=0}}
  $('#miniPlay').textContent=playing?'⏸':'▶';$('#npPlay').textContent=playing?'⏸':'▶';
  $('#tgShuffle').classList.toggle('on',shuffle);
  $('#tgShuffle').textContent='⇄ Shuffle'+(shuffle?' On':'');
