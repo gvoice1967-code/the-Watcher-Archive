@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b0b10">
 <title>SiriusPAWS Music</title>
 <meta property="og:title" content="SiriusPAWS Music">
-<meta property="og:description" content="FLOGGING MARS — 1,043 songs. Supporter key unlocks all songs.">
+<meta property="og:description" content="FLOGGING MARS — 1,043 songs. Open to everyone until Jan 14, 2027.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gvoice1967-code.github.io/the-Watcher-Archive/siriuspaws-music/">
 <link rel="preconnect" href="https://cdn1.suno.ai"><link rel="preconnect" href="https://cdn2.suno.ai">
@@ -184,7 +184,7 @@ body.tv button:focus{outline:4px solid var(--accent);background:var(--panel2)}
  <div id="err" role="status"></div>
  <div class="panel" id="queuePanel" hidden><h3>Playing Next</h3><div id="queueList"></div></div>
  <details class="supporter" id="supporterBox"><summary>Supporter sign in</summary><div class="supporterBody">
-  <p id="supporterState">Locked — demo songs play free. Enter the email and supporter key from your support email to unlock all songs.</p>
+  <p id="supporterState">Open until Jan 14, 2027 — all songs play free. Supporter key keeps the full library unlocked after that.</p>
   <input id="supporterEmail" type="email" placeholder="Email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false">
   <input id="supporterKey" type="password" placeholder="Supporter key (FM-XXXX-XXXX-XXXX-XXXX)" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false">
   <div class="rowbtns"><button id="btnSupporterSignIn">Sign in and unlock</button><button id="btnSupporterSignOut" hidden>Sign out</button><a href="../support/" target="_blank" rel="noopener">Support FLOGGING MARS</a></div>
@@ -236,6 +236,9 @@ const DEMO_SONGS=[
  {n:1447,title:'Weer Marlee And Marlee (Take 4)',dur:192,chunks:['bundled-1447a.js','bundled-1447b.js','bundled-1447c.js'],cover:'https://cdn2.suno.ai/image_large_289cb482-f3bf-4007-96d4-2a612d3f7fb3.jpeg',date:'Demo'}];
 const DEMO_NS=new Set(DEMO_SONGS.map(s=>s.n));
 let unlocked=false,identity='locked';
+const OPEN_UNTIL=Date.parse('2027-01-15T05:00:00Z'); /* Ralph 2026-12-31: open through Jan 14, 2027 ET */
+const openAccess=()=>Date.now()<OPEN_UNTIL;
+if(openAccess())setTimeout(()=>location.reload(),Math.min(OPEN_UNTIL-Date.now(),2147483647));
 const fmStore={get(k,d){try{for(const e of ['one','public']){const v=localStorage.getItem('fm3-'+e+'-'+k);if(v!=null)return JSON.parse(v)}return d}catch(e){return d}},
  set(k,v){try{localStorage.setItem('fm3-one-'+k,JSON.stringify(v))}catch(e){}},
  del(k){try{for(const e of ['one','public'])localStorage.removeItem('fm3-'+e+'-'+k)}catch(e){}}};
@@ -253,24 +256,24 @@ async function checkGrant(em,key){const h=await grantHash(em,key);
 function sessionValid(){try{const s=fmStore.get('session',null);
  return !!(s&&s.h&&s.exp>Date.now()&&fmStore.get('email','')&&fmStore.get('key',''))}catch(e){return false}}
 const canPlay=s=>!!s&&(unlocked||DEMO_NS.has(s.n));
-const identityLabel=()=>unlocked?'Supporter — all songs unlocked':'Locked — demo songs only';
+const identityLabel=()=>identity==='open'?'Open until Jan 14, 2027 — all songs unlocked':unlocked?'Supporter — all songs unlocked':'Locked — demo songs only';
 function paintSupporter(msg){const st=$('#supporterState');if(!st)return;if(msg){const b=$('#supporterBox');if(b)b.open=true}
- st.textContent=msg||(unlocked?'Supporter unlocked — all songs play on this device.':'Locked — demo songs play free. Enter the email and supporter key from your support email to unlock all songs.');
+ st.textContent=msg||(identity==='open'?'Open until Jan 14, 2027 — all songs play free. Enter a supporter key any time to keep the full library unlocked after that.':unlocked?'Supporter unlocked — all songs play on this device.':'Locked — demo songs play free. Enter the email and supporter key from your support email to unlock all songs.');
  const em=$('#supporterEmail');if(em&&!em.value)em.value=fmStore.get('email','');
  $('#btnSupporterSignOut').hidden=!unlocked;$('#btnSupporterSignIn').hidden=unlocked;
  const about=$('#aboutText');if(about)about.textContent='SiriusPAWS Music · FLOGGING MARS · '+identityLabel()+'. One master catalog and base playlists, shared with PawPod1000.'}
-function setUnlocked(on,announce){unlocked=!!on;identity=unlocked?'supporter':'locked';navBuilt='';paintSupporter();
+function setUnlocked(on,announce){unlocked=!!on;identity=unlocked?'supporter':openAccess()?'open':'locked';if(identity==='open')unlocked=true;navBuilt='';paintSupporter();
  if(!unlocked&&queue[qi]&&!canPlay(queue[qi]))pauseAll();
  if(songs.length)render();lastSyncKey='';syncPlayer();
  if(announce)toast(unlocked?'Supporter unlocked — all songs':'Signed out — demo songs only')}
-function supporterSignOut(){fmStore.del('email');fmStore.del('key');fmStore.del('session');setUnlocked(false,true)}
+function supporterSignOut(){fmStore.del('email');fmStore.del('key');fmStore.del('session');setUnlocked(false,true);if(openAccess())toast('Open until Jan 14, 2027 — all songs')}
 async function revalidateSupporter(){const em=fmStore.get('email',''),key=fmStore.get('key','');
  if(!em||!key)return;
  try{const ok=await checkGrant(em,key);
   if(ok&&!unlocked)setUnlocked(true,false);
-  else if(!ok&&unlocked)supporterSignOut();
+  else if(!ok&&unlocked&&identity==='supporter')supporterSignOut();
  }catch(e){/* offline: valid stored session stands until expiry */}}
-if(sessionValid()){unlocked=true;identity='supporter'}
+if(sessionValid()){unlocked=true;identity='supporter'}else if(openAccess()){unlocked=true;identity='open'}
 let queue=[],qi=-1,shuffle=store.get('shuffle',false),loop=store.get('loop','off'),vol=store.get('vol',1);
 let toastT=null;
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600)}
@@ -316,10 +319,11 @@ async function load(){
  try{
   const [idx,man]=await Promise.all([fetch(GIT+'index.json').then(r=>r.json()),fetch(GIT+'playlists/playlists.json').then(r=>r.json())]);
   songs=idx.songs||[];
-  for(const s of songs)s._h=(s.title+' '+(s.exactTitle||'')+' '+(s.date||'')+' '+(s.group||'')+' '+(s.tags||'')+' '+(s.christmas?'christmas':'year-round')).toLowerCase();
+  for(const s of songs)s._h=(s.title+' '+(s.exactTitle||'')+' '+(s.date||'')+' '+(s.group||'')+' '+(s.tags||'')+' '+(s.christmas?'christmas holidays':'year-round')).toLowerCase();
   byN=new Map(songs.map(s=>[s.n,s]));for(const d of DEMO_SONGS)if(!byN.has(d.n))byN.set(d.n,d);playlists=man.playlists||[];
-  plCache['all-songs']=songs;
-  queue=(unlocked?songs:DEMO_SONGS).slice();qi=queue.length?0:-1;
+  plCache['all-songs']=songs.filter(s=>!s.christmas); /* All Songs: no Holidays songs */
+  for(const p of playlists){if(p.id==='all-songs')p.count=plCache['all-songs'].length;if(p.id==='christmas')p.name='Holidays';if(p.id==='not-christmas')p.name='Year-Round'}
+  queue=(unlocked?songs.filter(s=>!s.christmas):DEMO_SONGS).slice();qi=queue.length?0:-1;
   render();paintSupporter();revalidateSupporter();
   // warm the home shelves in idle time, never blocking paint
   const warm=()=>['new-releases','newest-25','christmas','not-christmas'].forEach(id=>ensurePlaylist(id));
@@ -343,7 +347,12 @@ function derived(id){ // instant shelves from the index while playlist files war
  if(id==='not-christmas')return songs.filter(s=>!s.christmas);
  return null;
 }
-function sub(s){const bits=['FLOGGING MARS'];if(s.date)bits.push(s.date);if(s.christmas)bits.push('Christmas');return bits.join(' · ')}
+function basicStyle(s){let t=String((s&&s.tags)||'').replace(/^\[studio recording\]\s*/i,'').trim();
+ if(!t)return s&&s.christmas?'Holidays':'House style';
+ t=t.split(/[,;]/)[0].replace(/\b\d+\s*BPM\b.*$/i,'').replace(/\s+/g,' ').trim();
+ const w=t.split(' ');if(w.length>6)t=w.slice(0,6).join(' ');if(t.length>36)t=t.slice(0,36).trim();
+ return t||'House style'} /* Ralph 2026-12-31: basic style in () under title, sub-sort by it */
+function sub(s){return '('+basicStyle(s)+')'} /* Ralph 2026-12-31: basic style in () under title */
 const img=(s,sz)=>s.cover?`<img loading="lazy" decoding="async" width="${sz}" height="${sz}" src="${esc(s.cover)}" alt="" onerror="this.style.visibility='hidden'">`:'<span class="ph"></span>';
 function card(s){const cur=queue[qi]&&queue[qi].n===s.n;return `<button class="card${cur?' current':''}${canPlay(s)?'':' lockedSong'}" data-play="${s.n}" aria-label="${canPlay(s)?'Play':'Locked'} ${esc(s.title)}">${img(s,172)}<div class="t">${canPlay(s)?'':'🔒 '}${esc(s.title)}</div><div class="s">${esc(sub(s))}</div></button>`}
 const ROWH=70;
@@ -373,10 +382,10 @@ function mountVList(container,list){
 function shelf(title,list,plId){if(!list||!list.length)return '';
  return `<h2>${esc(title)}${plId?` <button class="back" style="float:right" data-pl="${plId}">See All</button>`:''}</h2><div class="shelf">${list.slice(0,20).map(card).join('')}</div>`}
 function plCards(){return '<div class="plgrid">'+playlists.map(p=>`<button class="plcard" data-pl="${p.id}"><div class="n">${esc(p.name)}</div><div class="c">${p.count.toLocaleString()} songs</div><div class="go">Play ›</div></button>`).join('')+'</div>'}
-let sortMode=localStorage.getItem('sirius-sort')||'newest';
-function sortedList(list){const a=list.slice();if(sortMode==='oldest')a.sort((x,y)=>(x.date||'').localeCompare(y.date||'')||x.n-y.n);else if(sortMode==='az')a.sort((x,y)=>x.title.localeCompare(y.title)||x.n-y.n);else if(sortMode==='za')a.sort((x,y)=>y.title.localeCompare(x.title)||x.n-y.n);else if(sortMode==='duration')a.sort((x,y)=>(x.dur||0)-(y.dur||0)||x.n-y.n);else a.sort((x,y)=>(y.date||'').localeCompare(x.date||'')||y.n-x.n);return a}
+let sortMode=localStorage.getItem('sirius-sort2')||'az'; /* Ralph 2026-12-31: default alphabetical */
+function sortedList(list){const a=list.slice();if(sortMode==='oldest')a.sort((x,y)=>(x.date||'').localeCompare(y.date||'')||x.n-y.n);else if(sortMode==='az')a.sort((x,y)=>x.title.localeCompare(y.title,undefined,{sensitivity:'base'})||basicStyle(x).localeCompare(basicStyle(y),undefined,{sensitivity:'base'})||x.n-y.n);else if(sortMode==='za')a.sort((x,y)=>y.title.localeCompare(x.title,undefined,{sensitivity:'base'})||basicStyle(x).localeCompare(basicStyle(y),undefined,{sensitivity:'base'})||x.n-y.n);else if(sortMode==='duration')a.sort((x,y)=>(x.dur||0)-(y.dur||0)||x.n-y.n);else a.sort((x,y)=>(y.date||'').localeCompare(x.date||'')||y.n-x.n);return a}
 function sortHtml(){return `<label>Sort <select id="sortSel" aria-label="Sort songs">${[['newest','Newest first'],['oldest','Oldest first'],['az','Title A-Z'],['za','Title Z-A'],['duration','Duration']].map(([v,n])=>`<option value="${v}"${sortMode===v?' selected':''}>${n}</option>`).join('')}</select></label>`}
-function bindSort(list,host){const e=document.querySelector('#sortSel');if(e)e.onchange=()=>{sortMode=e.value;localStorage.setItem('sirius-sort',sortMode);render()}}
+function bindSort(list,host){const e=document.querySelector('#sortSel');if(e)e.onchange=()=>{sortMode=e.value;localStorage.setItem('sirius-sort2',sortMode);render()}}
 const CATNAMES={home:'Home',library:'Library',season:'Seasons',provenance:'Provenance',genre:'Genres & Style',mood:'Moods',versions:'One Version Sets'};
 function plCardsGrouped(){return Object.keys(CATNAMES).map(cat=>{const ps=playlists.filter(p=>p.category===cat);if(!ps.length)return '';const cards='<div class="plgrid">'+ps.map(p=>`<button class="plcard" data-pl="${p.id}"><div class="n">${esc(p.name)}</div><div class="c">${p.count.toLocaleString()} songs</div><div class="go">Play ›</div></button>`).join('')+'</div>';return (cat==='genre'||cat==='mood'||cat==='versions')?`<details><summary><h2 style="display:inline">${CATNAMES[cat]} (${ps.length})</h2></summary>${cards}</details>`:`<h2>${CATNAMES[cat]}</h2>${cards}`}).join('')}
 const TABS=[['home','⌂','Home'],['new','✦','New'],['library','▦','Library'],['search','⌕','Search']];
@@ -409,7 +418,7 @@ async function render(){
  }else if(view.tab==='home'){
   el.innerHTML=`<h1>Home</h1><p class="lede">SiriusPAWS Music · ${songs.length.toLocaleString()} songs · ${identityLabel()}</p>`+
    (unlocked?'':shelf('Demo — free to play',DEMO_SONGS))+shelf('New Releases',derived('new-releases'),'new-releases')+shelf('Newest 25',derived('newest-25'),'newest-25')+
-   shelf('Christmas',derived('christmas'),'christmas')+
+   shelf('Holidays',derived('christmas'),'christmas')+
    shelf('Year-Round',derived('not-christmas'),'not-christmas')+
    '<h2>Playlists</h2>'+plCardsGrouped();el.scrollTop=0;
  }else if(view.tab==='new'){
@@ -419,12 +428,12 @@ async function render(){
   Promise.all(['basement','ai','world','one-version-1'].map(ensurePlaylist)).then(()=>{
    if(view!==myView)return;
    $('#newShelves').innerHTML=shelf('Basement Studios',plCache['basement'],'basement')+shelf('AI',plCache['ai'],'ai')+shelf('World',plCache['world'],'world');
-   mountVList($('#listHost'),plCache['one-version-1']||[]);
+   mountVList($('#listHost'),sortedList(plCache['one-version-1']||[]));
   });
  }else if(view.tab==='library'){
   el.innerHTML=`<h1>Library</h1><p class="lede">${songs.length.toLocaleString()} songs · ${playlists.length} playlists · one master · grouped</p>`+plCardsGrouped()+
-   '<h2>All Songs</h2>'+sortHtml()+'<div id="listHost"></div>';el.scrollTop=0;
-  mountVList($('#listHost'),sortedList(songs));bindSort(songs);
+   '<h2>All Songs</h2><p class="lede">'+songs.filter(s=>!s.christmas).length.toLocaleString()+' songs · Holidays songs live in the Holidays playlist</p>'+sortHtml()+'<div id="listHost"></div>';el.scrollTop=0;
+  mountVList($('#listHost'),sortedList(songs.filter(s=>!s.christmas)));bindSort(songs);
  }else if(view.tab==='search'){
   el.innerHTML=`<h1>Search</h1><p class="lede">Songs and playlists in the master catalog.</p>
   <input class="searchbox" id="q" type="search" placeholder="Search songs, genre, style, date" aria-label="Search songs" value="${esc(view.q||'')}" autocomplete="off">
@@ -437,7 +446,7 @@ async function render(){
    const hits=songs.filter(s=>s._h.includes(term));const phits=playlists.filter(p=>(p.name+' '+p.category+' '+(p.description||'')).toLowerCase().includes(term));
    view.hits=hits;
    $('#results').innerHTML=(phits.length?'<h2>Playlists</h2><div class="plgrid">'+phits.map(p=>`<button class="plcard" data-pl="${p.id}"><div class="n">${esc(p.name)}</div><div class="c">${p.count.toLocaleString()} songs</div></button>`).join('')+'</div>':'')+`<h2>Songs ${hits.length}</h2>`+(hits.length?'<div id="listHost"></div>':'<p class="empty">No songs match.</p>');
-   if(hits.length)mountVList($('#listHost'),hits)};
+   if(hits.length)mountVList($('#listHost'),sortedList(hits))};
   q.oninput=()=>{clearTimeout(deb);deb=setTimeout(draw,110)};draw();
  }
 }

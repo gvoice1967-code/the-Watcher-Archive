@@ -10,9 +10,13 @@ const store={get(k,d){try{for(const e of [CFG.edition,'public']){const v=localSt
    locked demos. No local-net admin, no admin login, no passkey.
    The cloned demo needs no admin either: all songs unlocked.
    Client-side gate on static hosting. */
-let identity=CFG.demoUnlocked?'demo-unlocked':'locked'; /* demo clone: no identity gate, all songs */
+const OPEN_UNTIL=Date.parse('2027-01-15T05:00:00Z'); /* Ralph 2026-12-31: open to everyone through Jan 14, 2027 ET */
+const openAccess=()=>!CFG.demoUnlocked&&Date.now()<OPEN_UNTIL;
+let identity=CFG.demoUnlocked?'demo-unlocked':openAccess()?'open':'locked';
 function identityLabel(){return identity==='supporter'?'Supporter unlocked':
- identity==='demo-unlocked'?'Demo — all songs unlocked':'Locked — demos only'}
+ identity==='demo-unlocked'?'Demo — all songs unlocked':
+ identity==='open'?'Open until Jan 14, 2027 — all songs unlocked':'Locked — demos only'}
+if(openAccess())setTimeout(()=>location.reload(),Math.min(OPEN_UNTIL-Date.now(),2147483647));
 /* rc37 save state: queue/track/time/history survive pause, app quit, reload. No autoplay on restore.
    rc38 start at menu (Ralph 2026-12-21): iPods should start at menu. Startup always
    lands on Menu (fresh or restored); the saved screen no longer reopens. Saved
@@ -162,6 +166,7 @@ input[type=range]{touch-action:pan-x}
  background-size:100% 100%;
  box-shadow:inset 3px 0 0 #ff5a5a,inset 0 1px 0 rgba(255,255,255,.28),0 0 16px rgba(255,45,45,.32)}
 .row.sel small{color:#ffd7d7}
+.rowMain{display:flex;flex-direction:column;min-width:0;gap:1px}.rowTitle{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rowStyle{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62vw}
 .menuTitle{margin:0 2px 6px;font-size:18px;font-weight:700;letter-spacing:.02em;color:#fff}
 .menu{border-top:1px solid rgba(255,255,255,.08);flex:1;min-height:0;display:flex;flex-direction:column}
 .menu .row{padding:6px 10px;border-radius:0;font-size:16.5px;height:auto;flex:1;min-height:34px;font-weight:600;align-items:center;
@@ -722,15 +727,20 @@ function srcShort(){if(SRC.cached)return'Offline';
  if(/Tailscale/.test(SRC.name))return'House TS';return'House'}
 /* rc23 (Ralph): clean list sorting. Default newest first by song
    creation date; choice persists globally; playing queue untouched. */
-let sortMode=store.get('sort','newest');
-if(!['newest','oldest','az','za'].includes(sortMode))sortMode='newest';
+let sortMode=store.get('sort2','az'); /* Ralph 2026-12-31: default alphabetical by title */
+if(!['newest','oldest','az','za'].includes(sortMode))sortMode='az';
 const sortCache=new WeakMap();
+function basicStyle(s){let t=String((s&&s.tags)||'').replace(/^\[studio recording\]\s*/i,'').trim();
+ if(!t)return s&&s.christmas?'Holidays':'House style';
+ t=t.split(/[,;]/)[0].replace(/\b\d+\s*BPM\b.*$/i,'').replace(/\s+/g,' ').trim();
+ const w=t.split(' ');if(w.length>6)t=w.slice(0,6).join(' ');if(t.length>36)t=t.slice(0,36).trim();
+ return t||'House style'} /* Ralph 2026-12-31: basic style in () under title, sub-sort by it */
 function sortedSongs(list){const hit=sortCache.get(list);
  if(hit&&hit.mode===sortMode&&hit.len===list.length)return hit.out;
  const a=list.slice();
  if(sortMode==='oldest')a.sort((x,y)=>String(x.date||'').localeCompare(String(y.date||''))||(x.n-y.n));
- else if(sortMode==='az')a.sort((x,y)=>String(x.title).localeCompare(String(y.title),undefined,{sensitivity:'base'})||(x.n-y.n));
- else if(sortMode==='za')a.sort((x,y)=>String(y.title).localeCompare(String(x.title),undefined,{sensitivity:'base'})||(x.n-y.n));
+ else if(sortMode==='az')a.sort((x,y)=>String(x.title).localeCompare(String(y.title),undefined,{sensitivity:'base'})||basicStyle(x).localeCompare(basicStyle(y),undefined,{sensitivity:'base'})||(x.n-y.n));
+ else if(sortMode==='za')a.sort((x,y)=>String(y.title).localeCompare(String(x.title),undefined,{sensitivity:'base'})||basicStyle(x).localeCompare(basicStyle(y),undefined,{sensitivity:'base'})||(x.n-y.n));
  else a.sort((x,y)=>String(y.date||'').localeCompare(String(x.date||''))||(y.n-x.n));
  sortCache.set(list,{mode:sortMode,len:list.length,out:a});return a}
 function sortControl(){return `<select id="sortSel" aria-label="Sort songs">
@@ -739,7 +749,7 @@ function sortControl(){return `<select id="sortSel" aria-label="Sort songs">
  <option value="az" ${sortMode==='az'?'selected':''}>Title A-Z</option>
  <option value="za" ${sortMode==='za'?'selected':''}>Title Z-A</option></select>`}
 function bindSort(){const e=$('#sortSel');if(!e)return;
- e.onchange=()=>{sortMode=e.value;store.set('sort',sortMode);sel=0;
+ e.onchange=()=>{sortMode=e.value;store.set('sort2',sortMode);sel=0;
   tip('Sort: '+e.options[e.selectedIndex].text);render()}}
 function paintSrcBar(){document.body.className=SRC.cached?'src-cache':(SRC.role==='primary'?'src-github':'src-house');
  const e=$('#srcBar');if(!e)return;e.textContent=srcShort();
@@ -784,19 +794,19 @@ async function load(){setLoading(true);try{
  if(!unlocked){try{const em=store.get('email',''),key=store.get('key','');
    if(em&&key&&await checkGrant(em,key)){identity='supporter';unlock(false)}
   }catch(e){}}
- if(!(au.src||wantPlay||playing)){if(!restoreState()){queue=songs.slice();qi=0;activePl='All Songs'}}render();}finally{setLoading(false)}} /* rc21: index arriving late must not reset a song already started */
+ if(!(au.src||wantPlay||playing)){if(!restoreState()){queue=sortedSongs(songs.filter(x=>!x.christmas));qi=0;activePl='All Songs'}}render();}finally{setLoading(false)}} /* rc21: index arriving late must not reset a song already started */
 async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));
  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 async function checkGrant(em,key){const r=await fetchBoxed(SRC.base+'gitdisk/access.json?v='+CFG.build);
  const a=await r.json();const h=await sha(em.trim().toLowerCase()+':'+key.trim());
  return (a.grants||[]).includes(h)}
-function signOut(){if(CFG.demoUnlocked){identity='demo-unlocked';unlocked=true;tip('Demo — all songs unlocked');render();return}
+function signOut(){if(openAccess()){identity='open';unlocked=true;tip('Open until Jan 14, 2027 — all songs unlocked');render();return}if(CFG.demoUnlocked){identity='demo-unlocked';unlocked=true;tip('Demo — all songs unlocked');render();return}
  store.del('adminHash');store.del('adminEmail');store.del('email');store.del('key'); /* purge any legacy admin sign-in too */
  identity='locked';unlocked=false;songs=CFG.demo.map(d=>({...d,demo:true,date:'Demo'}));
  queue=songs.slice();qi=0;activePl='Locked demos';const li=$('#lockIco');if(li)li.innerHTML=LOCK_SVG;tip('Signed out — locked demos');
  render()}
 function unlock(announce=true){if(queue[qi]&&queue[qi].demo&&au.src){playSeq++;clearTimeout(loadTimer);au.pause();au.removeAttribute('src');au.load();playing=false;wantPlay=false}unlocked=true;const li=$('#lockIco');if(li)li.innerHTML=UNLOCK_SVG;
- if(CFG._disk)songs=CFG._disk;queue=songs.slice();qi=0;activePl='All Songs';if(announce)tip(identityLabel()+' — full library');render()}
+ if(CFG._disk)songs=CFG._disk;queue=sortedSongs(songs.filter(x=>!x.christmas));qi=0;activePl='All Songs';if(announce)tip(identityLabel()+' — full library');render()}
 /* playback with 7s retry then skip/indicate */
 async function demoUrl(s){if(s._url)return s._url;if(s._urlP)return s._urlP;
  s._urlP=(async()=>{window.FM_BUNDLED=window.FM_BUNDLED||{};delete window.FM_BUNDLED[s.n];
@@ -999,7 +1009,7 @@ function rows(items,plain=false,WIN=11){listItems=items;
  let start=0;
  if(items.length>WIN)start=Math.max(0,Math.min(sel-Math.floor(WIN/2),items.length-WIN));
  return items.slice(start,start+WIN).map((it,j)=>{const i=start+j;return `
- <div class="row ${i===sel?'sel':''}" data-i="${i}"><span>${esc(it.label)}</span>${plain?'<span class="chev">›</span>':`<small>${esc(it.sub||'')}</small>`}</div>`}).join('')}
+ <div class="row ${i===sel?'sel':''}" data-i="${i}">${it.style?`<span class="rowMain"><span class="rowTitle">${esc(it.label)}</span><small class="rowStyle">(${esc(it.style)})</small></span>`:`<span>${esc(it.label)}</span>`}${plain?'<span class="chev">›</span>':`<small>${esc(it.sub||'')}</small>`}</div>`}).join('')}
 function bindRows(fn){document.querySelectorAll('.row').forEach(r=>r.onclick=()=>{if(listDragMoved)return;sel=+r.dataset.i;if(navShown&&navShown.screen===screen)navShown.sel=sel;fn(listItems[sel])});
  const lw=document.querySelector('.listWin');
  if(lw&&DESKTOP()){const selRow=lw.querySelector('.row.sel');
@@ -1088,7 +1098,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   drawViz();return}
  if(screen==='menu'){const menuItems=[
    {label:'Now Playing',go:'now'},{label:'All Songs',go:'all'},
-   {label:'Christmas',go:'xmas'},{label:'Not Christmas',go:'notxmas'},{label:'Playlists',go:'playlists'},{label:'Shuffle '+(shuffle?'On':'Off'),go:'shuffle'},
+   {label:'Holidays',go:'xmas'},{label:'Year-Round',go:'notxmas'},{label:'Playlists',go:'playlists'},{label:'Shuffle '+(shuffle?'On':'Off'),go:'shuffle'},
    {label:'Settings',go:'settings'},{label:'About',go:'about'}];
   sel=Math.min(sel,menuItems.length-1);
   v.innerHTML='<div class="screenFit"><h3 class="menuTitle">Menu</h3><div class="menu">'+rows(menuItems,true,99)+'</div></div>';
@@ -1097,17 +1107,17 @@ function renderInner(){const v=$('#view');if(!v)return;
  if(screen==='all'||screen==='newest10'||screen==='ai'||screen==='xmas'||screen==='notxmas'||screen==='loved'){
   /* Newest 10 keeps its newest-first order (no sort pill reshuffle) */
   const list=screen==='newest10'?playlistSongs('newest-25')
-   :screen==='loved'?songs.filter(x=>HouseCounts.isLoved(x.n)):sortedSongs(screen==='all'?songs:playlistSongs(screen==='ai'?'ai':screen==='xmas'?'christmas':'not-christmas'));
-  const ttl=screen==='all'?'All Songs':screen==='newest10'?'Newest 25':screen==='ai'?'AI':screen==='xmas'?'Christmas':screen==='loved'?'\u2764 My Loved':'Not Christmas';
+   :screen==='loved'?songs.filter(x=>HouseCounts.isLoved(x.n)):sortedSongs(screen==='all'?songs.filter(x=>!x.christmas): /* Ralph 2026-12-31: All Songs has no Holidays songs */playlistSongs(screen==='ai'?'ai':screen==='xmas'?'christmas':'not-christmas'));
+  const ttl=screen==='all'?'All Songs':screen==='newest10'?'Newest 25':screen==='ai'?'AI':screen==='xmas'?'Holidays':screen==='loved'?'\u2764 My Loved':'Year-Round';
   v.innerHTML=`<div class="screenFit"><div class="listHead"><h3>${ttl}</h3>${screen==='newest10'||screen==='loved'?'':sortControl()}</div><div class="listWin">`+
-   (list.length?rows(list.map(s=>({label:s.title,sub:fmt(s.dur),s})))
+   (list.length?rows(list.map(s=>({label:s.title,style:basicStyle(s),sub:fmt(s.dur),s})))
     :'<p>No songs here yet'+(!unlocked?' — sign in in Settings for the full playlist.':'.')+'</p>')+'</div></div>';
   bindSort();
   bindRows(it=>{queue=list.slice();activePl=ttl.replace('\u2764 ','');playAt(list.indexOf(it.s),true)});
   return}
  if(screen==='videos'&&CFG.videos){const list=sortedSongs(songs.filter(x=>x.video));
   v.innerHTML='<div class="screenFit"><div class="listHead"><h3>Videos</h3>'+sortControl()+'</div><div class="listWin">'+
-   rows(list.map(x=>({label:x.title,sub:fmt(x.dur),s:x})))+'</div></div>';
+   rows(list.map(x=>({label:x.title,style:basicStyle(x),sub:fmt(x.dur),s:x})))+'</div></div>';
   bindSort();
   bindRows(it=>{queue=list.slice();activePl='Videos';playVideoAt(list.indexOf(it.s))});
   return}
@@ -1116,7 +1126,7 @@ function renderInner(){const v=$('#view');if(!v)return;
    {label:'\u2764 My Loved',sub:HouseCounts.myLoved().length+' songs',go:'loved'},
     {label:'Newest 25',sub:playlistSongs('newest-25').length+' songs',go:'newest10'},
    {label:'AI',sub:playlistSongs('ai').length+' songs',go:'ai'},
-   {label:'Christmas',sub:playlistSongs('christmas').length+' songs',go:'xmas'},
+   {label:'Holidays',sub:playlistSongs('christmas').length+' songs',go:'xmas'},
    {label:'Year-Round',sub:playlistSongs('not-christmas').length+' songs',go:'notxmas'},
    {label:'Basement Studios',sub:playlistSongs('basement').length+' songs',defId:'basement'},
    {label:'World',sub:playlistSongs('world').length+' songs',defId:'world'},
@@ -1149,7 +1159,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   v.innerHTML='<div class="screenFit"><div class="listHead"><h3>'+esc(meta?meta.name:'Playlist')+'</h3>'+sortControl()+'</div>'+
    '<div class="plTools two"><button id="defPlay" '+(list.length?'':'disabled')+'>Play</button>'+
    '<button id="defBack">'+(curDefaultCat==='mood'?'Moods':'Genres')+'</button></div><div class="listWin">'+
-   (loaded?(list.length?rows(list.map(s=>({label:s.title,sub:fmt(s.dur),s})))
+   (loaded?(list.length?rows(list.map(s=>({label:s.title,style:basicStyle(s),sub:fmt(s.dur),s})))
      :'<p class="plHint">No songs here yet'+(!unlocked?' — sign in in Settings for the full playlist.':'.')+'</p>')
     :'<p class="plHint">Loading playlist…</p>')+'</div></div>';
   bindSort();
@@ -1202,7 +1212,7 @@ function renderInner(){const v=$('#view');if(!v)return;
    '<div class="plTools"><button id="plPlay" '+(list.length?'':'disabled')+'>Play</button>'+
    '<button id="plAdd">Add Songs</button><button id="plEdit" '+(list.length?'':'disabled')+'>Edit</button>'+
    '<button id="plMore">Rename</button></div><div class="listWin">'+
-   (list.length?rows(list.map(s=>({label:s.title,sub:fmt(s.dur),s})))
+   (list.length?rows(list.map(s=>({label:s.title,style:basicStyle(s),sub:fmt(s.dur),s})))
     :'<p class="plHint">No songs yet. Tap Add Songs.</p>')+'</div>'+
    '<div class="plTools two" style="margin:6px 0 0"><button id="plBack">Playlists</button>'+
    '<button id="plDelete">Delete Playlist</button></div></div>';
@@ -1228,7 +1238,7 @@ function renderInner(){const v=$('#view');if(!v)return;
    'style="font-size:16px;min-height:40px;margin-bottom:6px;flex:none">'+
    '<p class="plHint">Tap a song to add or remove it from '+esc(pl.name)+
    ' ('+myPlaylistSongs(pl).length+' in). Order added is play order.</p><div class="listWin">'+
-   (all.length?rows(all.map(s=>({label:(inPl.has(s.n)?'✓ ':'')+s.title,sub:fmt(s.dur),s})))
+   (all.length?rows(all.map(s=>({label:(inPl.has(s.n)?'✓ ':'')+s.title,style:basicStyle(s),sub:fmt(s.dur),s})))
     :'<p class="plHint">No songs match.</p>')+'</div>'+
    '<div class="plTools two" style="margin:6px 0 0"><button id="plDone">Done</button>'+
    '<button id="plView">View Playlist</button></div></div>';
@@ -1253,7 +1263,7 @@ function renderInner(){const v=$('#view');if(!v)return;
    '<p class="plHint">Turn the wheel or tap to select a song, then move or remove it.</p>'+
    '<div class="plTools"><button id="plUp">Move Up</button><button id="plDown">Move Down</button>'+
    '<button id="plRemove">Remove</button><button id="plDone">Done</button></div><div class="listWin">'+
-   (list.length?rows(list.map(s=>({label:s.title,sub:fmt(s.dur),s})))
+   (list.length?rows(list.map(s=>({label:s.title,style:basicStyle(s),sub:fmt(s.dur),s})))
     :'<p class="plHint">No songs left.</p>')+'</div></div>';
   const move=d=>{const cur=list[sel];if(!cur)return;const j=sel+d;
    if(j<0||j>=list.length){tip(d<0?'Already first':'Already last');return}
