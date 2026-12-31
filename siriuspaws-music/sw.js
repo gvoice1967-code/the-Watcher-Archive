@@ -1,7 +1,7 @@
 /* SiriusPAWS Music service worker: stale-while-revalidate for the page and
    master catalog/playlists, cache-first for cover art. Audio streams direct
    (range requests must never be intercepted). */
-const V='siriuspaws-v7';
+const V='siriuspaws-v8'; /* 2026-12-31 open-until-Jan-14 + Holidays update */
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(
   caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k))))
