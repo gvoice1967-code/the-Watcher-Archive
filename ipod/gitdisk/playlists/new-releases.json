@@ -5,8 +5,8 @@
  "category": "home",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-27T21:38:51.987146+00:00",
- "count": 633,
+ "updated": "2027-01-01T01:39:25.377399+00:00",
+ "count": 637,
  "rule": "new_releases",
  "description": "Rolling one month through newest catalog date 2026-12-25; regenerated on every catalog add.",
  "songs": [
@@ -3251,6 +3251,18 @@
    "dur": 271
   },
   {
+   "n": 2073,
+   "title": "She Sang Anyway",
+   "date": "2026-12-14",
+   "dur": 286
+  },
+  {
+   "n": 2072,
+   "title": "She Sang Anyway",
+   "date": "2026-12-14",
+   "dur": 285
+  },
+  {
    "n": 2058,
    "title": "The Clucking Dance 2 (Remastered)",
    "date": "2026-12-14",
@@ -3261,6 +3273,18 @@
    "title": "Our House",
    "date": "2026-12-13",
    "dur": 225
+  },
+  {
+   "n": 2075,
+   "title": "She Sang Anyway",
+   "date": "2026-12-12",
+   "dur": 289
+  },
+  {
+   "n": 2074,
+   "title": "She Sang Anyway",
+   "date": "2026-12-12",
+   "dur": 279
   },
   {
    "n": 2045,

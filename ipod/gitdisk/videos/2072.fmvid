@@ -1,0 +1,20 @@
+{
+ "n": 2072,
+ "title": "She Sang Anyway",
+ "date": "2026-12-14",
+ "dur": 285,
+ "audio": "https://xtools.questloops.com/api/suno/audio/13f00956-0017-4f5c-9479-5692b1c92112",
+ "cover": "https://cdn1.suno.ai/image_large_13f00956-0017-4f5c-9479-5692b1c92112.jpeg",
+ "suno": "https://suno.com/song/13f00956-0017-4f5c-9479-5692b1c92112",
+ "christmas": true,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

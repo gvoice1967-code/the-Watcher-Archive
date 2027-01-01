@@ -5,8 +5,8 @@
  "category": "versions",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-27T21:38:51.987146+00:00",
- "count": 457,
+ "updated": "2027-01-01T01:39:25.377399+00:00",
+ "count": 461,
  "rule": "one_version:1",
  "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
@@ -1133,6 +1133,12 @@
    "dur": 305
   },
   {
+   "n": 2073,
+   "title": "She Sang Anyway",
+   "date": "2026-12-14",
+   "dur": 286
+  },
+  {
    "n": 2058,
    "title": "The Clucking Dance 2 (Remastered)",
    "date": "2026-12-14",
@@ -1817,6 +1823,12 @@
    "dur": 206
   },
   {
+   "n": 2071,
+   "title": "Sow The Seeds 26 Recovered",
+   "date": "2026-09-08",
+   "dur": 291
+  },
+  {
    "n": 92,
    "title": "When the Spotlight Fades",
    "date": "2026-09-07",
@@ -1827,6 +1839,18 @@
    "title": "Wait a Minute Mr",
    "date": "2026-09-04",
    "dur": null
+  },
+  {
+   "n": 2078,
+   "title": "The Bee's Knees x Sow Anyway (Mashup)",
+   "date": "2026-08-07",
+   "dur": 212
+  },
+  {
+   "n": 2077,
+   "title": "Sow Anyway",
+   "date": "2026-07-25",
+   "dur": 302
   },
   {
    "n": 95,

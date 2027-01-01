@@ -1,0 +1,20 @@
+{
+ "n": 2067,
+ "title": "Sow The Seeds 26 Recovered (Remastered)",
+ "date": "2026-09-08",
+ "dur": 293,
+ "audio": "https://xtools.questloops.com/api/suno/audio/4dc1c740-1263-4ead-8114-2d2a81379644",
+ "cover": "https://cdn1.suno.ai/image_large_4dc1c740-1263-4ead-8114-2d2a81379644.jpeg",
+ "suno": "https://suno.com/song/4dc1c740-1263-4ead-8114-2d2a81379644",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

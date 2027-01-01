@@ -1,0 +1,20 @@
+{
+ "n": 2078,
+ "title": "The Bee's Knees x Sow Anyway (Mashup)",
+ "date": "2026-08-07",
+ "dur": 212,
+ "audio": "https://xtools.questloops.com/api/suno/audio/25386232-5dcd-4cef-8cb8-8607442b569c",
+ "cover": "https://cdn1.suno.ai/image_large_25386232-5dcd-4cef-8cb8-8607442b569c.jpeg",
+ "suno": "https://suno.com/song/25386232-5dcd-4cef-8cb8-8607442b569c",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

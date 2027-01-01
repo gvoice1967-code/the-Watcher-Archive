@@ -5,8 +5,8 @@
  "category": "season",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-27T21:38:51.987146+00:00",
- "count": 398,
+ "updated": "2027-01-01T01:39:25.377399+00:00",
+ "count": 402,
  "rule": "christmas",
  "description": "Lyric-verified Christmas partition.",
  "songs": [
@@ -1539,6 +1539,30 @@
    "title": "Up on the Housetop",
    "date": "2026-12-16",
    "dur": 216
+  },
+  {
+   "n": 2073,
+   "title": "She Sang Anyway",
+   "date": "2026-12-14",
+   "dur": 286
+  },
+  {
+   "n": 2072,
+   "title": "She Sang Anyway",
+   "date": "2026-12-14",
+   "dur": 285
+  },
+  {
+   "n": 2075,
+   "title": "She Sang Anyway",
+   "date": "2026-12-12",
+   "dur": 289
+  },
+  {
+   "n": 2074,
+   "title": "She Sang Anyway",
+   "date": "2026-12-12",
+   "dur": 279
   },
   {
    "n": 2048,

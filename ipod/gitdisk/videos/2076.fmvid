@@ -1,0 +1,20 @@
+{
+ "n": 2076,
+ "title": "Sow Anyway",
+ "date": "2026-07-25",
+ "dur": 296,
+ "audio": "https://xtools.questloops.com/api/suno/audio/d238a418-fa25-41d9-97d0-1784189c9488",
+ "cover": "https://cdn1.suno.ai/image_large_d238a418-fa25-41d9-97d0-1784189c9488.jpeg",
+ "suno": "https://suno.com/song/d238a418-fa25-41d9-97d0-1784189c9488",
+ "christmas": false,
+ "access": "admin",
+ "video": {
+  "w": 640,
+  "h": 360,
+  "fps": 30,
+  "style": "cover-pan-logo-title",
+  "logo": "FLOGGING MARS",
+  "titleOverlay": true,
+  "visualizer": false
+ }
+}

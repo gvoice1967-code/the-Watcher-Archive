@@ -5,8 +5,8 @@
  "category": "versions",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-27T21:38:51.987146+00:00",
- "count": 99,
+ "updated": "2027-01-01T01:39:25.377399+00:00",
+ "count": 101,
  "rule": "one_version:3",
  "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
@@ -287,6 +287,12 @@
    "dur": 273
   },
   {
+   "n": 2075,
+   "title": "She Sang Anyway",
+   "date": "2026-12-12",
+   "dur": 289
+  },
+  {
    "n": 1310,
    "title": "You Ain't Seen Nothing Yet",
    "date": "2026-12-07",
@@ -417,6 +423,12 @@
    "title": "Bumbulls Bounce",
    "date": "2026-11-12",
    "dur": 198
+  },
+  {
+   "n": 2069,
+   "title": "Sow The Seeds 26 Recovered",
+   "date": "2026-09-08",
+   "dur": 297
   },
   {
    "n": 114,

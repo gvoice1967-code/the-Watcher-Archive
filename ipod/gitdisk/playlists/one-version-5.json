@@ -5,8 +5,8 @@
  "category": "versions",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-27T21:38:51.987146+00:00",
- "count": 36,
+ "updated": "2027-01-01T01:39:25.377399+00:00",
+ "count": 37,
  "rule": "one_version:5",
  "description": "One version of each song family per set; sets continue until every take is accounted for exactly once. Family: group, normalized title, exact lyric fingerprint, specific source links.",
  "songs": [
@@ -153,6 +153,12 @@
    "title": "Child  (Remastered)",
    "date": "2026-11-24",
    "dur": 277
+  },
+  {
+   "n": 2067,
+   "title": "Sow The Seeds 26 Recovered (Remastered)",
+   "date": "2026-09-08",
+   "dur": 293
   },
   {
    "n": 187,

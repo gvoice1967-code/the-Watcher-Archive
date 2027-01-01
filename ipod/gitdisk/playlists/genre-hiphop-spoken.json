@@ -5,8 +5,8 @@
  "category": "genre",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-27T21:38:51.987146+00:00",
- "count": 205,
+ "updated": "2027-01-01T01:39:25.377399+00:00",
+ "count": 210,
  "rule": "genre_evidence",
  "description": "Genre/style evidence from songs.db + title; multi-membership.",
  "songs": [
@@ -509,6 +509,18 @@
    "dur": 268
   },
   {
+   "n": 2073,
+   "title": "She Sang Anyway",
+   "date": "2026-12-14",
+   "dur": 286
+  },
+  {
+   "n": 2072,
+   "title": "She Sang Anyway",
+   "date": "2026-12-14",
+   "dur": 285
+  },
+  {
    "n": 2048,
    "title": "Most Highly Favored Lady",
    "date": "2026-12-10",
@@ -1005,6 +1017,24 @@
    "title": "ImposterlikeMe",
    "date": "2026-09-22",
    "dur": null
+  },
+  {
+   "n": 2078,
+   "title": "The Bee's Knees x Sow Anyway (Mashup)",
+   "date": "2026-08-07",
+   "dur": 212
+  },
+  {
+   "n": 2077,
+   "title": "Sow Anyway",
+   "date": "2026-07-25",
+   "dur": 302
+  },
+  {
+   "n": 2076,
+   "title": "Sow Anyway",
+   "date": "2026-07-25",
+   "dur": 296
   },
   {
    "n": 98,

@@ -5,8 +5,8 @@
  "category": "mood",
  "sort": "sortable",
  "searchable": true,
- "updated": "2026-12-27T21:38:51.987146+00:00",
- "count": 288,
+ "updated": "2027-01-01T01:39:25.377399+00:00",
+ "count": 300,
  "rule": "mood_evidence",
  "description": "Mood evidence from title/style/lyrics; multi-membership.",
  "songs": [
@@ -1013,10 +1013,34 @@
    "dur": 271
   },
   {
+   "n": 2073,
+   "title": "She Sang Anyway",
+   "date": "2026-12-14",
+   "dur": 286
+  },
+  {
+   "n": 2072,
+   "title": "She Sang Anyway",
+   "date": "2026-12-14",
+   "dur": 285
+  },
+  {
    "n": 2033,
    "title": "Our House",
    "date": "2026-12-13",
    "dur": 225
+  },
+  {
+   "n": 2075,
+   "title": "She Sang Anyway",
+   "date": "2026-12-12",
+   "dur": 289
+  },
+  {
+   "n": 2074,
+   "title": "She Sang Anyway",
+   "date": "2026-12-12",
+   "dur": 279
   },
   {
    "n": 2045,
@@ -1379,10 +1403,58 @@
    "dur": null
   },
   {
+   "n": 2071,
+   "title": "Sow The Seeds 26 Recovered",
+   "date": "2026-09-08",
+   "dur": 291
+  },
+  {
+   "n": 2070,
+   "title": "Sow The Seeds 26 Recovered",
+   "date": "2026-09-08",
+   "dur": 297
+  },
+  {
+   "n": 2069,
+   "title": "Sow The Seeds 26 Recovered",
+   "date": "2026-09-08",
+   "dur": 297
+  },
+  {
+   "n": 2068,
+   "title": "Sow The Seeds 26 Recovered",
+   "date": "2026-09-08",
+   "dur": 293
+  },
+  {
+   "n": 2067,
+   "title": "Sow The Seeds 26 Recovered (Remastered)",
+   "date": "2026-09-08",
+   "dur": 293
+  },
+  {
+   "n": 2066,
+   "title": "Sow The Seeds 26 Recovered (Remastered)",
+   "date": "2026-09-08",
+   "dur": 293
+  },
+  {
    "n": 93,
    "title": "Wait a Minute Mr",
    "date": "2026-09-04",
    "dur": null
+  },
+  {
+   "n": 2077,
+   "title": "Sow Anyway",
+   "date": "2026-07-25",
+   "dur": 302
+  },
+  {
+   "n": 2076,
+   "title": "Sow Anyway",
+   "date": "2026-07-25",
+   "dur": 296
   },
   {
    "n": 98,
