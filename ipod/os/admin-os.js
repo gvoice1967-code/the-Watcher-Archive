@@ -50,7 +50,7 @@ let songs=[],queue=[],qi=0,playing=false,shuffle=store.get('shuffle',false),loop
  screen='menu',sel=0,listItems=[],unlocked=(identity!=='locked'),eqOn=store.get('eq',true),vizOn=store.get('viz',true),
  bgAudio=store.get('bg',true),tooltips=store.get('tips',true),pulseGlow=store.get('pulseGlow',true),loadTimer=null,retries=0,wantPlay=false,
  playlists=null,vizStyle=store.get('vizStyle',0),unlockDraft=null,
- curPlId=null,plNameMode='create',plPickSong=null,plFilter='',playlistManifest=null,curDefaultId=null,curDefaultCat='genre',
+ curPlId=null,plNameMode='rename',plPickSong=null,plFilter='',playlistManifest=null,curDefaultId=null,curDefaultCat='genre',
  activePl='All Songs'; /* active playlist display (Ralph 2026-12-20) */
 const VIZ_STYLES=['Spectrum','Neon Wave','Orbit','Fireworks'];
 const LOCK_SVG='<svg width="11" height="13" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="6" width="10" height="7" rx="1.6" fill="currentColor" stroke="none"/><path d="M3.5 6V4.5a2.5 2.5 0 0 1 5 0V6"/></svg>';
@@ -952,8 +952,10 @@ async function openDefaultPlaylist(id,cat){curDefaultId=id;curDefaultCat=cat||cu
   if(!playlists)playlists={};playlists[id]=d;
   if(screen==='defaultPlaylist'&&curDefaultId===id)render()}
  catch(e){tip('Playlist could not load — check connection')}}
-/* rc31 My Playlists (Ralph 2026-12-18): make playlists like a real iPod.
-   Create/name, add songs, remove, reorder, rename, delete. Stored ONLY
+/* rc31 My Playlists (Ralph 2026-12-18; playlist creation removed
+   Ralph 2026-12-31): existing device playlists only — add songs,
+   remove, reorder, rename, delete. No create/new-playlist UI or
+   action anywhere. Stored ONLY
    on this device (localStorage, per edition so release and demo keep
    separate lists); song numbers resolve against the live index, order
    is the user's order. Default Christmas/Not Christmas untouched.
@@ -965,10 +967,6 @@ function saveMyPlaylists(a){try{localStorage.setItem(PL_KEY,JSON.stringify(a))}c
 function plById(id){return myPlaylists().find(x=>x.id===id)||null}
 function myPlaylistSongs(pl){const byN={};songs.forEach(s=>byN[s.n]=s);
  return pl.songs.map(n=>byN[n]).filter(Boolean)}
-function plCreate(name){const a=myPlaylists();
- const pl={id:'pl'+Date.now().toString(36)+Math.floor(Math.random()*1e4).toString(36),
-  name:(name||'').trim().slice(0,60)||'Untitled Playlist',songs:[]};
- a.push(pl);saveMyPlaylists(a);return pl}
 function plUpdate(id,fn){const a=myPlaylists();const pl=a.find(x=>x.id===id);
  if(!pl)return null;fn(pl);saveMyPlaylists(a);return pl}
 function plAddSong(id,n){let added=false;plUpdate(id,pl=>{
@@ -1016,7 +1014,7 @@ function navTrack(){if(navShown===null){navShown=navSnap();return}
 function navGo(snap){navSuppress=true;screen=snap.screen;sel=snap.sel||0;
  curPlId=snap.curPlId;curDefaultId=snap.curDefaultId;
  curDefaultCat=snap.curDefaultCat||'genre';plPickSong=snap.plPickSong;
- plNameMode=snap.plNameMode||'create';plFilter=snap.plFilter||'';render()}
+ plNameMode='rename';plFilter=snap.plFilter||'';render()}
 function menuBack(){ /* short press: previous display */
  while(navStack.length){const prev=navStack.pop();
   if(prev.screen===screen)continue;
@@ -1047,7 +1045,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   <button id="bLoop" class="${loop!=='off'?'on':''}">Loop ${loop}</button>
   <button id="bPlay">${playing&&!dk.paused?'❚❚ Pause':'▶︎ Play'}</button>
   ${vizOn?`<button id="bVizStyle" title="Visualizer style">${VIZ_STYLES[vizStyle]}</button>`:''}
-  <button id="bFull">Full</button><button id="bAddPl">+ Playlist</button></div><div id="err"></div></div>`;
+  <button id="bFull">Full</button>${myPlaylists().length?'<button id="bAddPl">+ Playlist</button>':''}</div><div id="err"></div></div>`;
   $('#bSh').onclick=()=>{shuffle=!shuffle;store.set('shuffle',shuffle);tip('Shuffle '+(shuffle?'on':'off'));render()};
   $('#bLoop').onclick=()=>{loop=loop==='off'?'song':loop==='song'?'playlist':'off';store.set('loop',loop);tip('Loop '+loop);render()};
   $('#bPlay').onclick=toggle;
@@ -1097,8 +1095,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   bindRows(it=>{queue=list.slice();activePl='Videos';playVideoAt(list.indexOf(it.s))});
   return}
  if(screen==='playlists'){const mine=myPlaylists();
-  const items=[{label:'+ New Playlist',sub:'create',act:'new'},
-   {label:'\u2764 My Loved',sub:HouseCounts.myLoved().length+' songs',go:'loved'},
+  const items=[{label:'\u2764 My Loved',sub:HouseCounts.myLoved().length+' songs',go:'loved'},
     {label:'Newest 25',sub:playlistSongs('newest-25').length+' songs',go:'newest10'},
    {label:'AI',sub:playlistSongs('ai').length+' songs',go:'ai'},
    {label:'Holidays',sub:playlistSongs('christmas').length+' songs',go:'xmas'},
@@ -1114,8 +1111,7 @@ function renderInner(){const v=$('#view');if(!v)return;
   sel=Math.max(0,Math.min(sel,items.length-1));
   v.innerHTML='<div class="screenFit"><div class="listHead"><h3>Playlists</h3></div><div class="listWin">'+
    rows(items)+'</div></div>';
-  bindRows(it=>{if(it.act==='new'){plNameMode='create';screen='plName';render()}
-   else if(it.go){screen=it.go;sel=0;render()}
+  bindRows(it=>{if(it.go){screen=it.go;sel=0;render()}
    else if(it.cat){screen='genres';curDefaultCat=it.cat;sel=0;render()}else if(it.defId){openDefaultPlaylist(it.defId)}else{curPlId=it.plId;screen='playlist';sel=0;render()}});
   return}
  if(screen==='genres'||screen==='moods'){const cat=curDefaultCat||(screen==='genres'?'genre':'mood');
@@ -1144,40 +1140,33 @@ function renderInner(){const v=$('#view');if(!v)return;
   return}
  if(screen==='plPick'){const mine=myPlaylists();
   const song=songs.find(x=>x.n===plPickSong);
-  const items=[{label:'+ New Playlist',sub:'create + add',act:'new'}]
-   .concat(mine.map(pl=>({label:pl.name,
-    sub:pl.songs.includes(plPickSong)?'already in':'add here',plId:pl.id})));
+  const items=mine.map(pl=>({label:pl.name,
+    sub:pl.songs.includes(plPickSong)?'already in':'add here',plId:pl.id}));
   sel=Math.max(0,Math.min(sel,items.length-1));
   v.innerHTML='<div class="screenFit"><div class="listHead"><h3>Add to Playlist</h3></div>'+
-   '<p class="plHint">'+esc(song?song.title:'')+'</p><div class="listWin">'+rows(items)+'</div>'+
+   '<p class="plHint">'+esc(song?song.title:'')+'</p><div class="listWin">'+(items.length?rows(items):'<p class="plHint">No playlists on this device.</p>')+'</div>'+
    '<div class="plTools two"><button id="plCancel">Cancel</button><button id="plBackNow">Now Playing</button></div></div>';
   const backNow=()=>{screen='now';render()};
   $('#plCancel').onclick=backNow;$('#plBackNow').onclick=backNow;
-  bindRows(it=>{if(it.act==='new'){plNameMode='create-add';screen='plName';render();return}
-   const added=plAddSong(it.plId,plPickSong);const pl=plById(it.plId);
+  bindRows(it=>{const added=plAddSong(it.plId,plPickSong);const pl=plById(it.plId);
    tip(added?('Added to '+(pl?pl.name:'playlist')):'Already in '+(pl?pl.name:'playlist'));
    screen='now';render()});
   return}
- if(screen==='plName'){const cur=plNameMode==='rename'?plById(curPlId):null;
-  const ttl=plNameMode==='rename'?'Rename Playlist':'New Playlist';
+ if(screen==='plName'){const cur=plById(curPlId);
+  if(!cur){screen='playlists';sel=0;render();return}
+  const ttl='Rename Playlist';
   v.innerHTML='<div class="screenFit"><h3>'+ttl+'</h3><div class="plNameBox">'+
    '<input id="plNameIn" type="text" maxlength="60" placeholder="Playlist name" '+
    'autocomplete="off" autocapitalize="words" value="'+esc(cur?cur.name:'')+'">'+
    '<div class="plTools two"><button id="plSave">Save</button><button id="plCancel">Cancel</button></div>'+
-   '<p class="plHint">Saved on this device only. '+
-   (plNameMode==='create-add'?'The current song goes in first.':'Add songs next, in your order.')+'</p></div></div>';
+   '<p class="plHint">Saved on this device only.</p></div></div>';
   const inp=$('#plNameIn');setTimeout(()=>{try{inp.focus()}catch(e){}},60);
-  const save=()=>{const name=inp.value.trim()||'Untitled Playlist';
-   if(plNameMode==='rename'){plUpdate(curPlId,pl=>pl.name=name);tip('Renamed: '+name);
-    screen='playlist';sel=0;render()}
-   else{const pl=plCreate(name);curPlId=pl.id;
-    if(plNameMode==='create-add'&&plPickSong!=null){plAddSong(pl.id,plPickSong);
-     tip('Added to '+pl.name);screen='now';render()}
-    else{tip('Created: '+pl.name);screen='plAdd';sel=0;plFilter='';render()}}};
+  const save=()=>{const name=inp.value.trim()||cur.name;
+   plUpdate(curPlId,pl=>pl.name=name);tip('Renamed: '+name);
+   screen='playlist';sel=0;render()};
   $('#plSave').onclick=save;
   inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();save()}};
-  $('#plCancel').onclick=()=>{screen=plNameMode==='rename'?'playlist':
-   (plNameMode==='create-add'?'plPick':'playlists');render()};
+  $('#plCancel').onclick=()=>{screen='playlist';render()};
   return}
  if(screen==='playlist'){const pl=plById(curPlId);
   if(!pl){screen='playlists';sel=0;render();return}
