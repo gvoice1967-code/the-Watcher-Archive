@@ -1,7 +1,7 @@
 /* SiriusPAWS Music service worker: stale-while-revalidate for the page and
    master catalog/playlists, cache-first for cover art. Audio streams direct
    (range requests must never be intercepted). */
-const V='siriuspaws-v8'; /* 2026-12-31 open-until-Jan-14 + Holidays update */
+const V='siriuspaws-v9'; /* 2026-12-31 rc39 open-fix: network-first page/data so unlock state never serves stale */
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(
   caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k))))
@@ -19,11 +19,10 @@ self.addEventListener('fetch',e=>{
       const r=await fetch(req);if(r.ok||r.type==='opaque')c.put(req,r.clone());return r;
     }).catch(()=>fetch(req)));return;
   }
-  if(isData||isPage){ // stale-while-revalidate: instant paint, fresh next open
+  if(isData||isPage){ // network-first: fresh unlock/catalog every open, cache only offline
     e.respondWith(caches.open(V).then(async c=>{
-      const hit=await c.match(req);
-      const net=fetch(req).then(r=>{if(r.ok)c.put(req,r.clone());return r}).catch(()=>hit);
-      return hit||net;
+      try{const r=await fetch(req,{cache:'no-store'});if(r.ok)c.put(req,r.clone());return r}
+      catch(err){const hit=await c.match(req);if(hit)return hit;throw err}
     }));return;
   }
 });

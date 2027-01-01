@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <!-- /PawPod1000 icons -->
 <style>body{margin:0;min-height:100vh;min-height:100svh;background:radial-gradient(120% 90% at 50% 0%,#1b1e25,#000 72%)}body:before{content:"";position:fixed;inset:0;padding:4px;pointer-events:none;z-index:99;background:conic-gradient(from 210deg,#ff2d55,#ff9500,#ffd60a,#32d74b,#64d2ff,#bf5af2,#ff2d55);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;filter:saturate(1.3) drop-shadow(0 0 10px rgba(191,90,242,.8));animation:fmLimitedRainbow 7s linear infinite}@keyframes fmLimitedRainbow{to{filter:hue-rotate(360deg) saturate(1.3) drop-shadow(0 0 10px rgba(191,90,242,.8))}}@media(prefers-reduced-motion:reduce){body:before{animation:none}}</style></head><body>
-<div id="boot" style="font-family:-apple-system,Helvetica,Arial,sans-serif;text-align:center;padding:40px;color:#eef2f8;font-weight:700;letter-spacing:.06em">FLOGGING MARS The PawPod1000 Demo — Limited Time<br><small style="color:#7d8798;font-weight:500;letter-spacing:.04em">Model FM-POD-1 · OS 3.0.0-rc38 · Build rc38-20261219-clean-resume · Black Metallic LED · Limited-time demo — all songs unlocked until January 9, 2027 · checking for OS update…</small></div>
+<div id="boot" style="font-family:-apple-system,Helvetica,Arial,sans-serif;text-align:center;padding:40px;color:#eef2f8;font-weight:700;letter-spacing:.06em">FLOGGING MARS The PawPod1000 Demo — Limited Time<br><small style="color:#7d8798;font-weight:500;letter-spacing:.04em">Model FM-POD-1 · OS 3.0.0-rc39 · Build rc39-20261231-open-fix · Black Metallic LED · Limited-time demo — all songs unlocked until January 9, 2027 · checking for OS update…</small></div>
 <script>
 // Limited-time gate (Ralph 2026-12-20): expires Jan 2, 2027 12:00 AM EST;
 // at/after expiry route to the public iPod on this host before any OS loads.
@@ -30,7 +30,7 @@
 <script>
 // Device shell: model FM-POD-1. Only changes on a virtual-hardware model change (versioned).
 // OS auto-updates at startup; cached copy runs offline.
-(async()=>{const KEY='fm3-os-demo-limited-'+'rc38-20261219-clean-resume';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
+(async()=>{try{if(navigator.serviceWorker)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister()))}catch(e){};try{if(window.caches)caches.keys().then(ks=>ks.forEach(k=>caches.delete(k)))}catch(e){};const KEY='fm3-os-demo-limited-'+'rc39-20261231-open-fix';try{Object.keys(localStorage).filter(k=>k.startsWith('fm3-os-')&&k!==KEY).forEach(k=>localStorage.removeItem(k))}catch(e){};let code=null;
  /* rc22 (Ralph): GitHub PRIMARY, house Mac site MIRROR. OS fetch order:
     GitHub, house LAN, house Tailscale, same-host relative, then cache.
     From an HTTPS GitHub shell the HTTP house fetch is mixed-content
@@ -39,7 +39,7 @@
  for(const u of ['https://gvoice1967-code.github.io/the-Watcher-Archive/ipod-demo-limited/os/device-os.js?ts='+Date.now(),
   'http://192.168.40.168:8081/ipod-demo-limited/os/device-os.js?ts='+Date.now(),
   'http://100.94.195.85:8081/ipod-demo-limited/os/device-os.js?ts='+Date.now(),
-  'os/device-os.js?ts='+Date.now(),'../os/device-os.js?ts='+Date.now(),'os/device-os.js?v=rc38-20261219-clean-resume','../os/device-os.js?v=rc38-20261219-clean-resume']){
+  'os/device-os.js?ts='+Date.now(),'../os/device-os.js?ts='+Date.now(),'os/device-os.js?v=rc39-20261231-open-fix','../os/device-os.js?v=rc39-20261231-open-fix']){
   try{const r=await fetch(u,{cache:'no-store'});
    if(r.ok){code=await r.text();try{localStorage.setItem(KEY,code)}catch(e){}break}}catch(e){}}
  if(!code){try{code=localStorage.getItem(KEY)}catch(e){}}
