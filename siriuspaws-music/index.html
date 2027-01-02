@@ -184,7 +184,7 @@ body.tv button:focus{outline:4px solid var(--accent);background:var(--panel2)}
  <div id="err" role="status"></div>
  <div class="panel" id="queuePanel" hidden><h3>Playing Next</h3><div id="queueList"></div></div>
  <details class="supporter" id="supporterBox"><summary>Supporter sign in</summary><div class="supporterBody">
-  <p id="versionStamp" style="opacity:.65;font-size:.85em">SiriusPAWS Music v9 · Dec 31, 2026 · 1,056 songs · open until Jan 14, 2027</p>
+  <p id="versionStamp" style="opacity:.65;font-size:.85em">SiriusPAWS Music v10 · Jan 1, 2027 · 1,056 songs · open until Jan 14, 2027</p>
   <p id="supporterState">Open until Jan 14, 2027 — all songs play free. Supporter key keeps the full library unlocked after that.</p>
   <input id="supporterEmail" type="email" placeholder="Email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false">
   <input id="supporterKey" type="password" placeholder="Supporter key (FM-XXXX-XXXX-XXXX-XXXX)" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false">
@@ -804,8 +804,14 @@ document.addEventListener('keydown',e=>{
  else if(e.key==='ArrowLeft'&&document.body.classList.contains('tv')){const f=$$('button').filter(b=>b.offsetParent);const i=f.indexOf(document.activeElement);(f[i-1]||f[f.length-1])?.focus()}
  else if(e.key==='Escape')openNP(false)});
 if(new URLSearchParams(location.search).get('tv')==='1'||/Silk|FireTV|AFT/i.test(navigator.userAgent))document.body.classList.add('tv');
-if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='127.0.0.1'||location.hostname==='localhost'))
- navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});
+if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='127.0.0.1'||location.hostname==='localhost')){
+ /* 2027-01-01 v10 self-heal: when a newer worker takes control, reload once
+    so a stale cached copy never survives first load. Guard prevents loops. */
+ let swReloaded=false;const hadController=!!navigator.serviceWorker.controller;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{
+  if(!hadController||swReloaded||sessionStorage.getItem('sp-sw-reloaded'))return;
+  swReloaded=true;sessionStorage.setItem('sp-sw-reloaded','1');location.reload()});
+ navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden)return; // hidden: keep playing, media session owns lock controls
  if(activeDeck&&!activeDeck.el.paused&&AC&&AC.state==='suspended')AC.resume();
